@@ -3,7 +3,16 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-11-28T06:31:50.904212+00:00</updated>
+  <updated>2026-11-28T16:39:20.855975+00:00</updated>
+  <entry>
+    <title>Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</title>
+    <id>urn:cybersecnews:item:807</id>
+    <published>2026-11-28T16:39:20.855975+00:00</published>
+    <updated>2026-11-28T16:39:20.855975+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · supply-chain&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Q-Dir and DesktopOK Windows utilities were compromised via their official distribution channels to deliver trojanized installers with a Python-based remote access trojan (RAT). The attack leveraged legitimate software to establish persistent backdoor access and exfiltrate data, representing a supply chain compromise with high severity. Active exploitation in the wild has been confirmed with the malicious installers distributed through official update mechanisms. Immediate action: users should cease use of these utilities, uninstall current versions, verify system integrity for signs of compromise, and await patched releases from developers; enterprises should block these applications and monitor for RAT indicators of compromise on affected endpoints.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)</title>
     <id>urn:cybersecnews:item:806</id>
@@ -894,14 +903,5 @@
     <link href="https://thehackernews.com/2026/11/hackers-target-qlik-sense-servers-with.html" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · reverse-shell&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Qlik Sense servers are being targeted with PowerShell reverse shell payloads in active exploitation attempts, with threat actors staging follow-on exploits for ActiveMQ and Veeam. The attacks were observed in October 2026 across multiple EU-based environments within a compressed timeframe, suggesting coordinated campaign activity. Severity appears moderate as initial reverse shell delivery was unsuccessful in observed cases, though staging of additional critical vulnerabilities (ActiveMQ, Veeam) indicates intent for high-impact compromise. Recommended actions: apply available Qlik Sense patches immediately, restrict network access to Qlik servers, implement reverse shell detection/prevention controls, and patch ActiveMQ and Veeam systems to prevent exploit chaining.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-target-qlik-sense-servers-with.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Patchday Adobe: Kritische Lücken mit Höchstwertung bedrohen Connect</title>
-    <id>urn:cybersecnews:item:707</id>
-    <published>2026-11-11T15:54:39.345680+00:00</published>
-    <updated>2026-11-11T15:54:39.345680+00:00</updated>
-    <link href="https://www.heise.de/news/Patchday-Adobe-Kritische-Luecken-mit-Hoechstwertung-bedrohen-Connect-11520346.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Adobe Connect, Illustrator, InDesign, Premiere Pro, and After Effects are affected by multiple critical vulnerabilities rated CVSS 9.8-10.0, allowing remote code execution and complete system compromise. These flaws enable attackers to execute arbitrary code with elevated privileges through crafted files or network exploitation; there is no evidence of active exploitation in the wild at this time. All users should apply the latest security patches immediately, prioritizing Adobe Connect due to its network-exposed nature and the severity of the vulnerabilities. Organizations should enforce patch deployment across all affected Adobe products as part of standard patch management procedures.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Patchday-Adobe-Kritische-Luecken-mit-Hoechstwertung-bedrohen-Connect-11520346.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
   </entry>
 </feed>
