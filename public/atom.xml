@@ -3,7 +3,61 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-11-30T06:30:29.403106+00:00</updated>
+  <updated>2026-11-30T20:53:28.421993+00:00</updated>
+  <entry>
+    <title>Backdoored PHP Obfuscator, (Sun, Nov 29th)</title>
+    <id>urn:cybersecnews:item:815</id>
+    <published>2026-11-30T20:53:28.421993+00:00</published>
+    <updated>2026-11-30T20:53:28.421993+00:00</updated>
+    <link href="https://isc.sans.edu/diary/rss/33556" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · malicious-infrastructure&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A PHP obfuscation tool (obfuscator.tools) has been compromised to inject backdoors into code processed through its web interface. The tool adds malicious payload to obfuscated PHP scripts, allowing attackers to gain unauthorized access to websites using the service. This poses critical risk to any website that used this obfuscator, as backdoors enable persistent compromise and data theft. Immediately audit systems that processed code through this tool, scan for injected malicious code in production environments, and replace any obfuscated PHP with clean alternatives; consider using local obfuscation tools from trusted sources instead of web-based services.&lt;/p&gt;&lt;p&gt;&lt;a href="https://isc.sans.edu/diary/rss/33556"&gt;Read more&lt;/a&gt; · Source: sans-isc&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header (CVE-2026-137182)</title>
+    <id>urn:cybersecnews:item:814</id>
+    <published>2026-11-30T20:53:28.421444+00:00</published>
+    <updated>2026-11-30T20:53:28.421444+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-vx8c-f5hh-c8pf" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-137182&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Tinyauth's Nginx forward-auth endpoint (`/api/auth/nginx`) is vulnerable to authentication bypass via spoofed `X-Original-URL` headers, allowing attackers to reference unauthorized applications or public paths to circumvent access controls. The vulnerability is critical in severity and affects Tinyauth (go/github.com/tinyauthapp/tinyauth) when deployed with Nginx or Nginx Proxy Manager configurations that trust client-supplied headers. Upgrade to a patched version immediately and validate that your Nginx configuration does not allow clients to directly set the `X-Original-URL` header; implement header sanitization and ensure only trusted internal services can set this value.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>NukeViet CMS: Unauthenticated Stored XSS in the Contact Module (CVE-2026-94565)</title>
+    <id>urn:cybersecnews:item:813</id>
+    <published>2026-11-30T20:53:28.420722+00:00</published>
+    <updated>2026-11-30T20:53:28.420722+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-662q-v5rm-78gm" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · stored-xss · CVE-2026-94565&lt;/em&gt;&lt;/p&gt;&lt;p&gt;NukeViet CMS versions prior to the patched release contain an unauthenticated stored XSS vulnerability in the Contact module (CVE-2026-94565) where the central input filter's denylist-based HTML sanitizer can be bypassed through HTML parser differentials, allowing attackers to inject malicious JavaScript via crafted POST data. The vulnerability is rated critical severity and impacts all users of the affected CMS, particularly the publicly-exposed Contact form. Immediate patching to the latest version is strongly recommended; organizations unable to patch immediately should disable or restrict access to the Contact module until an update is available. No evidence of active exploitation in the wild has been reported as of this advisory, but given the unauthenticated nature and ease of access, rapid patching is essential.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-662q-v5rm-78gm"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability (CVE-2026-125160)</title>
+    <id>urn:cybersecnews:item:812</id>
+    <published>2026-11-30T20:53:28.420268+00:00</published>
+    <updated>2026-11-30T20:53:28.420268+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · information-disclosure · CVE-2026-125160&lt;/em&gt;&lt;/p&gt;&lt;p&gt;TYPO3 CMS contains an information disclosure vulnerability (CVE-2026-125160) in error message generation that allows unauthenticated remote attackers to disclose upload storage paths and determine public URLs of attacker-uploaded files, potentially enabling XSS attacks under certain configurations. This vulnerability is actively exploited in the wild. Apply vendor-supplied mitigations immediately per CISA BOD 26-04 guidance; discontinue use if patches are unavailable. Conduct forensic triage and evaluate internet exposure across affected TYPO3 CMS instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers exploit critical WordPress WP Rocket flaw to breach sites</title>
+    <id>urn:cybersecnews:item:811</id>
+    <published>2026-11-30T20:53:28.419752+00:00</published>
+    <updated>2026-11-30T20:53:28.419752+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-125812&lt;/em&gt;&lt;/p&gt;&lt;p&gt;WP Rocket caching plugin (CVE-2026-125812) contains a critical vulnerability enabling arbitrary PHP code execution on affected WordPress installations. The flaw is actively exploited in the wild with moderate to high severity impact. Administrators should immediately update WP Rocket to the latest patched version and review access logs for signs of compromise. Consider temporarily disabling the plugin if updates are unavailable pending vendor guidance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</title>
+    <id>urn:cybersecnews:item:810</id>
+    <published>2026-11-30T20:53:28.418366+00:00</published>
+    <updated>2026-11-30T20:53:28.418366+00:00</updated>
+    <link href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · backdoor&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Weight2Shell is a novel AI backdoor technique that exploits hardware-specific differences to embed malicious behavior into neural network weights that activate differently across machines running identical models. The attack demonstrates that identical AI model weights can produce divergent outputs depending on target hardware characteristics, breaking the assumption of deterministic model behavior. CertiK researchers disclosed this proof-of-concept with unknown current wild exploitation; severity depends on deployment context but poses significant risk to AI supply chains and model distribution. Organizations should implement model verification, hardware-agnostic testing protocols, and supply chain validation for third-party AI models, though no patch currently exists for this architectural vulnerability requiring defensive architectural changes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
     <id>urn:cybersecnews:item:809</id>
@@ -371,7 +425,7 @@
     <updated>2026-11-20T05:56:27.756077+00:00</updated>
     <link href="https://github.com/advisories/GHSA-9x8x-crjq-g64h" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-77359&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Jupyter MCP Server versions using standalone streamable-http mode are vulnerable to DNS rebinding attacks that bypass host validation on custom management routes (CVE-2026-77359). An attacker can craft a malicious website that resolves to localhost/private IPs and send authenticated requests to management endpoints like `/api/connect`, allowing hijacking of the active Jupyter backend without proper origin checks. This is a critical severity vulnerability with active exploitation potential. Users should immediately update jupyter-mcp-server to a patched version and consider implementing network-level protections such as DNS rebinding filters or restricting access to management routes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-9x8x-crjq-g64h"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-137189, CVE-2026-77359&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Jupyter MCP Server versions using standalone streamable-http mode are vulnerable to DNS rebinding attacks that bypass host validation on custom management routes (CVE-2026-77359). An attacker can craft a malicious website that resolves to localhost/private IPs and send authenticated requests to management endpoints like `/api/connect`, allowing hijacking of the active Jupyter backend without proper origin checks. This is a critical severity vulnerability with active exploitation potential. Users should immediately update jupyter-mcp-server to a patched version and consider implementing network-level protections such as DNS rebinding filters or restricting access to management routes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-9x8x-crjq-g64h"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Daptin: Unauthenticated SQL Injection via the `sort` query parameter on every entity list endpoint (CVE-2026-77367)</title>
@@ -849,59 +903,5 @@
     <link href="https://www.heise.de/news/Naechster-Calif-io-Angriff-Jailbreak-nutzt-Brotli-Luecke-auf-Mac-iPhone-und-iPad-11521975.html" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apple iOS, macOS, and iPadOS are vulnerable to a Brotli compression library flaw exploited through WiFi captive portal attacks, allowing unauthenticated code execution and jailbreak. The Calif.io team demonstrated active exploitation in the wild using this method, making it a critical severity issue. Users should immediately update to the latest OS versions from Apple to patch the underlying Brotli vulnerability and disable automatic captive portal handling where possible. This vector is particularly dangerous as it requires only WiFi proximity without user interaction beyond connecting to open networks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Naechster-Calif-io-Angriff-Jailbreak-nutzt-Brotli-Luecke-auf-Mac-iPhone-und-iPad-11521975.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Kritische Sicherheitslücke in Apache2 ermöglicht Codeeinschleusung</title>
-    <id>urn:cybersecnews:item:715</id>
-    <published>2026-11-12T16:38:41.247414+00:00</published>
-    <updated>2026-11-12T16:38:41.247414+00:00</updated>
-    <link href="https://www.heise.de/news/Kritische-Sicherheitsluecke-in-Apache2-ermoeglicht-Codeeinschleusung-11523150.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache HTTP Server versions with HTTP/2 enabled are vulnerable to remote code injection attacks. The flaw allows attackers to inject malicious code through specially crafted HTTP/2 requests, though successful exploitation is technically complex. This is a critical severity issue; while no widespread active exploitation has been reported, patching is strongly recommended for all affected deployments. Apply the latest Apache security updates immediately, particularly for systems with HTTP/2 module enabled, or temporarily disable HTTP/2 if patching cannot be done promptly.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Kritische-Sicherheitsluecke-in-Apache2-ermoeglicht-Codeeinschleusung-11523150.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Active ScreenConnect attacks breach MSPs, impact dozens of organizations</title>
-    <id>urn:cybersecnews:item:714</id>
-    <published>2026-11-12T05:57:27.044257+00:00</published>
-    <updated>2026-11-12T05:57:27.044257+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-84869&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ConnectWise ScreenConnect is being actively exploited in the wild as attackers compromise MSP instances to deploy unauthorized remote-access tools across customer networks, potentially impacting dozens of organizations. The attack leverages legitimate ScreenConnect access to establish persistent backdoors on downstream endpoints, making it difficult to detect and remediate. This represents a critical supply-chain attack vector targeting the MSP industry. MSPs should immediately audit ScreenConnect logs for suspicious activity, isolate compromised instances, reset credentials, and apply the latest security patches; consider implementing network segmentation to limit lateral movement if compromise is suspected.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Proofpoint ITM | 4.4.3.148–5.0.1</title>
-    <id>urn:cybersecnews:item:713</id>
-    <published>2026-11-11T22:30:20.834131+00:00</published>
-    <updated>2026-11-11T22:30:20.834131+00:00</updated>
-    <link href="https://bishopfox.com/blog/proofpoint-itm-4-4-3-148-5-0-1" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Proofpoint Information and Threat Management (ITM) agent versions 4.4.3.148–5.0.1 on macOS contains a privilege escalation vulnerability in the File Activity Monitor component. A standard user can achieve root access by creating a specially crafted filename in a OneDrive-managed folder, exploiting unsafe shell command construction from unsanitized filenames. This is a critical severity issue with unknown wild exploitation status. Users should immediately update to version 5.0.2 or later, and organizations should audit systems for suspicious file creation patterns in OneDrive directories pending patching.&lt;/p&gt;&lt;p&gt;&lt;a href="https://bishopfox.com/blog/proofpoint-itm-4-4-3-148-5-0-1"&gt;Read more&lt;/a&gt; · Source: bishop-fox&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Critical Zoom Workplace Flaw Could Allow Unauthenticated Remote Privilege Escalation</title>
-    <id>urn:cybersecnews:item:712</id>
-    <published>2026-11-11T22:30:20.831601+00:00</published>
-    <updated>2026-11-11T22:30:20.831601+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-108186&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Zoom Workplace for Windows contains CVE-2026-108186, a critical improper input validation flaw (CVSS 9.6) allowing unauthenticated remote privilege escalation. No active exploitation in the wild has been reported at this time. Apply Zoom's latest security updates immediately to all affected Windows systems, prioritizing this critical vulnerability in your patching schedule.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities</title>
-    <id>urn:cybersecnews:item:711</id>
-    <published>2026-11-11T15:54:39.351883+00:00</published>
-    <updated>2026-11-11T15:54:39.351883+00:00</updated>
-    <link href="https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · multiple · CVE-2026-125878, CVE-2026-125879, CVE-2026-125880, CVE-2026-125881, CVE-2026-125882, CVE-2026-125883, CVE-2026-91000&lt;/em&gt;&lt;/p&gt;&lt;p&gt;N-able N-central has been affected by 33 alleged zero-day vulnerabilities (Able2Shell) disclosed with proof-of-concept code on November 9, 2026, including multiple critical flaws such as XXE injection, SSRF, OGNL injection, and unauthenticated remote code execution chains with CVSS scores ranging from 8.3 to 9.3. While exploitation attempts have been observed against honeypots and the researcher demonstrated an unauthenticated attack chain requiring no credentials, no confirmed customer compromise had been reported as of November 10. N-able released N-central 2026.4 Hotfix 2 (build 2026.4.1.26) on November 10 fixing seven CVEs, with a follow-up hotfix planned; on-premises customers should take systems offline immediately until patched, while N-able upgraded all hosted environments. Security teams should review login activity from November 8 onward, watch for unauthorized administrator accounts and anomalous remote access, and deploy available Tenable detection plugins.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities"&gt;Read more&lt;/a&gt; · Source: tenable&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>eBPF Rootkits: Why Underground Actors Are Taking Notice</title>
-    <id>urn:cybersecnews:item:710</id>
-    <published>2026-11-11T15:54:39.351049+00:00</published>
-    <updated>2026-11-11T15:54:39.351049+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/ebpf-rootkits-why-underground-actors-are-taking-notice/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · rootkit&lt;/em&gt;&lt;/p&gt;&lt;p&gt;eBPF (extended Berkeley Packet Filter) is being weaponized by threat actors to create rootkits that operate in the Linux kernel without requiring traditional kernel module loading, enabling evasion of standard detection tools. These techniques are actively circulating in underground forums with shared source code and tutorials, indicating organized adoption by malicious actors. Severity is high due to the difficulty of detection and potential for persistent, privileged access; active exploitation in the wild is occurring. Organizations should harden Linux systems by restricting eBPF capabilities via sysctl controls, enforce strict BPF program loading policies, implement kernel-level monitoring for suspicious eBPF activity, and apply the latest kernel patches to address eBPF-related CVEs.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ebpf-rootkits-why-underground-actors-are-taking-notice/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
 </feed>
