@@ -3,7 +3,16 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-11-29T16:45:25.973055+00:00</updated>
+  <updated>2026-11-30T06:30:29.403106+00:00</updated>
+  <entry>
+    <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
+    <id>urn:cybersecnews:item:809</id>
+    <published>2026-11-30T06:30:29.403106+00:00</published>
+    <updated>2026-11-30T06:30:29.403106+00:00</updated>
+    <link href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · tls-impersonation · CVE-2026-124286&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Erlang/OTP TLS client implementation (CVE-2026-124286, CVSS 9.1) contains a critical flaw allowing attackers to bypass server authentication and impersonate legitimate HTTPS/TLS servers to intercept encrypted communications. The vulnerability affects TLS 1.2 connections configured with full server authentication, enabling man-in-the-middle attacks against applications using the vulnerable library. No exploit-in-the-wild information is provided in the summary, though the critical severity rating warrants immediate attention. Apply the latest Erlang/OTP security patches as soon as available; review all dependent applications and prioritize deployment in environments handling sensitive encrypted traffic.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>(g+) Schwachstellenmanagement: Drei Wochen Zeit zum Patchen, dann kam die Angriffswelle</title>
     <id>urn:cybersecnews:item:808</id>
@@ -894,14 +903,5 @@
     <link href="https://www.bleepingcomputer.com/news/security/ebpf-rootkits-why-underground-actors-are-taking-notice/" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · rootkit&lt;/em&gt;&lt;/p&gt;&lt;p&gt;eBPF (extended Berkeley Packet Filter) is being weaponized by threat actors to create rootkits that operate in the Linux kernel without requiring traditional kernel module loading, enabling evasion of standard detection tools. These techniques are actively circulating in underground forums with shared source code and tutorials, indicating organized adoption by malicious actors. Severity is high due to the difficulty of detection and potential for persistent, privileged access; active exploitation in the wild is occurring. Organizations should harden Linux systems by restricting eBPF capabilities via sysctl controls, enforce strict BPF program loading policies, implement kernel-level monitoring for suspicious eBPF activity, and apply the latest kernel patches to address eBPF-related CVEs.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ebpf-rootkits-why-underground-actors-are-taking-notice/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers use AntiFox AI agents in AWS credential-theft attacks</title>
-    <id>urn:cybersecnews:item:709</id>
-    <published>2026-11-11T15:54:39.349633+00:00</published>
-    <updated>2026-11-11T15:54:39.349633+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;AntiFox, an open-source AI-based penetration testing platform, is being weaponized by attackers to conduct credential-theft attacks against AWS environments and web services. Threat actors are leveraging Alibaba Cloud infrastructure to host malicious AntiFox instances that automate reconnaissance and exploitation workflows. This technique demonstrates moderate severity as it enables sophisticated, scalable attacks against cloud infrastructure, and exploitation is actively occurring in the wild. Organizations should implement strict API key management and IAM policies, monitor for unusual AI/ML tool activity in logs, restrict outbound connections to suspicious cloud providers, and conduct security reviews of web-exposed services for credential exposure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
 </feed>
