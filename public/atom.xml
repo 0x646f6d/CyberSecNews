@@ -3,7 +3,43 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-11-30T20:53:28.421993+00:00</updated>
+  <updated>2026-12-01T14:34:53.315302+00:00</updated>
+  <entry>
+    <title>SPN Validation</title>
+    <id>urn:cybersecnews:item:819</id>
+    <published>2026-12-01T14:34:53.315302+00:00</published>
+    <updated>2026-12-01T14:34:53.315302+00:00</updated>
+    <link href="https://trustedsec.com/blog/spn-validation" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · kerberos-auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This article describes a technique for validating Service Principal Names (SPNs) in Active Directory by bypassing standard Kerberos authentication mechanisms to authenticate ticket encryption keys directly. The method is relevant to red team operations and represents a technique rather than a specific vulnerability. No severity rating or in-the-wild exploitation data is provided in the summary. Organizations should ensure proper SPN hygiene, monitor for suspicious SPN registration and validation activities, and implement strong access controls on Active Directory to limit who can register or modify SPNs.&lt;/p&gt;&lt;p&gt;&lt;a href="https://trustedsec.com/blog/spn-validation"&gt;Read more&lt;/a&gt; · Source: trustedsec&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>CISA orders federal agencies to patch HFS servers by Thursday</title>
+    <id>urn:cybersecnews:item:818</id>
+    <published>2026-12-01T14:34:53.314260+00:00</published>
+    <updated>2026-12-01T14:34:53.314260+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Rejetto HFS (HTTP File Server) contains a critical remote code execution vulnerability being actively exploited by threat actors. CISA has mandated that all federal agencies patch affected HFS installations by Thursday, indicating the flaw poses immediate risk to government systems. Agencies must prioritize this patching directive to prevent potential unauthorized access and code execution on exposed servers. Organizations running HFS should apply available patches immediately and consider disabling the service if updates cannot be deployed promptly.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</title>
+    <id>urn:cybersecnews:item:817</id>
+    <published>2026-12-01T14:34:53.313233+00:00</published>
+    <updated>2026-12-01T14:34:53.313233+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A Linux kernel vulnerability (USB2Shell) in USB storage device handling allows unauthenticated attackers to execute arbitrary commands as root via a crafted USB device during automatic kernel scanning, requiring no user interaction or login. The flaw was patched in September 2024 and poses critical severity as it enables complete system compromise through a physical attack vector. Immediately apply Linux kernel security updates to systems, particularly those in environments with physical access controls concerns, and consider implementing USB device restrictions at the BIOS/firmware level as a defense-in-depth measure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
+    <id>urn:cybersecnews:item:816</id>
+    <published>2026-12-01T14:34:53.310919+00:00</published>
+    <updated>2026-12-01T14:34:53.310919+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · tool-compromise&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ARTEX, an autonomous AI penetration-testing tool deployed by cybercriminals against banks and organizations globally in 2024, contains a critical vulnerability allowing target systems to execute arbitrary code with root privileges. Security researchers demonstrated in controlled tests that ARTEX can be compromised through malicious code planted on systems it scans, fundamentally undermining its offensive capabilities. The vulnerability presents high severity with potential for widespread impact given ARTEX's active use in live attacks. Organizations targeted by ARTEX should implement network segmentation, monitor for suspicious root-level processes during scans, and coordinate with security vendors on detection signatures; defenders can potentially turn this weakness into an active defense by injecting code into systems scanned by ARTEX to compromise the attacking tool itself.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Backdoored PHP Obfuscator, (Sun, Nov 29th)</title>
     <id>urn:cybersecnews:item:815</id>
@@ -867,41 +903,5 @@
     <link href="https://thehackernews.com/2026/11/google-cloud-warns-three-amd-turin-cpu.html" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · side-channel&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Google Cloud has identified three AMD Turin CPU side-channel vulnerabilities (CVE-2024-24675, CVE-2024-24676, CVE-2024-24677) that could allow unprivileged code on the same processor core to infer sensitive data from other processes or the kernel within a VM. Google has already mitigated inter-VM and VM-to-host attacks but intra-VM exploitation remains possible. Affected VMs require a guest OS patch followed by a stop-and-start to fully remediate; Google recommends prioritizing this action for workloads processing sensitive data. No evidence of active exploitation in the wild has been reported, though the local attack surface and covert-channel nature of these flaws warrant prompt patching.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/google-cloud-warns-three-amd-turin-cpu.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Citrix Patches 12 NetScaler and Secure Access Client Flaws, Including Authentication Bypass</title>
-    <id>urn:cybersecnews:item:719</id>
-    <published>2026-11-12T16:38:41.251505+00:00</published>
-    <updated>2026-11-12T16:38:41.251505+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass; memory-overflow; dos · CVE-2026-120868&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Citrix NetScaler ADC, NetScaler Gateway, and NetScaler Console are affected by multiple critical vulnerabilities including CVE-2026-120868 (CVSS 9.3), a memory overflow enabling authentication bypass and denial-of-service attacks. These flaws present high severity risk to authentication infrastructure and require immediate patching. Citrix has released patches and users should apply them immediately to all affected instances. Monitor security advisories for complete CVE list and exploit status as this is an active, critical vulnerability affecting widely-deployed access control systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Critical Red Hat Quay Flaw Lets Attackers Read and Overwrite All Private Container Images in a Registry</title>
-    <id>urn:cybersecnews:item:718</id>
-    <published>2026-11-12T16:38:41.250691+00:00</published>
-    <updated>2026-11-12T16:38:41.250691+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Red Hat Quay contains a critical authentication bypass vulnerability (CVE details not specified in excerpt) that enables unauthorized read and overwrite access to all private container images regardless of repository permissions. The flaw affects all Quay versions and is exploitable by anonymous users when anonymous access is enabled, or by any authenticated user when disabled, making it high-severity and likely to be exploited given the ease of access. Immediate patching to the latest fixed builds is critical; administrators should also disable anonymous access as an interim mitigation and audit container image registries for unauthorized modifications.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/critical-red-hat-quay-flaw-lets.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Red Hat: Kritische Sicherheitslücke in Apache HTTP Server entdeckt</title>
-    <id>urn:cybersecnews:item:717</id>
-    <published>2026-11-12T16:38:41.249694+00:00</published>
-    <updated>2026-11-12T16:38:41.249694+00:00</updated>
-    <link href="https://www.golem.de/news/red-hat-kritische-sicherheitsluecke-in-apache-http-server-entdeckt-2611-215134.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE affects Apache HTTP Server with a critical severity rating of 9.8/10. The vulnerability allows remote attackers to execute arbitrary code or cause denial of service through an unspecified attack vector in the HTTP request processing mechanism. Immediate patching is essential; apply the latest security updates from Red Hat and Apache Foundation without delay. Monitor systems for exploitation attempts and consider temporarily implementing Web Application Firewall rules if patching cannot be immediately deployed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.golem.de/news/red-hat-kritische-sicherheitsluecke-in-apache-http-server-entdeckt-2611-215134.html"&gt;Read more&lt;/a&gt; · Source: golem-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>iOS, macOS, iPadOS: Calif.io-Exploit setzt auf Brotli-Bug für Jailbreak</title>
-    <id>urn:cybersecnews:item:716</id>
-    <published>2026-11-12T16:38:41.248711+00:00</published>
-    <updated>2026-11-12T16:38:41.248711+00:00</updated>
-    <link href="https://www.heise.de/news/Naechster-Calif-io-Angriff-Jailbreak-nutzt-Brotli-Luecke-auf-Mac-iPhone-und-iPad-11521975.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apple iOS, macOS, and iPadOS are vulnerable to a Brotli compression library flaw exploited through WiFi captive portal attacks, allowing unauthenticated code execution and jailbreak. The Calif.io team demonstrated active exploitation in the wild using this method, making it a critical severity issue. Users should immediately update to the latest OS versions from Apple to patch the underlying Brotli vulnerability and disable automatic captive portal handling where possible. This vector is particularly dangerous as it requires only WiFi proximity without user interaction beyond connecting to open networks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Naechster-Calif-io-Angriff-Jailbreak-nutzt-Brotli-Luecke-auf-Mac-iPhone-und-iPad-11521975.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
   </entry>
 </feed>
