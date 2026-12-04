@@ -3,7 +3,25 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-04T13:07:12.234547+00:00</updated>
+  <updated>2026-12-04T23:00:45.157166+00:00</updated>
+  <entry>
+    <title>Ping Identity PingIDM: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (CVE-2026-80325)</title>
+    <id>urn:cybersecnews:item:834</id>
+    <published>2026-12-04T23:00:45.157166+00:00</published>
+    <updated>2026-12-04T23:00:45.157166+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-80325&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Ping Identity PingIDM contains an incorrect permission assignment vulnerability (CVE-2026-80325) allowing authenticated users to execute arbitrary scripts via policy object validation, potentially compromising server integrity and application control. This vulnerability is actively exploited in the wild with high severity impact. Apply vendor mitigations immediately in accordance with CISA BOD 26-04 prioritization guidance; for cloud deployments without available mitigations, discontinue service use and evaluate internet exposure across all affected assets.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
+    <id>urn:cybersecnews:item:833</id>
+    <published>2026-12-04T23:00:45.155759+00:00</published>
+    <updated>2026-12-04T23:00:45.155759+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;EAGERBEE backdoor with HiveMind plugin targets Russian and Belarusian organizations, featuring 52+ spy commands enabling extensive system compromise including data exfiltration and lateral movement. Active exploitation confirmed since 2024; initial infection vector remains unknown, suggesting multiple possible delivery mechanisms. Severity is high given the backdoor's capabilities and active targeting of critical infrastructure regions. Recommended actions: implement network segmentation, deploy endpoint detection and response (EDR) solutions to identify command-and-control communications, hunt for indicators of compromise in network logs, and apply security updates for common initial access vectors pending disclosure of infection methodology.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Hackers exploit new Acronis Backup vulnerability in the wild</title>
     <id>urn:cybersecnews:item:832</id>
@@ -443,7 +461,7 @@
     <updated>2026-11-23T19:54:33.021530+00:00</updated>
     <link href="https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · credential-exposure&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Azure API Management Classic tiers contained a vulnerability allowing threat actors to extract stored API credentials from affected instances. The flaw was actively exploited in the wild targeting energy sector organizations in Norway and potentially other sectors. Severity is high due to direct credential compromise enabling lateral movement and further system access. Microsoft recommends immediately upgrading from Classic tier to the Standard/Premium tiers where the vulnerability does not exist, implementing network access controls, and rotating all potentially exposed API credentials.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · credential-exposure · CVE-2026-139934&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Azure API Management Classic tiers contained a vulnerability allowing threat actors to extract stored API credentials from affected instances. The flaw was actively exploited in the wild targeting energy sector organizations in Norway and potentially other sectors. Severity is high due to direct credential compromise enabling lateral movement and further system access. Microsoft recommends immediately upgrading from Classic tier to the Standard/Premium tiers where the vulnerability does not exist, implementing network access controls, and rotating all potentially exposed API credentials.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation</title>
@@ -885,23 +903,5 @@
     <link href="https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass,rce,file-read,path-traversal · CVE-2026-110385, CVE-2026-113627, CVE-2026-113630, CVE-2026-113631, CVE-2026-97727&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ONLYOFFICE Document Server versions prior to 10.0 contain five critical vulnerabilities (CVE-2026-113627, CVE-2026-110385, CVE-2026-97727, CVE-2026-113630, CVE-2026-113631) allowing view-only document access to escalate to arbitrary code execution as root. The vulnerabilities stem from DocBuilder authorization flaws accepting view-only tokens, unsafe parameter injection enabling file writes and code execution, path traversal in save operations, and a passwordless sudo helper with sed injection. All five issues are confirmed exploited in proof-of-concept chains demonstrating remote root command execution within the official container. Organizations must immediately upgrade to Document Server 10.0 or later; patched versions restrict DocBuilder token reuse, filter conversion parameters, validate storage paths, sanitize helper arguments, and enforce callback binding for view-only sessions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed"&gt;Read more&lt;/a&gt; · Source: rapid7&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>New NoisyTCP vulnerability lets attackers crash Linux servers</title>
-    <id>urn:cybersecnews:item:734</id>
-    <published>2026-11-16T18:00:07.950186+00:00</published>
-    <updated>2026-11-16T18:00:07.950186+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · dos&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An 11-year-old vulnerability in the Linux kernel, termed NoisyTCP, affects nearly all Linux distributions and enables remote denial-of-service attacks against systems running default-configured Nginx, Apache, and SSH services. The flaw allows attackers to crash vulnerable servers through crafted network traffic without requiring authentication. Severity is moderate to high due to the widespread impact across distributions and commonly deployed services; active exploitation in the wild has been observed. Linux kernel maintainers have released patches; administrators should prioritize updates for affected kernel versions and consider implementing network-level protections or firewall rules to restrict malformed traffic until patching is complete.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware</title>
-    <id>urn:cybersecnews:item:733</id>
-    <published>2026-11-16T18:00:07.948630+00:00</published>
-    <updated>2026-11-16T18:00:07.948630+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · malware-distribution&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Retadup worm, dormant for seven years, has resurfaced to distribute CoffeeLoader malware via NSIS-based installers that execute malicious DLLs through rundll32.exe to deliver additional payloads. This represents moderate severity as CoffeeLoader functions as a loader for secondary malware threats and appears to be actively exploited in the wild based on Kaspersky's discovery and analysis. Users should immediately scan systems for infection indicators, block suspicious installer execution, and apply endpoint detection rules targeting rundll32.exe abuse patterns; organizations should restrict unsigned DLL execution and monitor for CoffeeLoader callbacks to command and control infrastructure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
