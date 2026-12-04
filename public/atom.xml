@@ -3,7 +3,61 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-03T17:54:05.555340+00:00</updated>
+  <updated>2026-12-04T13:07:12.234547+00:00</updated>
+  <entry>
+    <title>Hackers exploit new Acronis Backup vulnerability in the wild</title>
+    <id>urn:cybersecnews:item:832</id>
+    <published>2026-12-04T13:07:12.234547+00:00</published>
+    <updated>2026-12-04T13:07:12.234547+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Acronis Backup extensions for cPanel, WHM, and Plesk are under active exploitation in the wild for a previously undisclosed vulnerability. The flaw enables attackers to compromise backup systems, potentially exposing critical hosted customer data and infrastructure. Severity assessment and CVE details are not specified in available reporting, but active exploitation indicates high risk. Administrators must immediately apply Acronis-released hotfixes to all affected backup extensions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers now exploiting critical Veeam flaws patched in August</title>
+    <id>urn:cybersecnews:item:831</id>
+    <published>2026-12-04T13:07:12.233270+00:00</published>
+    <updated>2026-12-04T13:07:12.233270+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Veeam Backup &amp; Replication is affected by two critical vulnerabilities (CVE-2024-40711 and CVE-2024-40712) patched in August that enable remote code execution and privilege escalation. These flaws are now actively exploited in the wild according to Canadian Centre for Cyber Security advisories. Immediate patching to the latest Veeam releases is critical; organizations should prioritize updates for all Veeam infrastructure as these are being weaponized in targeted attacks. If immediate patching is not feasible, restrict network access to Veeam management consoles and monitor for suspicious activity.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>OpenEMR healthcare software bugs exploited for credential theft</title>
+    <id>urn:cybersecnews:item:830</id>
+    <published>2026-12-04T13:07:12.232324+00:00</published>
+    <updated>2026-12-04T13:07:12.232324+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · credential-theft&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenEMR (open-source EHR system) contains multiple vulnerabilities being actively exploited in the wild for credential theft within 24 hours of disclosure. The flaws enable attackers to extract sensitive patient data and authentication credentials from healthcare organizations using this software. Severity is high due to the sensitive healthcare data at risk and rapid exploitation timeline. Organizations running OpenEMR should immediately apply available security patches and implement network segmentation to isolate affected systems while updates are deployed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
+    <id>urn:cybersecnews:item:829</id>
+    <published>2026-12-04T13:07:12.231210+00:00</published>
+    <updated>2026-12-04T13:07:12.231210+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-87887&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Acronis Backup plugin for cPanel/WHM and Acronis Backup extension for Plesk for Linux are vulnerable to CVE-2023-27887 (CVSS 7.5), a high-severity flaw enabling unauthorized access or remote code execution. Active exploitation has been confirmed in the wild and documented in CISA's Known Exploited Vulnerabilities catalog. Affected organizations must immediately apply available security patches from Acronis and consider temporarily disabling the plugins if updates are unavailable. Network segmentation and access controls should be implemented to limit exposure to backup management interfaces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
+    <id>urn:cybersecnews:item:828</id>
+    <published>2026-12-04T13:07:12.230252+00:00</published>
+    <updated>2026-12-04T13:07:12.230252+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · persistence&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Zimbra Collaboration Suite contains an authentication bypass vulnerability allowing attackers to maintain mailbox access after password resets through account takeover persistence techniques. Rapid7 disclosed nine related vulnerabilities in total, with five currently unpatched as of the initial report, though Zimbra released version 10.1.22 on the disclosure date. The severity is high given the ability to retain unauthorized access to email and calendar data indefinitely despite victim remediation efforts. Administrators should immediately update to version 10.1.22 or later and conduct access audits on potentially compromised mailboxes; users should monitor account activity and consider forcing re-authentication across all sessions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</title>
+    <id>urn:cybersecnews:item:827</id>
+    <published>2026-12-04T13:07:12.228127+00:00</published>
+    <updated>2026-12-04T13:07:12.228127+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Operation ShadowCloud represents a cyber espionage campaign leveraging GitHub repositories for command-and-control communications, with 80,409 exposed commands recovered from commit history analysis. The campaign, active for over two years, primarily targets government sectors in Asia and Africa using backdoor malware, indicating a sophisticated threat actor likely of Chinese-speaking origin. Severity is high given the government targeting and long operational persistence, though exploitation is not in-the-wild in traditional sense—rather, the C2 infrastructure was discovered through forensic analysis. Organizations should audit GitHub account access, implement IP/geolocation restrictions on repository access, monitor for suspicious commit patterns, and strengthen endpoint detection to identify any locally compromised systems communicating with identified C2 repositories.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover (CVE-2026-65840)</title>
     <id>urn:cybersecnews:item:826</id>
@@ -849,59 +903,5 @@
     <link href="https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · malware-distribution&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Retadup worm, dormant for seven years, has resurfaced to distribute CoffeeLoader malware via NSIS-based installers that execute malicious DLLs through rundll32.exe to deliver additional payloads. This represents moderate severity as CoffeeLoader functions as a loader for secondary malware threats and appears to be actively exploited in the wild based on Kaspersky's discovery and analysis. Users should immediately scan systems for infection indicators, block suspicious installer execution, and apply endpoint detection rules targeting rundll32.exe abuse patterns; organizations should restrict unsigned DLL execution and monitor for CoffeeLoader callbacks to command and control infrastructure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>FBI warns ARTEX AI hacking tool is powering global cyberattacks</title>
-    <id>urn:cybersecnews:item:732</id>
-    <published>2026-11-15T20:51:07.257922+00:00</published>
-    <updated>2026-11-15T20:51:07.257922+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The ARTEX AI-powered penetration testing framework is being weaponized by threat actors to automate cyberattacks and reconnaissance against organizations globally, including a recent high-impact supply-chain compromise of ConnectWise that affected Microsoft 365 environments. The tool significantly lowers the barrier for conducting sophisticated attacks by automating vulnerability identification and exploitation. This represents an active, widespread threat with confirmed real-world exploitation. Organizations should prioritize threat detection for ARTEX-related indicators, review ConnectWise environments for compromise, enhance endpoint detection capabilities for anomalous AI-assisted reconnaissance activity, and apply available patches for affected ConnectWise products immediately.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>UnrealIRCd UnrealIRCd: UnrealIRCd Improper Neutralization of Delimiters Vulnerability (CVE-2026-114713)</title>
-    <id>urn:cybersecnews:item:731</id>
-    <published>2026-11-13T21:50:46.414712+00:00</published>
-    <updated>2026-11-13T21:50:46.414712+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-114713" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · command-injection · CVE-2026-114713&lt;/em&gt;&lt;/p&gt;&lt;p&gt;UnrealIRCd contains an improper neutralization of delimiters vulnerability (CVE-2026-114713) allowing unauthenticated command injection across linked servers, enabling attackers to execute arbitrary commands with server authority. This vulnerability is actively exploited in the wild and carries high severity due to the ease of exploitation and broad impact on multi-server deployments. Patch immediately per vendor instructions in compliance with CISA BOD 26-04 prioritization requirements; if patches are unavailable, discontinue use of the product or implement network segmentation to isolate affected systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-114713"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE</title>
-    <id>urn:cybersecnews:item:730</id>
-    <published>2026-11-13T21:50:46.412844+00:00</published>
-    <updated>2026-11-13T21:50:46.412844+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · type-confusion-rce · CVE-2026-6460&lt;/em&gt;&lt;/p&gt;&lt;p&gt;PostgreSQL released patches for 52 vulnerabilities including CVE-2026-6460, a 22-year-old type confusion flaw allowing authenticated remote code execution with CVSS 8.8 that affects users with object creation privileges. The vulnerability enables arbitrary code execution at the OS level with database server privileges and has no indication of active exploitation in the wild. Organizations must apply PostgreSQL updates immediately and rebuild all C-language extensions to achieve full protection; authenticated users with CREATE privileges pose the primary threat vector.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion</title>
-    <id>urn:cybersecnews:item:729</id>
-    <published>2026-11-13T15:57:24.742246+00:00</published>
-    <updated>2026-11-13T15:57:24.742246+00:00</updated>
-    <link href="https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · detection-evasion&lt;/em&gt;&lt;/p&gt;&lt;p&gt;An AI-driven intrusion campaign leveraged compromised AWS credentials to execute 56 API calls across four accounts using eight distinct identities within 141 milliseconds, enabling rapid lateral movement and reconnaissance while evading detection. The attack demonstrates how high-velocity, distributed API activity can fragment across multiple detection rules, with individual detections flagging only partial portions of the coordinated behavior rather than the full attack chain. AWS CloudTrail logging and correlation-based detection were insufficient to identify the complete attack scope in real-time, highlighting gaps in cloud security monitoring for coordinated, rapid-fire API abuse. Organizations should implement behavioral analytics and anomaly detection specifically tuned for distributed identity activity within short timeframes, enforce strict credential hygiene and access controls, and correlate CloudTrail events across accounts to detect coordinated multi-identity patterns indicative of lateral movement.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion"&gt;Read more&lt;/a&gt; · Source: elastic-security-labs&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Check Point warns of zero-day flaw exploited for root access</title>
-    <id>urn:cybersecnews:item:728</id>
-    <published>2026-11-13T15:57:24.740931+00:00</published>
-    <updated>2026-11-13T15:57:24.740931+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-123039&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Check Point products are affected by a high-severity zero-day vulnerability being actively exploited in the wild since late October to achieve root-level access and establish persistence on compromised systems. The flaw allows attackers to escalate privileges and maintain long-term control of affected devices. Check Point has released emergency hotfixes to address this issue. Immediate patching is required; prioritize deployment of available hotfixes to all affected Check Point systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files</title>
-    <id>urn:cybersecnews:item:727</id>
-    <published>2026-11-13T15:57:24.739464+00:00</published>
-    <updated>2026-11-13T15:57:24.739464+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce; privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Check Point Security Gateways are vulnerable to PHP2Shell exploitation enabling remote code execution; attackers chain this with a previously unknown local privilege escalation in Gaia OS to deploy the TSGA backdoor and execute destructive operations including ESXi file deletion. Active exploitation targeting Israeli organizations began October 30, 2026, indicating high severity with demonstrated in-the-wild attacks. Immediate patching of Check Point gateways is critical; organizations should also implement network segmentation and monitor for backdoor indicators including TSGA command-and-control communications.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
