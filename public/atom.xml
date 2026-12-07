@@ -3,7 +3,25 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-04T23:00:45.157166+00:00</updated>
+  <updated>2026-12-07T21:28:20.592889+00:00</updated>
+  <entry>
+    <title>OpenBao - Internal Operation Dispatching Leads to Token Creation (CVE-2026-104088)</title>
+    <id>urn:cybersecnews:item:836</id>
+    <published>2026-12-07T21:28:20.592889+00:00</published>
+    <updated>2026-12-07T21:28:20.592889+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-rh46-vc3j-w2w3" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-104088&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenBao versions affected by CVE-2026-104088 fail to validate operation types in request handling, allowing internal operations (inline authentication, workflows) to be processed as login requests and incorrectly generate tokens with attached policies. This critical vulnerability could enable privilege escalation through unintended policy attachment via identity entity resolution. No evidence of active wild exploitation is documented. Upgrade to patched OpenBao versions immediately and audit existing tokens for suspicious policy assignments.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-rh46-vc3j-w2w3"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (CVE-2026-145693)</title>
+    <id>urn:cybersecnews:item:835</id>
+    <published>2026-12-07T21:28:20.590423+00:00</published>
+    <updated>2026-12-07T21:28:20.590423+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · xss · CVE-2026-145693&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Exchange Server's Outlook on the Web (OWA) contains a stored cross-site scripting (XSS) vulnerability (CVE-2026-145693) allowing unauthenticated attackers to inject malicious scripts via specially crafted emails that execute in victims' sessions, enabling mail theft and unauthorized sending. This vulnerability is actively exploited in the wild and poses critical risk as it requires only user interaction with a malicious email to compromise account access. Immediately apply vendor-supplied patches or mitigations in accordance with CISA BOD 26-04 prioritization guidance; organizations unable to patch should discontinue use or implement compensating controls. Conduct forensic triage on potentially affected systems per CISA requirements and assess internet exposure of all Exchange instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Ping Identity PingIDM: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (CVE-2026-80325)</title>
     <id>urn:cybersecnews:item:834</id>
@@ -885,23 +903,5 @@
     <link href="https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · supply-chain-attack&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GitHub Actions SHA pinning, a technique used to prevent supply chain attacks by locking workflows to specific commit hashes, can be circumvented by attackers who compromise upstream repositories and inject malicious code disguised as legitimate updates. The March 2026 Trivy compromise demonstrated this vulnerability in practice, where attackers successfully planted malicious code appearing to originate from GitHub's official checkout action. Organizations should implement additional verification controls beyond SHA pinning, including code review of pinned actions, monitoring for behavioral anomalies in CI/CD pipelines, and considering alternative supply chain security measures such as SBOM verification and runtime integrity checks. Immediate patching of affected actions is necessary, but administrators should recognize that SHA pinning alone provides incomplete protection against determined adversaries with repository access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware</title>
-    <id>urn:cybersecnews:item:736</id>
-    <published>2026-11-17T06:48:56.044528+00:00</published>
-    <updated>2026-11-17T06:48:56.044528+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · supply-chain-attack · CVE-2026-132224&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Optimizely content delivery platform was compromised in a supply chain attack distributing malicious JavaScript to hundreds of major websites including CNN, Fox News, BBC, Zoom, Salesforce, and GitLab. The injected scripts targeted visitor browsers to steal cryptocurrency and payment card data while exploiting iOS vulnerabilities. This represents high-severity exploitation actively occurring in the wild affecting millions of end users. Affected organizations should immediately audit Optimizely implementations, review content delivery logs, purge cached malicious assets, implement Content Security Policy headers, and monitor for indicators of compromise on affected domains; consider alternative CDN providers pending Optimizely's security remediation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)</title>
-    <id>urn:cybersecnews:item:735</id>
-    <published>2026-11-16T18:00:07.951232+00:00</published>
-    <updated>2026-11-16T18:00:07.951232+00:00</updated>
-    <link href="https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass,rce,file-read,path-traversal · CVE-2026-110385, CVE-2026-113627, CVE-2026-113630, CVE-2026-113631, CVE-2026-97727&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ONLYOFFICE Document Server versions prior to 10.0 contain five critical vulnerabilities (CVE-2026-113627, CVE-2026-110385, CVE-2026-97727, CVE-2026-113630, CVE-2026-113631) allowing view-only document access to escalate to arbitrary code execution as root. The vulnerabilities stem from DocBuilder authorization flaws accepting view-only tokens, unsafe parameter injection enabling file writes and code execution, path traversal in save operations, and a passwordless sudo helper with sed injection. All five issues are confirmed exploited in proof-of-concept chains demonstrating remote root command execution within the official container. Organizations must immediately upgrade to Document Server 10.0 or later; patched versions restrict DocBuilder token reuse, filter conversion parameters, validate storage paths, sanitize helper arguments, and enforce callback binding for view-only sessions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed"&gt;Read more&lt;/a&gt; · Source: rapid7&lt;/p&gt;</content>
   </entry>
 </feed>
