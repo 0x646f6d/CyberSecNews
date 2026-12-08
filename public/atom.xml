@@ -3,7 +3,25 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-07T21:28:20.592889+00:00</updated>
+  <updated>2026-12-08T09:59:42.504987+00:00</updated>
+  <entry>
+    <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
+    <id>urn:cybersecnews:item:838</id>
+    <published>2026-12-08T09:59:42.504987+00:00</published>
+    <updated>2026-12-08T09:59:42.504987+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fortra has revoked all Cobalt Strike license keys and taken its download server offline following a security incident. Cobalt Strike is a legitimate penetration testing framework widely exploited by threat actors for command-and-control operations in targeted attacks. While the full impact of the compromise is under investigation, this action may disrupt both authorized users and attackers currently leveraging the tool. Organizations using Cobalt Strike should immediately verify their license status, assess for unauthorized access, and consider alternative tooling; defenders should heighten monitoring for C2 traffic patterns associated with this framework.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Android-Patchday: Kritische Lücke – Angriff über gekoppelte Geräte möglich</title>
+    <id>urn:cybersecnews:item:837</id>
+    <published>2026-12-08T09:59:42.456555+00:00</published>
+    <updated>2026-12-08T09:59:42.456555+00:00</updated>
+    <link href="https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Android 14, 15, 16, and 17 are affected by multiple critical vulnerabilities that enable remote attacks via paired devices through the Bluetooth connectivity framework. The flaws allow attackers with physical proximity to paired devices to execute arbitrary code or escalate privileges without user interaction. Google has released security patches in the latest Android security update; immediate patching is strongly recommended for all affected devices, particularly those with Bluetooth enabled in multi-device scenarios.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>OpenBao - Internal Operation Dispatching Leads to Token Creation (CVE-2026-104088)</title>
     <id>urn:cybersecnews:item:836</id>
@@ -885,23 +903,5 @@
     <link href="https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Government entities in Asia and Africa are being targeted by Operation ShadowCloud, which deploys GitDoor and GraphDoor backdoors that abuse GitHub and Microsoft SharePoint as covert C2 channels, respectively. These previously undocumented backdoors leverage legitimate services to evade detection and maintain persistent command-and-control communications. The campaign is currently active and represents a significant threat to government infrastructure; mitigation should focus on monitoring for anomalous GitHub and SharePoint API activity, implementing strict access controls on these platforms, and deploying behavioral detection for unusual file synchronization or repository access patterns. Organizations should audit existing GitHub and SharePoint usage for indicators of compromise and consider network segmentation to limit lateral movement if either service is compromised.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission</title>
-    <id>urn:cybersecnews:item:738</id>
-    <published>2026-11-17T17:25:48.468326+00:00</published>
-    <updated>2026-11-17T17:25:48.468326+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · permission-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A patched flaw in Apple's audio service (CVE-2024-27850) allowed iOS and iPadOS apps to record audio despite users denying microphone permissions, affecting devices running iOS 17.5.1 and earlier. The vulnerability exploited improper permission validation in the audio framework and was not observed in active exploitation. Apple addressed the flaw in security updates released August 17, 2024; users should update to iOS 17.5.1 or later to remediate the issue.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap</title>
-    <id>urn:cybersecnews:item:737</id>
-    <published>2026-11-17T17:25:48.464636+00:00</published>
-    <updated>2026-11-17T17:25:48.464636+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · supply-chain-attack&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GitHub Actions SHA pinning, a technique used to prevent supply chain attacks by locking workflows to specific commit hashes, can be circumvented by attackers who compromise upstream repositories and inject malicious code disguised as legitimate updates. The March 2026 Trivy compromise demonstrated this vulnerability in practice, where attackers successfully planted malicious code appearing to originate from GitHub's official checkout action. Organizations should implement additional verification controls beyond SHA pinning, including code review of pinned actions, monitoring for behavioral anomalies in CI/CD pipelines, and considering alternative supply chain security measures such as SBOM verification and runtime integrity checks. Immediate patching of affected actions is necessary, but administrators should recognize that SHA pinning alone provides incomplete protection against determined adversaries with repository access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
