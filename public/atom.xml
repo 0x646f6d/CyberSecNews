@@ -3,7 +3,34 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-08T09:59:42.504987+00:00</updated>
+  <updated>2026-12-09T01:41:33.347352+00:00</updated>
+  <entry>
+    <title>Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary (CVE-2026-82401)</title>
+    <id>urn:cybersecnews:item:841</id>
+    <published>2026-12-09T01:41:33.347352+00:00</published>
+    <updated>2026-12-09T01:41:33.347352+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-2grc-qr7q-6m36" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · arbitrary-file-write · CVE-2026-82401&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Gogs git-module's DiffBinary() function fails to properly sanitize branch names passed to git diff commands, allowing argument injection via the --output flag. An attacker can create a pull request with a maliciously named branch (e.g., `--output=/path/to/target`) to write arbitrary files on the server. This is a critical vulnerability with high likelihood of exploitation in multi-user Gogs instances. Administrators should immediately upgrade to a patched version and avoid accepting pull requests from untrusted sources until patched.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-2grc-qr7q-6m36"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain (CVE-2026-126837)</title>
+    <id>urn:cybersecnews:item:840</id>
+    <published>2026-12-09T01:41:33.346318+00:00</published>
+    <updated>2026-12-09T01:41:33.346318+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-qmhq-mh7j-xr7c" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · dns-hijack · CVE-2026-126837&lt;/em&gt;&lt;/p&gt;&lt;p&gt;MongoDB Node.js driver versions using `mongodb+srv://` connection strings are vulnerable to SRV record injection attacks (CVE-2026-126837) where attackers can craft malicious SRV records to redirect database traffic through attacker-controlled hosts, bypassing TLS certificate validation. This is a critical severity vulnerability with no current indication of active wild exploitation. Applications should immediately update to a patched version of the mongodb npm package, or as a temporary workaround, switch to `mongodb://` connection strings with explicit host lists to avoid SRV lookups entirely.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
+    <id>urn:cybersecnews:item:839</id>
+    <published>2026-12-09T01:41:33.344274+00:00</published>
+    <updated>2026-12-09T01:41:33.344274+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · credential-theft&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apereo Central Authentication Service (CAS) was compromised in targeted attacks where threat actors leveraged LLM-assisted techniques to steal authentication secrets from at least three organizations. The attacks exploited vulnerabilities in CAS to gain access to SSO credentials, enabling lateral movement and broader system compromise. While specific CVE details are not mentioned, this represents an active, targeted threat with real-world exploitation. Organizations running Apereo CAS should immediately audit authentication logs, rotate credentials, apply available security patches, and implement network segmentation to limit lateral movement; consider evaluating migration to actively maintained SSO solutions if CAS is no longer receiving timely security updates.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
     <id>urn:cybersecnews:item:838</id>
@@ -38,7 +65,7 @@
     <updated>2026-12-07T21:28:20.590423+00:00</updated>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · xss · CVE-2026-145693&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Exchange Server's Outlook on the Web (OWA) contains a stored cross-site scripting (XSS) vulnerability (CVE-2026-145693) allowing unauthenticated attackers to inject malicious scripts via specially crafted emails that execute in victims' sessions, enabling mail theft and unauthorized sending. This vulnerability is actively exploited in the wild and poses critical risk as it requires only user interaction with a malicious email to compromise account access. Immediately apply vendor-supplied patches or mitigations in accordance with CISA BOD 26-04 prioritization guidance; organizations unable to patch should discontinue use or implement compensating controls. Conduct forensic triage on potentially affected systems per CISA requirements and assess internet exposure of all Exchange instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · xss · CVE-2026-122215, CVE-2026-130134, CVE-2026-130196, CVE-2026-132569, CVE-2026-135312, CVE-2026-135353, CVE-2026-136562, CVE-2026-139934, CVE-2026-142748, CVE-2026-144368, CVE-2026-145693, CVE-2026-20961&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Exchange Server's Outlook on the Web (OWA) contains a stored cross-site scripting (XSS) vulnerability (CVE-2026-145693) allowing unauthenticated attackers to inject malicious scripts via specially crafted emails that execute in victims' sessions, enabling mail theft and unauthorized sending. This vulnerability is actively exploited in the wild and poses critical risk as it requires only user interaction with a malicious email to compromise account access. Immediately apply vendor-supplied patches or mitigations in accordance with CISA BOD 26-04 prioritization guidance; organizations unable to patch should discontinue use or implement compensating controls. Conduct forensic triage on potentially affected systems per CISA requirements and assess internet exposure of all Exchange instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Ping Identity PingIDM: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (CVE-2026-80325)</title>
@@ -876,32 +903,5 @@
     <link href="https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenJDK and applications built on it (Jenkins, Atlassian Jira, Confluence, Keycloak) are vulnerable to Java4Shell, a critical remote code execution flaw allowing unauthenticated attackers to execute arbitrary code. The vulnerability affects the core Java runtime and has demonstrated exploit capability in the wild targeting widely deployed enterprise software. Immediate patching of OpenJDK and affected applications is critical; organizations should prioritize updates for internet-facing instances and monitor for exploitation attempts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Java4Shell: Gefährlicher Bug in Java</title>
-    <id>urn:cybersecnews:item:741</id>
-    <published>2026-11-18T06:07:31.208585+00:00</published>
-    <updated>2026-11-18T06:07:31.208585+00:00</updated>
-    <link href="https://www.heise.de/news/Java4Shell-Gefaehrlicher-Bug-in-Java-11528499.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Oracle released 11 critical RCE vulnerabilities in Java on its latest patch day, including the high-severity Java4Shell exploit. Java4Shell leverages unsafe deserialization in common Java libraries to achieve remote code execution, requiring minimal attacker interaction. This vulnerability is actively exploited in the wild and poses severe risk to any Java-based application or service. Immediate patching of Oracle Java Runtime Environment to the latest security update is mandatory; organizations should prioritize this alongside network segmentation and input validation controls for Java applications.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Java4Shell-Gefaehrlicher-Bug-in-Java-11528499.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Java: RCE mit AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</title>
-    <id>urn:cybersecnews:item:740</id>
-    <published>2026-11-18T06:07:31.206968+00:00</published>
-    <updated>2026-11-18T06:07:31.206968+00:00</updated>
-    <link href="https://www.heise.de/news/Java-RCE-mit-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-11528561.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Java4Shell is a remote code execution vulnerability affecting certain Java implementations through specially crafted serialized objects, with exploitation limited to specific processor architectures. The vulnerability impacts both Java servers and client applications that deserialize untrusted data, though practical exploit scope is narrowed by hardware requirements. This has been observed in active exploitation campaigns in the wild. Immediate patching of affected Java runtime environments is critical; additionally, implementing strict deserialization filters and avoiding deserialization of untrusted sources provides essential mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Java-RCE-mit-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-11528561.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels</title>
-    <id>urn:cybersecnews:item:739</id>
-    <published>2026-11-17T17:25:48.469460+00:00</published>
-    <updated>2026-11-17T17:25:48.469460+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Government entities in Asia and Africa are being targeted by Operation ShadowCloud, which deploys GitDoor and GraphDoor backdoors that abuse GitHub and Microsoft SharePoint as covert C2 channels, respectively. These previously undocumented backdoors leverage legitimate services to evade detection and maintain persistent command-and-control communications. The campaign is currently active and represents a significant threat to government infrastructure; mitigation should focus on monitoring for anomalous GitHub and SharePoint API activity, implementing strict access controls on these platforms, and deploying behavioral detection for unusual file synchronization or repository access patterns. Organizations should audit existing GitHub and SharePoint usage for indicators of compromise and consider network segmentation to limit lateral movement if either service is compromised.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
