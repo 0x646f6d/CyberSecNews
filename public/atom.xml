@@ -3,7 +3,133 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-09T01:41:33.347352+00:00</updated>
+  <updated>2026-12-09T23:09:28.922254+00:00</updated>
+  <entry>
+    <title>When the web shell never lands: Detecting NemesIIS and iis2bleed</title>
+    <id>urn:cybersecnews:item:855</id>
+    <published>2026-12-09T23:09:28.922254+00:00</published>
+    <updated>2026-12-09T23:09:28.922254+00:00</updated>
+    <link href="https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · web-shell-deployment&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft IIS is targeted by NemesIIS and iis2bleed exploits that deliver web shells without traditional file writes. iis2bleed specifically exploits the HTTP Range header to bypass detection, requiring administrators to enable Range header logging in IIS access logs since it is disabled by default. Elastic Security released ES|QL detection rules to identify these exploit attempts in IIS logs; severity depends on successful exploitation but both techniques are actively exploited in the wild. Organizations should immediately enable Range header logging in IIS, deploy the provided detection rules, and ensure IIS is patched with the latest security updates to block these attacks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection"&gt;Read more&lt;/a&gt; · Source: elastic-security-labs&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)</title>
+    <id>urn:cybersecnews:item:854</id>
+    <published>2026-12-09T23:09:28.921253+00:00</published>
+    <updated>2026-12-09T23:09:28.921253+00:00</updated>
+    <link href="https://isc.sans.edu/diary/rss/33592" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Internet Information Services (IIS) servers are affected by a remote code execution vulnerability tracked as NemesIIS. The flaw allows unauthenticated attackers to execute arbitrary code on vulnerable systems through a network request. This vulnerability is actively exploited in the wild with public exploits available, making it wormable and presenting critical severity. Immediately patch all IIS installations to the latest available security update and implement network-level controls to restrict access to affected servers until patching is complete.&lt;/p&gt;&lt;p&gt;&lt;a href="https://isc.sans.edu/diary/rss/33592"&gt;Read more&lt;/a&gt; · Source: sans-isc&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map() (CVE-2026-85283)</title>
+    <id>urn:cybersecnews:item:853</id>
+    <published>2026-12-09T23:09:28.920217+00:00</published>
+    <updated>2026-12-09T23:09:28.920217+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-6mpw-63xj-mghh" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sandbox-escape · CVE-2026-85283&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The Enclave sandbox escape vulnerability (CVE-2026-85283) affects npm/enclave-vm and exploits improper sanitization of return values in the `sanitizeValue` function. When processing arrays, the code passes a host callback to `.map()` on untrusted proxy objects; an attacker-controlled proxy trap can intercept this and access the callback's `.constructor` property to obtain the host `Function` constructor, enabling arbitrary code execution. This is a critical vulnerability that bypasses the NO_CONSTRUCTOR_ACCESS protection mechanism. Apply the patch immediately by updating enclave-vm to the latest version and reviewing array sanitization logic to avoid passing host functions to untrusted objects.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-6mpw-63xj-mghh"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2 (CVE-2026-110796)</title>
+    <id>urn:cybersecnews:item:852</id>
+    <published>2026-12-09T23:09:28.919282+00:00</published>
+    <updated>2026-12-09T23:09:28.919282+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-45f2-5q3r-xgg6" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-110796&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ZITADEL's Login V1 and Login V2 hosted login interfaces contain a critical unauthenticated account takeover vulnerability (CVE-2026-110796) allowing attackers to enroll a malicious passkey or authenticator on victim accounts using only the login name, before any password verification occurs. The vulnerability enables complete account compromise as attackers can then authenticate as the victim using their enrolled authenticator. This is a critical severity issue with no indication of active exploitation in the wild. Organizations using affected ZITADEL versions should immediately update to patched releases and consider disabling passkey enrollment on login sessions that have only completed identity verification.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-45f2-5q3r-xgg6"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT (CVE-2026-95855)</title>
+    <id>urn:cybersecnews:item:851</id>
+    <published>2026-12-09T23:09:28.918125+00:00</published>
+    <updated>2026-12-09T23:09:28.918125+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · dns-rebinding · CVE-2026-95855&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CircleCI MCP Server npm package fails to validate Host/Origin headers, enabling DNS rebinding attacks against local MCP server instances. A malicious webpage can exploit this to invoke arbitrary MCP tools using the server's stored Personal Access Token (PAT), potentially executing pipelines, workflows, and rollbacks without user consent. Severity is critical with active exploitation likely. Update @circleci/mcp-server-circleci immediately and implement Host/Origin header validation; consider network segmentation to restrict local server access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CVE-2026-95856)</title>
+    <id>urn:cybersecnews:item:850</id>
+    <published>2026-12-09T23:09:28.917195+00:00</published>
+    <updated>2026-12-09T23:09:28.917195+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-m9x7-h9px-p447" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · command-injection · CVE-2026-95856&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The CircleCI MCP Server (npm/@circleci/mcp-server-circleci) contains a critical unauthenticated command injection vulnerability in the run_evaluation_tests tool where the promptFiles[].fileName parameter is interpolated unquoted into shell commands executed within CircleCI pipeline configurations. An attacker can inject arbitrary shell commands that execute with the privileges of the server's CircleCI API token, achieving remote code execution on CircleCI runners. This is actively exploitable in the documented "Shared token (interim)" deployment model. Immediately patch to the latest version and audit CircleCI token usage; consider rotating tokens and reviewing recent pipeline execution logs for suspicious activity.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-m9x7-h9px-p447"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core (CVE-2026-129311)</title>
+    <id>urn:cybersecnews:item:849</id>
+    <published>2026-12-09T23:09:28.916160+00:00</published>
+    <updated>2026-12-09T23:09:28.916160+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-7h2h-f5h3-mjg5" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sandbox-escape · CVE-2026-129311&lt;/em&gt;&lt;/p&gt;&lt;p&gt;@enclave-vm/core contains a critical sandbox escape vulnerability (CVE-2026-129311) allowing attackers to obtain host realm function objects and access the Function constructor, enabling arbitrary code execution in the enclave process. The vulnerability affects all security levels (STRICT, SECURE, STANDARD, PERMISSIVE) in the default configuration with double VM and validation/transformation enabled. While no active exploitation in the wild is documented, the critical severity and confirmed exploitability across all security levels demands immediate patching. Apply available security updates to @enclave-vm/core immediately and review sandboxed script execution policies pending patch deployment.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Cisco Secure Email Gateway: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)</title>
+    <id>urn:cybersecnews:item:848</id>
+    <published>2026-12-09T23:09:28.914932+00:00</published>
+    <updated>2026-12-09T23:09:28.914932+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · code-injection · CVE-2026-131530&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization vulnerability in the Anti-Spam engine's email-header parsing logic that allows unauthenticated remote attackers to execute arbitrary code with root privileges via crafted SMTP headers. This vulnerability is actively exploited in the wild and carries critical severity. Organizations must immediately apply vendor-supplied patches in compliance with CISA BOD 26-04 prioritization guidance; if mitigations are unavailable, discontinue use of affected systems. Conduct forensic triage on potentially compromised instances and evaluate internet exposure of all affected assets.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>F5 AI Guardrails and Red Team: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435)</title>
+    <id>urn:cybersecnews:item:847</id>
+    <published>2026-12-09T23:09:28.913835+00:00</published>
+    <updated>2026-12-09T23:09:28.913835+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · ssrf · CVE-2026-144435&lt;/em&gt;&lt;/p&gt;&lt;p&gt;F5 AI Guardrails and Red Team contain a server-side request forgery (SSRF) vulnerability (CVE-2026-144435) exploitable by authenticated high-level admins when the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting is enabled, allowing attackers to send HTTP requests to local network services. The vulnerability is actively exploited in the wild per CISA KEV. Apply vendor-supplied mitigations immediately per BOD 26-04 guidance; discontinue product use if mitigations are unavailable. Organizations must evaluate internet exposure and ensure compliance with BOD 26-04 patching timelines.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>F5 BIG-IP APM: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (CVE-2026-145717)</title>
+    <id>urn:cybersecnews:item:846</id>
+    <published>2026-12-09T23:09:28.912939+00:00</published>
+    <updated>2026-12-09T23:09:28.912939+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · code-injection · CVE-2026-145717&lt;/em&gt;&lt;/p&gt;&lt;p&gt;F5 BIG-IP Access Policy Manager (APM) with VDI profiles contains an eval injection vulnerability (CVE-2026-145717) allowing unauthenticated remote code execution through crafted requests to the Traffic Management Microkernel. This vulnerability is actively exploited in the wild with high severity. Apply vendor-supplied patches or mitigations immediately per CISA BOD 26-04 guidance; discontinue use if fixes are unavailable. Prioritize internet-exposed instances and conduct forensic triage per CISA requirements.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Linux Kernel: Linux Kernel BPF Reuseport Race Condition Vulnerability (CVE-2026-52910)</title>
+    <id>urn:cybersecnews:item:845</id>
+    <published>2026-12-09T23:09:28.911602+00:00</published>
+    <updated>2026-12-09T23:09:28.911602+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · race-condition · CVE-2026-52910&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Linux Kernel BPF reuseport mechanism contains a race condition (CVE-2026-52910) allowing use-after-free and memory corruption when a cBPF program is detached while readers access it. Actively exploited in the wild with high severity; local attackers can achieve privilege escalation to root. Apply vendor patches immediately per CISA BOD 26-04 guidance; if unavailable, discontinue affected systems or implement network isolation mitigations. Assess internet-facing asset exposure and prioritize patching per CISA risk framework.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Meta Platforms WhatsApp: Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871)</title>
+    <id>urn:cybersecnews:item:844</id>
+    <published>2026-12-09T23:09:28.910520+00:00</published>
+    <updated>2026-12-09T23:09:28.910520+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · improper-input-validation · CVE-2026-23871&lt;/em&gt;&lt;/p&gt;&lt;p&gt;WhatsApp contains an improper input validation vulnerability (CVE-2026-23871) that allows attackers to extract a target device's IP address by sending malicious media via a crafted Click to WhatsApp ad-reply message. This vulnerability is actively exploited in the wild and carries significant severity. Users should immediately apply vendor-supplied patches in accordance with CISA BOD 26-04 guidance; if mitigations are unavailable, discontinue use of the affected product and evaluate alternative communications platforms.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
+    <id>urn:cybersecnews:item:843</id>
+    <published>2026-12-09T23:09:28.909168+00:00</published>
+    <updated>2026-12-09T23:09:28.909168+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · information-disclosure,rce · CVE-2026-145705&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Windows IIS (Internet Information Services) is affected by CVE-2026-145705, dubbed IIS2Bleed, which allows unauthenticated remote attackers to read sensitive server memory and extract ASP.NET cryptographic keys through a buffer over-read vulnerability in IIS request processing. Exploitation could lead to remote code execution when combined with key material theft, particularly in ASP.NET environments. This is a critical severity vulnerability with active exploitation reported in the wild targeting exposed IIS servers. Administrators should immediately apply Microsoft's security patch when released and restrict network access to IIS servers to trusted networks as an interim mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</title>
+    <id>urn:cybersecnews:item:842</id>
+    <published>2026-12-09T23:09:28.907505+00:00</published>
+    <updated>2026-12-09T23:09:28.907505+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-136270&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A 26-year-old privilege escalation vulnerability (CVE-2026-136270, CVSS 7.8) in glibc versions 2.2 and later allows local attackers to gain elevated privileges through setuid programs on Ubuntu, Debian, and other Linux distributions shipping the affected library. The flaw exists in core glibc functionality and has significant impact given glibc's ubiquitous presence across Linux systems. While no active exploitation in the wild has been reported yet, this is a critical local privilege escalation vector. Ubuntu and Debian have already released patched packages; administrators should prioritize applying glibc security updates immediately across all systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary (CVE-2026-82401)</title>
     <id>urn:cybersecnews:item:841</id>
@@ -479,7 +605,7 @@
     <updated>2026-11-25T18:28:34.711531+00:00</updated>
     <link href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-120705, CVE-2026-129242, CVE-2026-129243, CVE-2026-129244, CVE-2026-129245&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GeoServer versions prior to 2.21.5, 2.22.x before 2.22.3, and 2.23.x before 2.23.1 contain CVE-2024-120705 (CVSS 8.6) and CVE-2024-129243, unauthenticated remote code execution vulnerabilities exploitable through arbitrary file read and expression language injection chains. Active exploitation in the wild has been confirmed by watchTowr researchers. Administrators must immediately patch affected GeoServer installations to the latest patched versions (2.21.5, 2.22.3, or 2.23.1) or implement network-level access controls restricting exposure to untrusted sources.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2024-35233, CVE-2026-120705, CVE-2026-129242, CVE-2026-129243, CVE-2026-129244, CVE-2026-129245&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GeoServer versions prior to 2.21.5, 2.22.x before 2.22.3, and 2.23.x before 2.23.1 contain CVE-2024-120705 (CVSS 8.6) and CVE-2024-129243, unauthenticated remote code execution vulnerabilities exploitable through arbitrary file read and expression language injection chains. Active exploitation in the wild has been confirmed by watchTowr researchers. Administrators must immediately patch affected GeoServer installations to the latest patched versions (2.21.5, 2.22.3, or 2.23.1) or implement network-level access controls restricting exposure to untrusted sources.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability (CVE-2026-131914)</title>
@@ -777,131 +903,5 @@
     <link href="https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-123890, CVE-2026-123903&lt;/em&gt;&lt;/p&gt;&lt;p&gt;VMware vCenter contains a critical authentication bypass vulnerability (CVSS 9.8) allowing network-based attackers to gain unauthorized administrative access without credentials. The flaw affects all supported vCenter versions and has no available workaround. Broadcom has released patches for all supported branches and immediate patching is mandatory given the high severity and network-exploitable nature of this vulnerability.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ruby2ßhell: Remote Code Execution durch 21 ß</title>
-    <id>urn:cybersecnews:item:755</id>
-    <published>2026-11-19T17:07:45.694373+00:00</published>
-    <updated>2026-11-19T17:07:45.694373+00:00</updated>
-    <link href="https://www.heise.de/news/ruby2sshell-Remote-Code-Execution-durch-21-ss-11531365.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Ruby versions prior to 2.7.8, 3.0.6, 3.1.4, and 3.2.2 contain a remote code execution vulnerability in the string-to-symbol conversion mechanism when processing the German character ß (U+00DF). The flaw allows attackers to bypass intended filtering and execute arbitrary code in affected applications including GitLab and Mastodon through specially crafted input exploiting Unicode normalization issues. This is a critical vulnerability with active exploitation reported in the wild. Update Ruby to patched versions 2.7.8, 3.0.6, 3.1.4, 3.2.2 or later immediately, and audit deployed applications for compromised instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/ruby2sshell-Remote-Code-Execution-durch-21-ss-11531365.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Atomic Server: Unauthenticated `/setup` invite grants write access to the entire Drive (CVE-2026-69157)</title>
-    <id>urn:cybersecnews:item:754</id>
-    <published>2026-11-19T06:09:35.814993+00:00</published>
-    <updated>2026-11-19T06:09:35.814993+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-pfwx-xjp4-qxcj" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-69157&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Atomic Server versions prior to patching contain a critical authentication bypass in the `/setup` endpoint that grants unauthenticated attackers write access to the entire Drive. The vulnerability stems from an invite mechanism that ignores the redeemer's identity and only requires possession of the setup URL; an attacker can invoke `GET /setup?public-key=&lt;attacker_key&gt;` to create a new agent with full write permissions. This is actively exploitable in freshly deployed instances and should be treated as critical requiring immediate patching. Users should upgrade to the patched version immediately and consider restricting network access to the `/setup` endpoint if running vulnerable versions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-pfwx-xjp4-qxcj"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Miren Runtime: Authentication bypass in RPC layer: unverified TLS client certificates grant cluster superuser access (CVE-2026-75521)</title>
-    <id>urn:cybersecnews:item:753</id>
-    <published>2026-11-19T06:09:35.814108+00:00</published>
-    <updated>2026-11-19T06:09:35.814108+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-8fh7-7q4q-cq52" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-75521&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Miren Runtime RPC layer (QUIC/HTTP3 on port 8443) fails to verify TLS client certificate chains against the cluster Certificate Authority, allowing any actor with network access to present a forged self-signed certificate and gain superuser cluster access. This is critical severity and exploitable without valid credentials or prior authorization. Patch immediately by updating to a version that validates client certificates against the cluster CA; network segmentation of the RPC listener is a temporary mitigation pending patch deployment.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-8fh7-7q4q-cq52"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Apache Axis: Apache Axis Unsafe Reflection Vulnerability (CVE-2026-90436)</title>
-    <id>urn:cybersecnews:item:752</id>
-    <published>2026-11-19T06:09:35.813210+00:00</published>
-    <updated>2026-11-19T06:09:35.813210+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-90436" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-90436&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache Axis is vulnerable to unsafe reflection (CVE-2026-90436) allowing unauthenticated remote code execution through crafted SOAP fault messages that instantiate attacker-controlled classes present on the classpath. This vulnerability is actively exploited in the wild and carries high severity. Apache Axis is end-of-life/end-of-service; immediate discontinuation or transition to supported alternatives is strongly recommended, or apply mitigations per vendor guidance in compliance with CISA BOD 26-04 prioritization requirements.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90436"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Vanderbilt University Research Electronic Data Capture (REDCap): Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability (CVE-2026-90817)</title>
-    <id>urn:cybersecnews:item:751</id>
-    <published>2026-11-19T06:09:35.812277+00:00</published>
-    <updated>2026-11-19T06:09:35.812277+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-90817" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · code-injection · CVE-2026-90817&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Vanderbilt University REDCap (Research Electronic Data Capture) contains an unauthenticated code injection vulnerability (CVE-2026-90817) allowing arbitrary server-side code execution via crafted HTTP requests to public survey endpoints with manipulated file-path or stream parameters during data import. The vulnerability is actively exploited in the wild and requires knowledge of a valid public survey hash to exploit. Immediately apply vendor-supplied mitigations following CISA BOD 26-04 prioritization guidance, or discontinue use if patches are unavailable; conduct forensics triage on potentially compromised instances and assess internet exposure of affected assets.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90817"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Synology DiskStation Manager (DSM): Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability (CVE-2024-10441)</title>
-    <id>urn:cybersecnews:item:750</id>
-    <published>2026-11-19T06:09:35.811147+00:00</published>
-    <updated>2026-11-19T06:09:35.811147+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-10441" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · improper-encoding-output · CVE-2024-10441&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Synology DiskStation Manager (DSM) and BeeStation OS (BSM) contain an improper output encoding/escaping vulnerability in the system plugin daemon that permits remote arbitrary code execution. This vulnerability (CVE-2024-10441) is actively exploited in the wild and carries critical severity. Organizations must immediately apply vendor-supplied mitigations per CISA BOD 26-04 guidance, prioritizing internet-exposed assets for patching; if patches are unavailable for critical systems, discontinue use or implement network isolation controls.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2024-10441"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19</title>
-    <id>urn:cybersecnews:item:749</id>
-    <published>2026-11-19T06:09:35.810142+00:00</published>
-    <updated>2026-11-19T06:09:35.810142+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · unspecified&lt;/em&gt;&lt;/p&gt;&lt;p&gt;PHP development team announced critical security vulnerabilities affecting all supported PHP versions, with fixes scheduled for November 19, 2026. Specific vulnerability details and affected version numbers were not disclosed in the advisory. Apply all available security patches immediately upon release on November 19, and monitor official PHP channels for detailed vulnerability information and mitigation guidance once patches become available.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Webserver: nginx-Update schließt schwere Lücken</title>
-    <id>urn:cybersecnews:item:748</id>
-    <published>2026-11-19T06:09:35.808349+00:00</published>
-    <updated>2026-11-19T06:09:35.808349+00:00</updated>
-    <link href="https://www.heise.de/news/Webserver-nginx-Update-schliesst-schwere-Luecken-11530216.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability&lt;/em&gt;&lt;/p&gt;&lt;p&gt;nginx has released security updates addressing multiple severe vulnerabilities. The specific flaws are not detailed in the summary but are classified as severe, affecting the globally most-used webserver. Immediate patching is strongly recommended to mitigate the risk of exploitation. Apply available updates to nginx installations without delay.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Webserver-nginx-Update-schliesst-schwere-Luecken-11530216.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>CVE-2026-123007: Critical NGINX HTTP/2 Integer Underflow Leads to RCE (FIXED)</title>
-    <id>urn:cybersecnews:item:747</id>
-    <published>2026-11-18T16:59:05.092023+00:00</published>
-    <updated>2026-11-18T16:59:05.092023+00:00</updated>
-    <link href="https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · integer-underflow · CVE-2026-113425, CVE-2026-118899, CVE-2026-120967, CVE-2026-120993, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-123640, CVE-2026-125283&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE-2026-123007 is a critical integer underflow vulnerability (CWE-191, CVSS 9.2) in nginx HTTP/2 flow-control implementation affecting versions 1.9.5-1.30.6 and 1.31.0-1.31.8 that enables unauthenticated remote code execution with nginx worker privileges. The flaw allows attackers to manipulate HTTP/2 window-update frames to cause the connection send-window counter to exceed protocol limits, eventually triggering memory corruption in TLS output handling via unsafe memcpy operations. Active exploitation requires approximately 128 GB of network traffic (practical only over high-bandwidth connections due to connection timeout constraints) and depends on specific glibc EVEX/YMM memcpy implementations, limiting real-world internet exploitation though it has been proven viable in lab conditions. Immediately apply vendor patches: nginx open source 1.30.7 or 1.31.9; nginx Plus R37.0.8.1 or R37.3.0.1; nginx Plus R34-R36 have no fix available and require upgrade paths.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed"&gt;Read more&lt;/a&gt; · Source: rapid7&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Mustache for Ruby: RCE using built-in method access (CVE-2026-130001)</title>
-    <id>urn:cybersecnews:item:746</id>
-    <published>2026-11-18T16:59:05.090743+00:00</published>
-    <updated>2026-11-18T16:59:05.090743+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-5hrj-7fc3-cmx9" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-130001&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mustache template engine for Ruby versions 1.1.2 and earlier contains a critical remote code execution vulnerability (CVE-2026-130001) that allows attackers to execute arbitrary code by accessing built-in methods through specially crafted templates. The vulnerability has not been confirmed as actively exploited in the wild at this time. Users should immediately update to a patched version beyond 1.1.2; full technical details and proof-of-concept code will be released after a grace period for patching.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-5hrj-7fc3-cmx9"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Apache warns of Roller RCE vulnerability exploited in attacks</title>
-    <id>urn:cybersecnews:item:745</id>
-    <published>2026-11-18T16:59:05.088660+00:00</published>
-    <updated>2026-11-18T16:59:05.088660+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-129448, CVE-2026-82384&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache Roller versions prior to 6.1.3 contain a critical remote code execution vulnerability being actively exploited in the wild. The flaw allows unauthenticated attackers to execute arbitrary code on affected servers. Organizations running Roller should immediately upgrade to version 6.1.3 or later to remediate this exposure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability</title>
-    <id>urn:cybersecnews:item:744</id>
-    <published>2026-11-18T06:07:31.212041+00:00</published>
-    <updated>2026-11-18T06:07:31.212041+00:00</updated>
-    <link href="https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · memory-corruption · CVE-2026-114938&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE-2026-114938 (Java4Shell) is a memory corruption vulnerability in OpenJDK's Base64 decoder affecting Java 17, 21, 25, and 27 on x86-64 processors supporting AVX-512 VBMI; unauthenticated attackers can achieve remote code execution on applications like Jira, Jenkins, and Keycloak. CVSS score is 8.1, and as of November 17, 2026, no active exploitation has been reported, though proof-of-concept code exists and functional exploits are being developed. Patch immediately by updating to fixed builds (e.g., Java 17.0.21.1, 21.0.13.1) released November 17, or apply mitigation flags -XX:-UseBASE64Intrinsics or -XX:UseAVX=2 if patching is delayed. Verify processor capabilities (AVX-512 VBMI support) and check all OpenJDK distributions including Corretto, Temurin, Zulu, and others for updated builds from respective vendors.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability"&gt;Read more&lt;/a&gt; · Source: tenable&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Perforce Puppet Enterprise: Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability (CVE-2026-115731)</title>
-    <id>urn:cybersecnews:item:743</id>
-    <published>2026-11-18T06:07:31.211077+00:00</published>
-    <updated>2026-11-18T06:07:31.211077+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-115731" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · deserialization-rce · CVE-2026-115731&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Perforce Puppet Enterprise is vulnerable to deserialization of untrusted data (CVE-2026-115731) in its report-processing code, allowing attackers with CA-signed agent certificates to execute arbitrary code on Puppet Server by submitting crafted rich-data types via PUT requests. If the certificate authority lacks strong verification, unauthenticated network attackers can obtain valid certificates and exploit this vulnerability. This flaw is actively exploited in the wild and poses critical severity risk. Immediately apply vendor mitigations per CISA BOD 26-04 guidance, prioritizing patching; if unavailable, discontinue use and evaluate discontinuation based on asset internet exposure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-115731"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Critical Java4Shell flaw allows RCE attacks on major Java applications</title>
-    <id>urn:cybersecnews:item:742</id>
-    <published>2026-11-18T06:07:31.209776+00:00</published>
-    <updated>2026-11-18T06:07:31.209776+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenJDK and applications built on it (Jenkins, Atlassian Jira, Confluence, Keycloak) are vulnerable to Java4Shell, a critical remote code execution flaw allowing unauthenticated attackers to execute arbitrary code. The vulnerability affects the core Java runtime and has demonstrated exploit capability in the wild targeting widely deployed enterprise software. Immediate patching of OpenJDK and affected applications is critical; organizations should prioritize updates for internet-facing instances and monitor for exploitation attempts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
 </feed>
