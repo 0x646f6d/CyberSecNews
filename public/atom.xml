@@ -3,7 +3,52 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-09T23:09:28.922254+00:00</updated>
+  <updated>2026-12-10T13:15:44.295115+00:00</updated>
+  <entry>
+    <title>ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability</title>
+    <id>urn:cybersecnews:item:860</id>
+    <published>2026-12-10T13:15:44.295115+00:00</published>
+    <updated>2026-12-10T13:15:44.295115+00:00</updated>
+    <link href="http://www.zerodayinitiative.com/advisories/ZDI-26-1246/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · use-after-free · CVE-2026-140192&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Adobe Acrobat Reader DC contains a use-after-free vulnerability in annotation handling that allows remote attackers to disclose sensitive information with user interaction. CVSS rating is 3.3 (low severity) and no evidence of active exploitation in the wild is indicated. Users should update to the latest patched version of Adobe Acrobat Reader DC when available.&lt;/p&gt;&lt;p&gt;&lt;a href="http://www.zerodayinitiative.com/advisories/ZDI-26-1246/"&gt;Read more&lt;/a&gt; · Source: zdi-published&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
+    <id>urn:cybersecnews:item:859</id>
+    <published>2026-12-10T13:15:44.294181+00:00</published>
+    <updated>2026-12-10T13:15:44.294181+00:00</updated>
+    <link href="http://www.zerodayinitiative.com/advisories/ZDI-26-1249/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · out-of-bounds-write · CVE-2026-140208&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Adobe Acrobat Reader DC contains an out-of-bounds write vulnerability in JBIG2 file parsing that allows remote code execution with a CVSS score of 7.8. The vulnerability requires user interaction—specifically opening a malicious PDF or visiting a compromised page containing a malicious JBIG2 stream. Apply the latest security updates for Acrobat Reader DC immediately; no active in-the-wild exploitation is mentioned, but the low interaction barrier makes this a significant risk.&lt;/p&gt;&lt;p&gt;&lt;a href="http://www.zerodayinitiative.com/advisories/ZDI-26-1249/"&gt;Read more&lt;/a&gt; · Source: zdi-published&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability</title>
+    <id>urn:cybersecnews:item:858</id>
+    <published>2026-12-10T13:15:44.292900+00:00</published>
+    <updated>2026-12-10T13:15:44.292900+00:00</updated>
+    <link href="http://www.zerodayinitiative.com/advisories/ZDI-26-1250/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · command-injection · CVE-2026-136817&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Arista NG Firewall contains a command injection vulnerability in the upload functionality that allows authenticated remote attackers to execute arbitrary code with a CVSS score of 7.2. The vulnerability requires valid authentication credentials to exploit. Organizations running Arista NG Firewall should apply available security patches immediately and implement access controls restricting upload functionality to trusted administrators. No information is currently available regarding active exploitation in the wild.&lt;/p&gt;&lt;p&gt;&lt;a href="http://www.zerodayinitiative.com/advisories/ZDI-26-1250/"&gt;Read more&lt;/a&gt; · Source: zdi-published&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</title>
+    <id>urn:cybersecnews:item:857</id>
+    <published>2026-12-10T13:15:44.291574+00:00</published>
+    <updated>2026-12-10T13:15:44.291574+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Ivanti IT Service Management (ITSM) is under active attack exploiting a critical remote code execution vulnerability (CVSS 10.0) just one day after the vendor released a patch. Threat actors are sending crafted HTTP POST requests with malicious JSON payloads to execute arbitrary code on affected systems. This vulnerability is being actively exploited in the wild with high severity. Organizations running Ivanti ITSM must apply the available patch immediately to prevent compromise.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups</title>
+    <id>urn:cybersecnews:item:856</id>
+    <published>2026-12-10T13:15:44.290137+00:00</published>
+    <updated>2026-12-10T13:15:44.290137+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · memory-corruption&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache HTTP Server versions prior to 2.4.72 contain a critical memory corruption vulnerability in the HTTP/2 module (CVE-2024-39573) triggered during reverse DNS lookups of client addresses, potentially enabling remote code execution. The flaw only affects servers with HTTP/2 enabled and reverse DNS lookups configured, allowing attackers to crash child processes and corrupt memory. This vulnerability is being actively exploited in the wild. Immediately upgrade to Apache 2.4.72 or later; alternatively, disable HTTP/2 or reverse DNS lookups as a temporary mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>When the web shell never lands: Detecting NemesIIS and iis2bleed</title>
     <id>urn:cybersecnews:item:855</id>
@@ -858,50 +903,5 @@
     <link href="https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Drupal has patched a critical remote code execution vulnerability affecting multiple versions of the content management system that allows unauthenticated attackers to execute arbitrary code and compromise affected sites. The vulnerability has high severity with potential for rapid exploitation in the wild following public disclosure. Administrators should apply available security patches immediately and monitor systems for suspicious activity, as exploit code may be developed quickly by threat actors.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks</title>
-    <id>urn:cybersecnews:item:760</id>
-    <published>2026-11-19T17:07:45.699128+00:00</published>
-    <updated>2026-11-19T17:07:45.699128+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CISA has added four actively exploited vulnerabilities to its KEV catalog: Synology DSM, BerriAI LiteLLM, Apache Axis, and Vanderbilt REDCap. These flaws are being leveraged in the wild for ransomware attacks, cryptomining, and LLMjacking operations. Immediate patching is critical for all affected systems; organizations should prioritize updates for these products and implement network segmentation to limit lateral movement. Monitor for suspicious activity indicative of exploitation including unauthorized access, resource consumption spikes, or unexpected process execution.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle</title>
-    <id>urn:cybersecnews:item:759</id>
-    <published>2026-11-19T17:07:45.698405+00:00</published>
-    <updated>2026-11-19T17:07:45.698405+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Remote code execution vulnerabilities in PostgreSQL, MySQL, Oracle, and ClickHouse allow low-privilege database accounts to execute arbitrary code on database servers through memory-corruption bugs triggered by standard SQL queries. These exploits bypass typical access controls, enabling users without table read permissions to achieve server-level code execution. Severity is critical given the attack surface and low privilege requirements; active exploitation in the wild is not yet confirmed. Affected organizations should prioritize patching to the latest versions of these database systems and review database user privilege assignments to enforce principle of least privilege for all accounts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ruby Releases Fixes for 7 Regex and String Flaws, Warns 5 Have Proof-of-Concept RCE</title>
-    <id>urn:cybersecnews:item:758</id>
-    <published>2026-11-19T17:07:45.697418+00:00</published>
-    <updated>2026-11-19T17:07:45.697418+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Ruby addressed seven memory-safety vulnerabilities in its regex engine and string case-conversion functionality, with five confirmed to have proof-of-concept remote code execution exploits. The flaws affect Ruby's core string processing capabilities and are actively exploitable in the wild via crafted input. Update to the latest patched Ruby version immediately as these represent critical severity issues with demonstrated RCE capabilities.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites</title>
-    <id>urn:cybersecnews:item:757</id>
-    <published>2026-11-19T17:07:45.696646+00:00</published>
-    <updated>2026-11-19T17:07:45.696646+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Drupal core contains a critical vulnerability in its installer component that permits unauthenticated attackers to reinstall affected sites under specific conditions, potentially leading to site takeover or remote code execution. The flaw affects uncommon configurations but carries severe impact when exploited. Patch availability was released for all supported Drupal branches as of the disclosure date. All Drupal administrators should immediately update to patched versions; organizations with uncommon configurations allowing installer access should prioritize this update and verify installer is disabled post-installation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Critical VMware vCenter Flaw (CVSS 9.8) Lets Network Attackers Bypass Authentication</title>
-    <id>urn:cybersecnews:item:756</id>
-    <published>2026-11-19T17:07:45.695624+00:00</published>
-    <updated>2026-11-19T17:07:45.695624+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-123890, CVE-2026-123903&lt;/em&gt;&lt;/p&gt;&lt;p&gt;VMware vCenter contains a critical authentication bypass vulnerability (CVSS 9.8) allowing network-based attackers to gain unauthorized administrative access without credentials. The flaw affects all supported vCenter versions and has no available workaround. Broadcom has released patches for all supported branches and immediate patching is mandatory given the high severity and network-exploitable nature of this vulnerability.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
