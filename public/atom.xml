@@ -3,7 +3,79 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-10T13:15:44.295115+00:00</updated>
+  <updated>2026-12-11T07:58:04.784589+00:00</updated>
+  <entry>
+    <title>The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)</title>
+    <id>urn:cybersecnews:item:868</id>
+    <published>2026-12-11T07:58:04.784589+00:00</published>
+    <updated>2026-12-11T07:58:04.784589+00:00</updated>
+    <link href="https://isc.sans.edu/diary/rss/33604" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2024-12847&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Netgear routers are affected by CVE-2024-12847, a 12-year-old unauthenticated remote code execution vulnerability (CVSS 9.8) first disclosed in May 2013 that was formally assigned a CVE identifier only in January 2025. The flaw is actively being exploited in the wild to deploy Monero cryptocurrency miners on compromised devices. Immediate patching is critical; affected organizations and home users should verify their router firmware is up to date and restrict administrative access where possible until patches are applied.&lt;/p&gt;&lt;p&gt;&lt;a href="https://isc.sans.edu/diary/rss/33604"&gt;Read more&lt;/a&gt; · Source: sans-isc&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Kargo: Privilege escalation via Generic Resource Creation API Endpoints (CVE-2026-77624)</title>
+    <id>urn:cybersecnews:item:867</id>
+    <published>2026-12-11T07:58:04.783805+00:00</published>
+    <updated>2026-12-11T07:58:04.783805+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-xx8h-gw9m-m95p" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-77624&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Kargo's generic resource creation API endpoints (`POST`/`PUT /v1beta1/resources` and legacy gRPC equivalents) allow privilege escalation (CVE-2026-77624) by bypassing RBAC permission checks present in the dedicated Role-management layer. An authenticated attacker can create or update RBAC resources to grant themselves elevated permissions without holding those permissions themselves. This is a critical vulnerability actively exploitable through the Kargo CLI's `create -f` and `apply -f` commands. Users should immediately upgrade to a patched version and audit recent resource creation/modification activity for unauthorized privilege escalation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-xx8h-gw9m-m95p"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write (CVE-2026-77402)</title>
+    <id>urn:cybersecnews:item:866</id>
+    <published>2026-12-11T07:58:04.782818+00:00</published>
+    <updated>2026-12-11T07:58:04.782818+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-c84m-p8px-4wpx" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · path-traversal · CVE-2026-77402&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Spiral Framework's session component (CVE-2026-77402) contains a critical path traversal vulnerability in its session ID validation logic. The `Session::validID()` method improperly validates the client-supplied `sid` cookie due to incorrect `preg_match()` comparison, allowing attackers to inject path traversal sequences that bypass the allowlist and reach arbitrary directories. The FileHandler then writes session data to attacker-controlled paths, enabling arbitrary file write. This is critical severity and no information suggests current in-the-wild exploitation, but immediate patching is required; apply the latest security update to spiral/framework and spiral/session packages.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-c84m-p8px-4wpx"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy (CVE-2026-63631)</title>
+    <id>urn:cybersecnews:item:865</id>
+    <published>2026-12-11T07:58:04.782025+00:00</published>
+    <updated>2026-12-11T07:58:04.782025+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-r7g8-78wq-m666" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-63631&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Kubeflow Model Registry (go/github.com/kubeflow/hub) lacks authentication and authorization in its core REST server, relying solely on Istio AuthorizationPolicy for tenant isolation. The shipped Istio policy contains a critical flaw allowing cross-tenant access—any request with a non-empty Authorization header bypasses intended namespace isolation, enabling attackers to access or manipulate models across tenant boundaries. This critical vulnerability is actively exploitable in multi-tenant Kubeflow deployments. Immediately patch Kubeflow to the fixed Istio AuthorizationPolicy configuration and audit all Model Registry instances for unauthorized cross-tenant access; consider implementing additional authentication controls within the Model Registry service itself.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-r7g8-78wq-m666"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-0342)</title>
+    <id>urn:cybersecnews:item:864</id>
+    <published>2026-12-11T07:58:04.781289+00:00</published>
+    <updated>2026-12-11T07:58:04.781289+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass,dos · CVE-2026-0342&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Palo Alto Networks PAN-OS is affected by CVE-2026-0342, an improper cryptographic signature verification flaw in SAML authentication that allows unauthenticated attackers to trigger denial of service or initiate unauthorized requests to internal services. This vulnerability is actively exploited in the wild and carries high severity. Apply vendor-provided mitigations immediately per CISA BOD 26-04 guidance, prioritizing internet-exposed instances; discontinue use if patches are unavailable. Conduct forensic triage and document remediation timelines in compliance with CISA requirements.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577)</title>
+    <id>urn:cybersecnews:item:863</id>
+    <published>2026-12-11T07:58:04.780213+00:00</published>
+    <updated>2026-12-11T07:58:04.780213+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-147577&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability (CVE-2026-147577) allowing unauthenticated attackers to execute administrative commands via crafted HTTP/HTTPS requests. This vulnerability is actively exploited in the wild and carries high severity due to the ability to achieve administrative access without credentials. Apply vendor-supplied patches immediately in accordance with CISA BOD 26-04 prioritization guidance; if patches are unavailable, implement mitigations per vendor instructions or discontinue use. Assess internet exposure of affected assets and document compliance with BOD 26-04 patching timelines.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
+    <id>urn:cybersecnews:item:862</id>
+    <published>2026-12-11T07:58:04.779331+00:00</published>
+    <updated>2026-12-11T07:58:04.779331+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fortinet FortiGate firewalls have been compromised across 238 instances in 27 countries via an exposed ransomware staging server, indicating active exploitation for credential theft and network intrusion preceding ransomware deployment. The campaign demonstrates a credential harvesting technique targeting critical perimeter security devices, with direct impact on enterprise network defense posture. This represents high severity given FortiGate's role as a primary network security control and confirmed active exploitation in the wild. Organizations must immediately audit FortiGate device access logs, enforce credential rotation for affected systems, apply available patches, and implement network segmentation to limit lateral movement from compromised perimeter devices.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
+    <id>urn:cybersecnews:item:861</id>
+    <published>2026-12-11T07:58:04.777489+00:00</published>
+    <updated>2026-12-11T07:58:04.777489+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce,auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Citrix released patches for six critical vulnerabilities affecting NetScaler ADC, NetScaler Gateway, and NetScaler Console that enable remote code execution and authentication bypass attacks. The flaws impact on-premises and cloud-managed instances, with CVSS scores indicating critical severity. No indication provided regarding active exploitation in the wild at time of disclosure. Immediate patching is essential; administrators should apply the latest security updates and review Citrix's advisory for version-specific remediation guidance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability</title>
     <id>urn:cybersecnews:item:860</id>
@@ -65,7 +137,7 @@
     <updated>2026-12-09T23:09:28.921253+00:00</updated>
     <link href="https://isc.sans.edu/diary/rss/33592" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Internet Information Services (IIS) servers are affected by a remote code execution vulnerability tracked as NemesIIS. The flaw allows unauthenticated attackers to execute arbitrary code on vulnerable systems through a network request. This vulnerability is actively exploited in the wild with public exploits available, making it wormable and presenting critical severity. Immediately patch all IIS installations to the latest available security update and implement network-level controls to restrict access to affected servers until patching is complete.&lt;/p&gt;&lt;p&gt;&lt;a href="https://isc.sans.edu/diary/rss/33592"&gt;Read more&lt;/a&gt; · Source: sans-isc&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-105519&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Internet Information Services (IIS) servers are affected by a remote code execution vulnerability tracked as NemesIIS. The flaw allows unauthenticated attackers to execute arbitrary code on vulnerable systems through a network request. This vulnerability is actively exploited in the wild with public exploits available, making it wormable and presenting critical severity. Immediately patch all IIS installations to the latest available security update and implement network-level controls to restrict access to affected servers until patching is complete.&lt;/p&gt;&lt;p&gt;&lt;a href="https://isc.sans.edu/diary/rss/33592"&gt;Read more&lt;/a&gt; · Source: sans-isc&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map() (CVE-2026-85283)</title>
@@ -831,77 +903,5 @@
     <link href="https://github.com/advisories/GHSA-9x8x-crjq-g64h" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-137189, CVE-2026-77359&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Jupyter MCP Server versions using standalone streamable-http mode are vulnerable to DNS rebinding attacks that bypass host validation on custom management routes (CVE-2026-77359). An attacker can craft a malicious website that resolves to localhost/private IPs and send authenticated requests to management endpoints like `/api/connect`, allowing hijacking of the active Jupyter backend without proper origin checks. This is a critical severity vulnerability with active exploitation potential. Users should immediately update jupyter-mcp-server to a patched version and consider implementing network-level protections such as DNS rebinding filters or restricting access to management routes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-9x8x-crjq-g64h"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Daptin: Unauthenticated SQL Injection via the `sort` query parameter on every entity list endpoint (CVE-2026-77367)</title>
-    <id>urn:cybersecnews:item:768</id>
-    <published>2026-11-20T05:56:27.755104+00:00</published>
-    <updated>2026-11-20T05:56:27.755104+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-hq2p-f2vj-v3cm" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sqli · CVE-2026-77367&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Daptin's generic entity list endpoint (`GET /api/&lt;entity&gt;`) is vulnerable to unauthenticated SQL injection through the `sort` query parameter, which is concatenated into raw SQL queries without column validation. This critical vulnerability affects all tables in a Daptin instance and mirrors a previously patched flaw in a sibling code path, suggesting inadequate fix implementation. No information on active exploitation is provided, but given the critical severity and unauthenticated nature, assume hostile interest. Users should immediately upgrade to a patched version and restrict API access through network controls pending an update.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-hq2p-f2vj-v3cm"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Daptin: Broken Access Control (IDOR) in the generic YJS collaboration endpoint (CVE-2026-77369)</title>
-    <id>urn:cybersecnews:item:767</id>
-    <published>2026-11-20T05:56:27.753871+00:00</published>
-    <updated>2026-11-20T05:56:27.753871+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-wj7x-58c2-5793" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · idor · CVE-2026-77369&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Daptin's generic YJS collaboration WebSocket endpoint (`GET /yjs/:documentName`) contains an insecure direct object reference (IDOR) vulnerability allowing any authenticated user to access arbitrary document columns regardless of permissions. The endpoint only checks for session existence rather than enforcing per-resource authorization, enabling privilege escalation and unauthorized data access. This is rated critical severity and has not been confirmed exploited in the wild. Organizations using Daptin should immediately update to the latest patched version and implement additional authorization checks on the YJS endpoint or restrict access to trusted users only.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-wj7x-58c2-5793"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Etherpad: Pre-auth arbitrary file read (CVE-2026-114516)</title>
-    <id>urn:cybersecnews:item:766</id>
-    <published>2026-11-20T05:56:27.752720+00:00</published>
-    <updated>2026-11-20T05:56:27.752720+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-mc8w-wjhw-45x5" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · path-traversal · CVE-2026-114516&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Etherpad (npm/ep_etherpad-lite) contains a critical pre-authentication arbitrary file read vulnerability in its /static/* handler that allows unauthenticated attackers to traverse the filesystem and read any file accessible to the Etherpad process, including sensitive system files like /etc/passwd. The vulnerability exploits path traversal via URL encoding bypass and is particularly severe because the vulnerable endpoint is processed before authentication middleware. No evidence of active exploitation in the wild is provided, but given the critical severity and ease of exploitation, immediate patching is essential. Apply the latest security update from Etherpad's repository and implement access controls restricting the /static/* endpoint if an immediate patch is unavailable.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-mc8w-wjhw-45x5"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ASUS warns of critical hard-coded key flaw in Control Center Express</title>
-    <id>urn:cybersecnews:item:765</id>
-    <published>2026-11-20T05:56:27.751450+00:00</published>
-    <updated>2026-11-20T05:56:27.751450+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · hardcoded-credentials&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ASUS Control Center Express versions prior to 1.7.29 contain critical hard-coded credential vulnerabilities allowing remote attackers to obtain administrative access to the management console and controlled devices. The flaws enable complete compromise of the management infrastructure without authentication. Immediate patching to version 1.7.29 or later is mandatory for all deployments; organizations should prioritize this update as critical given the administrative access exposure and ease of exploitation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It</title>
-    <id>urn:cybersecnews:item:764</id>
-    <published>2026-11-20T05:56:27.749563+00:00</published>
-    <updated>2026-11-20T05:56:27.749563+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Windows lock screen bypass vulnerability dubbed FastUnlock allows local attackers with physical access to execute arbitrary programs without authentication, though privileges are limited to standard user level. The technique exploits Windows accessibility features and has been publicly disclosed as an unpatched zero-day with no current mitigation available from Microsoft. Severity is moderate given the requirement for physical access and limited privilege escalation potential, with no evidence of active exploitation in the wild at this time. Organizations should implement physical access controls, enable BIOS/UEFI passwords, and monitor for suspicious process execution from locked sessions until a patch is released.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Spying on Governments with Zero Lines of Malware: A Custom SoftEther Bridge in Webworm’s Toolkit</title>
-    <id>urn:cybersecnews:item:763</id>
-    <published>2026-11-19T17:07:45.701433+00:00</published>
-    <updated>2026-11-19T17:07:45.701433+00:00</updated>
-    <link href="https://www.rapid7.com/blog/post/tr-spying-on-governments-no-malware-custom-webworms-toolkit-softether-bridge" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2,lateral-movement,persistence&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Webworm APT has deployed a custom-compiled SoftEther VPN Bridge (version 4.44) modified to evade detection through PE metadata spoofing, obfuscated HTTP endpoints (/update/alive.cgi and /update/picture.cgi instead of stock /vpnsvc/ paths), custom PNG watermark replacement, embedded and encrypted configuration files, and removal of detectable artifacts like hamcore.se2. The tool provides persistent remote access and network bridging capabilities to compromised governmental networks, particularly in Europe, with minimal detection by antivirus (only one vendor detected it on VirusTotal at time of analysis). No command execution backdoor was identified; the focus is stealth over additional capability. Defenders should monitor for POST requests to /update/picture.cgi with the custom PNG watermark bytes (89 50 4e 47...), familiarize themselves with legitimate SoftEther behavior, and implement the provided YARA rules and IoCs from Rapid7 Intelligence's GitHub repository to detect this variant and its future evolutions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.rapid7.com/blog/post/tr-spying-on-governments-no-malware-custom-webworms-toolkit-softether-bridge"&gt;Read more&lt;/a&gt; · Source: rapid7&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Jane: Instantiation RCE via query parameter name -&gt; raw PHPDoc */ breakout (jane-php/open-api-3) (CVE-2026-63412)</title>
-    <id>urn:cybersecnews:item:762</id>
-    <published>2026-11-19T17:07:45.700615+00:00</published>
-    <updated>2026-11-19T17:07:45.700615+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-q8v2-3j4h-xg2p" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-63412&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Jane-php (open-api-3) contains a critical remote code execution vulnerability (CVE-2026-63412) where malicious query parameter names can inject PHP code through PHPDoc comment breakout. The generator embeds query parameter names raw into method docblock `@param` annotations, allowing a `*/` sequence to close the docblock early and inject executable PHP code at class body level. This affects the open-api-3 package and is exploitable during code generation if processing untrusted OpenAPI schemas. Update jane-php to the patched version immediately and validate or sanitize all OpenAPI schema inputs before processing.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-q8v2-3j4h-xg2p"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Drupal patches critical RCE flaw, warns exploits may surface quickly</title>
-    <id>urn:cybersecnews:item:761</id>
-    <published>2026-11-19T17:07:45.699847+00:00</published>
-    <updated>2026-11-19T17:07:45.699847+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Drupal has patched a critical remote code execution vulnerability affecting multiple versions of the content management system that allows unauthenticated attackers to execute arbitrary code and compromise affected sites. The vulnerability has high severity with potential for rapid exploitation in the wild following public disclosure. Administrators should apply available security patches immediately and monitor systems for suspicious activity, as exploit code may be developed quickly by threat actors.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
 </feed>
