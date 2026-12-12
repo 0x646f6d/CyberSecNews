@@ -3,7 +3,52 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-11T07:58:04.784589+00:00</updated>
+  <updated>2026-12-12T01:18:09.413474+00:00</updated>
+  <entry>
+    <title>Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability</title>
+    <id>urn:cybersecnews:item:873</id>
+    <published>2026-12-12T01:18:09.413474+00:00</published>
+    <updated>2026-12-12T01:18:09.413474+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-xgmw-vgg5-rr4v" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-135352&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft .NET QUIC implementation on Windows contains a critical remote code execution vulnerability in MsQuic's receive-path reference handling during path updates (CVE-2026-135352). The flaw affects Microsoft.NETCore.App.Runtime across Windows platforms (win-arm64, win-x64, win-x86) and carries CVSS 3.1 critical severity with no reported wild exploitation confirmed in this advisory. Microsoft recommends immediately updating affected .NET runtime packages to patched versions; organizations should prioritize deployment given the critical severity and potential for unauthenticated remote exploitation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Convex-dev/auth: Account takeover via verification-code brute force</title>
+    <id>urn:cybersecnews:item:872</id>
+    <published>2026-12-12T01:18:09.412773+00:00</published>
+    <updated>2026-12-12T01:18:09.412773+00:00</updated>
+    <link href="https://github.com/advisories/GHSA-hmvv-g278-4x95" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The @convex-dev/auth npm package versions 0.0.25 through 0.0.96 contain an authentication weakness allowing unauthenticated attackers to brute-force email and phone verification codes to achieve account takeover via OTP sign-in, email verification, or password reset flows. This is a critical severity vulnerability affecting authentication mechanisms across multiple use cases. Update immediately to version 0.0.98 or later; applications using email or phone verification codes in any form are at risk and should prioritize patching.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-hmvv-g278-4x95"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>FL Studio tells users 'please update' to fix code execution flaw</title>
+    <id>urn:cybersecnews:item:871</id>
+    <published>2026-12-12T01:18:09.411950+00:00</published>
+    <updated>2026-12-12T01:18:09.411950+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;FL Studio versions 2.7 through 2026.1 contain a code execution vulnerability triggered by opening specially crafted .flp project files. This flaw allows arbitrary code execution on affected systems and represents critical severity. Image-Line reports no active exploitation in the wild prior to late 2026, though the widespread version range affected suggests high risk. Users should immediately update to the latest patched version and avoid opening untrusted project files from unknown sources.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Unpatched critical orjson Python library flaws allow code execution</title>
+    <id>urn:cybersecnews:item:870</id>
+    <published>2026-12-12T01:18:09.410873+00:00</published>
+    <updated>2026-12-12T01:18:09.410873+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The orjson Python JSON processing library contains multiple unpatched critical vulnerabilities allowing arbitrary code execution and privilege escalation. These flaws enable attackers to execute malicious code with elevated privileges and access sensitive data, posing immediate risk to applications using the library. No patch is currently available; organizations should immediately audit affected deployments, isolate systems where orjson is used in untrusted data processing contexts, and monitor the project repository for security updates while considering temporary workarounds or alternative libraries if feasible.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data</title>
+    <id>urn:cybersecnews:item:869</id>
+    <published>2026-12-12T01:18:09.409163+00:00</published>
+    <updated>2026-12-12T01:18:09.409163+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · improper-escaping · CVE-2026-140097&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Vite (frontend build tool) contains CVE-2026-140097, a critical improper escaping vulnerability (CVSS 9.1) allowing arbitrary code execution during the build process. Threat actors are actively exploiting this flaw in the wild to deliver Rust-based shellcode loaders that deploy the Havoc C2 framework on compromised systems. Immediate patching to the latest Vite version is critical; users should also audit build pipelines and dependencies for signs of compromise. Organizations should implement strict dependency verification practices and monitor for suspicious Havoc C2 communications.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)</title>
     <id>urn:cybersecnews:item:868</id>
@@ -164,7 +209,7 @@
     <updated>2026-12-09T23:09:28.918125+00:00</updated>
     <link href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · dns-rebinding · CVE-2026-95855&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CircleCI MCP Server npm package fails to validate Host/Origin headers, enabling DNS rebinding attacks against local MCP server instances. A malicious webpage can exploit this to invoke arbitrary MCP tools using the server's stored Personal Access Token (PAT), potentially executing pipelines, workflows, and rollbacks without user consent. Severity is critical with active exploitation likely. Update @circleci/mcp-server-circleci immediately and implement Host/Origin header validation; consider network segmentation to restrict local server access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · dns-rebinding · CVE-2026-95855, CVE-2026-95858&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CircleCI MCP Server npm package fails to validate Host/Origin headers, enabling DNS rebinding attacks against local MCP server instances. A malicious webpage can exploit this to invoke arbitrary MCP tools using the server's stored Personal Access Token (PAT), potentially executing pipelines, workflows, and rollbacks without user consent. Severity is critical with active exploitation likely. Update @circleci/mcp-server-circleci immediately and implement Host/Origin header validation; consider network segmentation to restrict local server access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-jwj7-74jh-p5c4"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner (CVE-2026-95856)</title>
@@ -858,50 +903,5 @@
     <link href="https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-76466&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cisco Expressway is affected by CVE-2024-20766 (CVSS 9.8), a critical unauthenticated remote code execution vulnerability allowing attackers to execute arbitrary code and reach internal networks. The flaw is actively exploited in the wild following public PoC disclosure, demonstrated by a recent breach affecting four devices in a Russian organization. Immediate patching is critical; administrators must apply available security updates and restrict network access to Expressway systems while patches are deployed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts</title>
-    <id>urn:cybersecnews:item:773</id>
-    <published>2026-11-20T16:45:01.300957+00:00</published>
-    <updated>2026-11-20T16:45:01.300957+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · memory-disclosure · CVE-2026-99312&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE-2026-99312 affects Linux KVM hypervisor on AMD processors with nested virtualization enabled, allowing guest VMs to access host memory including other customers' data on shared systems. The vulnerability is severe with demonstrated exploitation potential in cloud environments, as researchers successfully read ~127 GB of memory from DigitalOcean instances. Patch immediately by updating to fixed kernel versions; if immediate patching is not feasible, disable nested virtualization as temporary mitigation on affected AMD hosts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>NLTK incomplete fix: additional JVM/JAR sandbox bypass through unvalidated launcher tokens in java() command arguments (CVE-2026-128138)</title>
-    <id>urn:cybersecnews:item:772</id>
-    <published>2026-11-20T05:56:27.759051+00:00</published>
-    <updated>2026-11-20T05:56:27.759051+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-x8q7-6c7m-52gw" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sandbox-bypass · CVE-2026-128138&lt;/em&gt;&lt;/p&gt;&lt;p&gt;NLTK versions up to 3.10.3 contain an incomplete fix for JVM/JAR sandbox bypass in the java() function; while patched options validation blocks argument files and -jar modes, the caller-provided cmd sequence parameter remains unvalidated and can still be exploited for arbitrary JAR execution. This is a critical vulnerability allowing attackers to bypass Java sandbox restrictions through unvalidated launcher tokens. No evidence of active exploitation in the wild is currently documented. Upgrade to a patched version of NLTK beyond 3.10.3 when available, and audit code using nltk.internals.java() to ensure cmd arguments are properly validated before passing user-controlled input.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-x8q7-6c7m-52gw"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Refitter allows arbitrary code execution through unescaped OpenAPI content-type values (CVE-2026-63344)</title>
-    <id>urn:cybersecnews:item:771</id>
-    <published>2026-11-20T05:56:27.758227+00:00</published>
-    <updated>2026-11-20T05:56:27.758227+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-p32v-8v8j-j534" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · code-injection · CVE-2026-63344&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Refitter (NuGet package) allows arbitrary code execution through improper sanitization of OpenAPI content-type values in generated Refit attributes. An attacker can craft a malicious OpenAPI specification with unescaped quote characters in content-type fields to inject arbitrary C# code, including module initializer methods that execute during assembly load. This is a critical vulnerability and there is no indication of active exploitation in the wild at this time. Users should immediately update Refitter to a patched version; validation and escaping of all OpenAPI specification inputs before code generation is essential.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-p32v-8v8j-j534"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Flyto2 Core: Arbitrary file write via unguarded data.*/file.* modules (incomplete fix of CVE-2026-67429) (CVE-2026-77312)</title>
-    <id>urn:cybersecnews:item:770</id>
-    <published>2026-11-20T05:56:27.757322+00:00</published>
-    <updated>2026-11-20T05:56:27.757322+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-p34x-fmph-9fjx" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · path-traversal · CVE-2026-77312&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Flyto2 Core's data.* and file.* modules contain an arbitrary file write vulnerability (CVE-2026-77312) due to incomplete patching of CVE-2026-67429, allowing authenticated attackers to traverse directory paths and overwrite arbitrary files on the system with CVSS 9.3 severity. The vulnerability enables code execution through file overwrite and escapes sandbox confinement to affect the host filesystem and other components. No indication of active exploitation in the wild at this time. Immediate patching of Flyto2 Core is required; validate that all data and file write modules properly sanitize path inputs and enforce strict sandboxing boundaries.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-p34x-fmph-9fjx"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Jupyter MCP Server: Browser DNS rebinding can hijack the Jupyter backend through management routes (CVE-2026-77359)</title>
-    <id>urn:cybersecnews:item:769</id>
-    <published>2026-11-20T05:56:27.756077+00:00</published>
-    <updated>2026-11-20T05:56:27.756077+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-9x8x-crjq-g64h" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-137189, CVE-2026-77359&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Jupyter MCP Server versions using standalone streamable-http mode are vulnerable to DNS rebinding attacks that bypass host validation on custom management routes (CVE-2026-77359). An attacker can craft a malicious website that resolves to localhost/private IPs and send authenticated requests to management endpoints like `/api/connect`, allowing hijacking of the active Jupyter backend without proper origin checks. This is a critical severity vulnerability with active exploitation potential. Users should immediately update jupyter-mcp-server to a patched version and consider implementing network-level protections such as DNS rebinding filters or restricting access to management routes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-9x8x-crjq-g64h"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
   </entry>
 </feed>
