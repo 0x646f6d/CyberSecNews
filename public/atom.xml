@@ -3,7 +3,16 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-12T01:18:09.413474+00:00</updated>
+  <updated>2026-12-13T11:54:11.717979+00:00</updated>
+  <entry>
+    <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
+    <id>urn:cybersecnews:item:874</id>
+    <published>2026-12-13T11:54:11.717979+00:00</published>
+    <updated>2026-12-13T11:54:11.717979+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;China-linked threat actor StormBamboo is conducting spear-phishing campaigns against Tibetan organizations using Nepal-Tibet flood-related lures to distribute the Sliver command-and-control implant. The campaign targets over 200 entities with socially engineered emails exploiting recent geopolitical events, indicating active espionage operations against regional organizations. Sliver is a sophisticated post-exploitation framework functionally similar to Cobalt Strike, enabling remote code execution and lateral movement. Organizations should implement email filtering and security awareness training focused on geopolitical lure detection; apply endpoint detection and response (EDR) tools to identify Sliver execution patterns; and isolate any compromised systems for forensic analysis.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability</title>
     <id>urn:cybersecnews:item:873</id>
@@ -894,14 +903,5 @@
     <link href="https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;F5 BIG-IP is affected by five critical vulnerabilities allowing remote code execution and denial-of-service attacks. The flaws enable unauthenticated attackers to execute arbitrary code or crash affected devices through network-accessible interfaces. F5 has released emergency patches and recommends immediate application; these vulnerabilities carry high severity and pose significant risk to network infrastructure. Prioritize patching all BIG-IP instances, particularly those exposed to untrusted networks, and monitor for exploitation attempts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network</title>
-    <id>urn:cybersecnews:item:774</id>
-    <published>2026-11-20T16:45:01.302410+00:00</published>
-    <updated>2026-11-20T16:45:01.302410+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-76466&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cisco Expressway is affected by CVE-2024-20766 (CVSS 9.8), a critical unauthenticated remote code execution vulnerability allowing attackers to execute arbitrary code and reach internal networks. The flaw is actively exploited in the wild following public PoC disclosure, demonstrated by a recent breach affecting four devices in a Russian organization. Immediate patching is critical; administrators must apply available security updates and restrict network access to Expressway systems while patches are deployed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
