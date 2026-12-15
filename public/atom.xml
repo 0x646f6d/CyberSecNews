@@ -3,7 +3,25 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-13T11:54:11.717979+00:00</updated>
+  <updated>2026-12-15T04:33:29.203396+00:00</updated>
+  <entry>
+    <title>Critical Python fastcore flaw unpatched 5 months after disclosure</title>
+    <id>urn:cybersecnews:item:876</id>
+    <published>2026-12-15T04:33:29.203396+00:00</published>
+    <updated>2026-12-15T04:33:29.203396+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Python library fastcore contains a critical arbitrary code execution vulnerability via deserialization that has remained unpatched for five months following responsible disclosure. The flaw allows unauthenticated attackers to execute arbitrary code when processing untrusted pickled objects, affecting applications using fastcore for model loading or data processing. While no widespread active exploitation in the wild has been confirmed, the availability of POC code and extended disclosure timeline elevate risk. Affected users should immediately upgrade fastcore once patches are released, switch to alternative serialization formats (avoiding pickle for untrusted input), or implement strict input validation and sandboxing for any deserialization operations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers poison Popup Maker plugin feed to backdoor WordPress websites</title>
+    <id>urn:cybersecnews:item:875</id>
+    <published>2026-12-15T04:33:29.199810+00:00</published>
+    <updated>2026-12-15T04:33:29.199810+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · supply-chain-attack&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The Popup Maker WordPress plugin was compromised via its official notification feed in a supply-chain attack distributing malicious JavaScript to inject backdoors into websites. The attack leveraged the plugin's trusted update mechanism to deliver arbitrary code with high impact potential, as affected sites could be fully compromised. This vulnerability is actively exploited in the wild. Website administrators should immediately update Popup Maker to the latest patched version and audit sites for injected malicious code or unauthorized access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
     <id>urn:cybersecnews:item:874</id>
@@ -885,23 +903,5 @@
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-42884" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · injection · CVE-2025-42884&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SAP NetWeaver Enterprise Portal is vulnerable to improper neutralization of special elements in JNDI query logic (CVE-2025-42884), allowing unauthenticated attackers to disclose or modify server information through injected JNDI environment properties or malicious URLs. This vulnerability is actively exploited in the wild with high severity impact. Immediately apply SAP's vendor-supplied mitigations and prioritize patching per CISA BOD 26-04 requirements; discontinue use if patches are unavailable. Conduct forensic triage and assess internet exposure of affected NetWeaver instances to determine remediation urgency.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2025-42884"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Fabio: Access-control bypass through unnormalized request paths (CVE-2026-104099)</title>
-    <id>urn:cybersecnews:item:776</id>
-    <published>2026-11-20T16:45:01.303402+00:00</published>
-    <updated>2026-11-20T16:45:01.303402+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-4hrh-34w3-5ww8" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-104099&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fabio load balancer is vulnerable to access-control bypass (CVE-2026-104099, critical severity) due to improper path normalization during route selection. Attackers can bypass authentication and authorization gates by submitting requests with unnormalized paths (dot-segments, encoded-dots, or double-slashes) that select different routes than the operator-configured protected paths, with the backend normalizing the path and serving protected resources. The vulnerability is unauthenticated and represents complete ACL bypass with confirmed exploitability. Operators must immediately upgrade to a patched version and audit access logs for path-variant exploitation attempts; consider implementing external request path normalization or WAF rules as interim mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-4hrh-34w3-5ww8"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>F5 releases emergency patches for critical BIG-IP RCE flaws</title>
-    <id>urn:cybersecnews:item:775</id>
-    <published>2026-11-20T16:45:01.303014+00:00</published>
-    <updated>2026-11-20T16:45:01.303014+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;F5 BIG-IP is affected by five critical vulnerabilities allowing remote code execution and denial-of-service attacks. The flaws enable unauthenticated attackers to execute arbitrary code or crash affected devices through network-accessible interfaces. F5 has released emergency patches and recommends immediate application; these vulnerabilities carry high severity and pose significant risk to network infrastructure. Prioritize patching all BIG-IP instances, particularly those exposed to untrusted networks, and monitor for exploitation attempts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
 </feed>
