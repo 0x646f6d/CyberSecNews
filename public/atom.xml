@@ -3,7 +3,223 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-16T03:30:24.632961+00:00</updated>
+  <updated>2026-12-16T18:44:18.532449+00:00</updated>
+  <entry>
+    <title>Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak</title>
+    <id>urn:cybersecnews:item:902</id>
+    <published>2026-12-16T18:44:18.532449+00:00</published>
+    <updated>2026-12-16T18:44:18.532449+00:00</updated>
+    <link href="https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · ai-security-testing&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Metasploit Framework now integrates NVIDIA garak, an open-source LLM vulnerability scanner, allowing penetration testers to test AI endpoints directly from msfconsole alongside infrastructure assessments. The integration adds 190+ probes targeting LLM weaknesses including jailbreaks, prompt injection, token smuggling, and data leakage, applicable to both bare models and full applications with guardrails. This is a new offensive security capability rather than a vulnerability disclosure; it enhances existing Metasploit modules for AI serving software (Langflow, Ollama, LiteLLM) and consolidates findings in the Metasploit database. Organizations running AI endpoints should leverage this tool to identify susceptibility to LLM attacks, then apply mitigations such as system prompt hardening, guardrail components, and endpoint access restrictions, with repeated testing to validate fixes given the probabilistic nature of model behavior.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak"&gt;Read more&lt;/a&gt; · Source: rapid7&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability (CVE-2026-131524)</title>
+    <id>urn:cybersecnews:item:901</id>
+    <published>2026-12-16T18:44:18.531727+00:00</published>
+    <updated>2026-12-16T18:44:18.531727+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131524" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · heap-buffer-overflow · CVE-2026-131524&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cisco Secure Firewall ASA and FTD software contain a heap-based buffer overflow vulnerability (CVE-2026-131524) allowing unauthenticated remote code execution. This vulnerability is actively exploited in the wild. Apply vendor-supplied mitigations immediately per CISA BOD 26-04 prioritization guidance; discontinue use if patches are unavailable. Conduct forensics triage on affected systems and assess internet exposure for all ASA/FTD deployments.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131524"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability (CVE-2022-0342)</title>
+    <id>urn:cybersecnews:item:900</id>
+    <published>2026-12-16T18:44:18.530945+00:00</published>
+    <updated>2026-12-16T18:44:18.530945+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2022-0342&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability (CVE-2022-0342) allowing unauthenticated remote attackers to bypass web authentication and gain administrative access via a flawed CGI access control mechanism. This vulnerability is actively exploited in the wild with high severity. Apply vendor-supplied patches immediately per CISA BOD 26-04 guidance, prioritizing internet-exposed devices, or discontinue use if mitigations are unavailable.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2022-0342"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability (CVE-2023-45648)</title>
+    <id>urn:cybersecnews:item:899</id>
+    <published>2026-12-16T18:44:18.530159+00:00</published>
+    <updated>2026-12-16T18:44:18.530159+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2023-45648" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · http-request-smuggling · CVE-2023-45648&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache Tomcat is vulnerable to improper input validation in HTTP trailer header parsing (CVE-2023-45648), enabling request smuggling attacks when deployed behind reverse proxies. An unauthenticated remote attacker can craft malicious trailer headers to cause Tomcat to interpret a single request as multiple requests. This vulnerability is actively exploited in the wild and carries high severity. Apply vendor patches immediately in accordance with CISA BOD 26-04 guidance; discontinue use if mitigations are unavailable.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2023-45648"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability (CVE-2024-37152)</title>
+    <id>urn:cybersecnews:item:898</id>
+    <published>2026-12-16T18:44:18.529195+00:00</published>
+    <updated>2026-12-16T18:44:18.529195+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-37152" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2024-37152&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Argo CD is affected by an improper authentication vulnerability (CVE-2024-37152) that permits unauthenticated access to the /api/v1/settings endpoint, exposing the passwordPattern configuration setting. This vulnerability is actively exploited in the wild and carries significant severity. Apply vendor-supplied mitigations immediately per CISA BOD 26-04 guidance, prioritizing internet-exposed instances; discontinue use if patches remain unavailable. Conduct forensic triage on potentially compromised systems and verify authentication controls across all Argo CD deployments.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2024-37152"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Liferay Portal and DXP: Liferay Portal and DXP Open Redirect Vulnerability (CVE-2024-25608)</title>
+    <id>urn:cybersecnews:item:897</id>
+    <published>2026-12-16T18:44:18.528469+00:00</published>
+    <updated>2026-12-16T18:44:18.528469+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-25608" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · open-redirect · CVE-2024-25608&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Liferay Portal and Liferay DXP are vulnerable to CVE-2024-25608, an open redirect flaw allowing attackers to bypass validation and redirect users to arbitrary external URLs. This vulnerability is actively exploited in the wild. Apply vendor-supplied patches immediately per CISA BOD 26-04 prioritization guidance; for cloud deployments without available mitigations, discontinue service use. Assess internet exposure for each affected instance and ensure timely patching compliance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2024-25608"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>ADOdb ADOdb: ADOdb SQL Injection Vulnerability (CVE-2025-46337)</title>
+    <id>urn:cybersecnews:item:896</id>
+    <published>2026-12-16T18:44:18.527747+00:00</published>
+    <updated>2026-12-16T18:44:18.527747+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-46337" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sqli · CVE-2025-46337&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ADOdb's pg_insert_id() method contains an SQL injection vulnerability affecting PostgreSQL database connections when processing unsanitized user-supplied data. This vulnerability is actively exploited in the wild and carries significant severity due to arbitrary SQL execution capabilities. Apply vendor-supplied mitigations immediately per CISA BOD 26-04 guidance, prioritizing internet-facing systems; discontinue use if patches remain unavailable. Assess each affected asset's exposure level and implement the corresponding patching timeline as mandated by BOD 26-04.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2025-46337"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability (CVE-2025-4123)</title>
+    <id>urn:cybersecnews:item:895</id>
+    <published>2026-12-16T18:44:18.526991+00:00</published>
+    <updated>2026-12-16T18:44:18.526991+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4123" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · xss,open-redirect · CVE-2025-4123&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Grafana versions prior to patched releases contain a cross-site scripting vulnerability involving client-side path traversal and open redirect flaws that allow attackers to redirect users to malicious sites and execute arbitrary JavaScript in their browsers. If the Image Renderer plugin is installed, the vulnerability can enable server-side request forgery and unauthorized resource access. CISA has confirmed active exploitation in the wild, designating this as a critical vulnerability requiring immediate remediation. Apply vendor-provided patches urgently per CISA BOD 26-04 guidance, or discontinue use if mitigations are unavailable; prioritize internet-facing Grafana instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2025-4123"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability (CVE-2025-4576)</title>
+    <id>urn:cybersecnews:item:894</id>
+    <published>2026-12-16T18:44:18.526076+00:00</published>
+    <updated>2026-12-16T18:44:18.526076+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-4576" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · xss · CVE-2025-4576&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Liferay Portal and Liferay DXP are affected by CVE-2025-4576, a reflected cross-site scripting vulnerability in the blogs component that allows unauthenticated attackers to inject malicious JavaScript through blog entry cover image captions. The vulnerability is actively exploited in the wild. Apply vendor-provided patches immediately per CISA BOD 26-04 prioritization guidance, or discontinue use if mitigations are unavailable. Organizations should assess internet exposure and ensure compliance with BOD 26-04 patching timelines.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2025-4576"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Adobe Experience Manager: Adobe Experience Manager Server-Side Request Forgery Vulnerability (CVE-2025-54249)</title>
+    <id>urn:cybersecnews:item:893</id>
+    <published>2026-12-16T18:44:18.525324+00:00</published>
+    <updated>2026-12-16T18:44:18.525324+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-54249" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · ssrf · CVE-2025-54249&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Adobe Experience Manager contains a server-side request forgery (SSRF) vulnerability (CVE-2025-54249) that allows low-privileged attackers to manipulate server-side requests, bypass security controls, and gain unauthorized read access to sensitive data. This vulnerability is actively exploited in the wild and carries high severity. Organizations must immediately apply vendor-supplied patches in accordance with CISA BOD 26-04 prioritization guidelines, or discontinue use of the affected product if mitigations are unavailable. For cloud deployments, evaluate internet exposure and implement required security updates without delay.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2025-54249"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability (CVE-2026-41225)</title>
+    <id>urn:cybersecnews:item:892</id>
+    <published>2026-12-16T18:44:18.524647+00:00</published>
+    <updated>2026-12-16T18:44:18.524647+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-41225" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-abuse · CVE-2026-41225&lt;/em&gt;&lt;/p&gt;&lt;p&gt;F5 BIG-IP iControl REST API contains an incorrect use of privileged APIs vulnerability (CVE-2026-41225) allowing authenticated attackers with Manager role or higher to create configuration objects executing arbitrary commands. This vulnerability is actively exploited in the wild and carries high severity due to post-authentication remote code execution capability. Immediately apply F5's vendor-supplied mitigations and patches in accordance with CISA BOD 26-04 prioritization guidance; organizations must assess internet exposure and discontinue use if mitigations are unavailable. Prioritize this remediation for internet-facing BIG-IP instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-41225"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-58073)</title>
+    <id>urn:cybersecnews:item:891</id>
+    <published>2026-12-16T18:44:18.523891+00:00</published>
+    <updated>2026-12-16T18:44:18.523891+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-58073&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Veeam Service Provider Console is vulnerable to authentication bypass via alternate path or channel (CVE-2026-58073), allowing unauthenticated attackers to impersonate managed agents and steal their credentials. This vulnerability is actively exploited in the wild and carries high severity. Immediately apply vendor-supplied patches or mitigations per CISA BOD 26-04 guidance; if unavailable, discontinue use of the affected product. Conduct forensics triage on internet-exposed instances and prioritize remediation based on network exposure and BOD 26-04 risk framework.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-58073"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-86934)</title>
+    <id>urn:cybersecnews:item:890</id>
+    <published>2026-12-16T18:44:18.522896+00:00</published>
+    <updated>2026-12-16T18:44:18.522896+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-86934&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Claris FileMaker Server is affected by an authorization bypass vulnerability (CVE-2026-86934) wherein requests with extended privilege headers can circumvent disabled Custom Web Publishing with XML settings to access the XML Web Publishing interface. This vulnerability is actively exploited in the wild and carries high severity. Apply vendor-supplied mitigations immediately per CISA BOD 26-04 guidance, ensuring patching compliance; discontinue use if mitigations are unavailable. Evaluate internet exposure of all affected assets and implement forensic triage requirements as outlined by CISA.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-86934"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability (CVE-2025-29927)</title>
+    <id>urn:cybersecnews:item:889</id>
+    <published>2026-12-16T18:44:18.522217+00:00</published>
+    <updated>2026-12-16T18:44:18.522217+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2025-29927&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Vercel Next.js contains an improper authorization vulnerability (CVE-2025-29927) that allows attackers to bypass middleware-enforced authorization checks and gain unauthorized access to protected resources. The vulnerability is actively exploited in the wild and listed on CISA's KEV catalog. Apply vendor-supplied patches immediately; if unavailable, implement alternative authorization controls outside middleware or discontinue use. Organizations should prioritize this remediation and follow BOD 22-01 guidance for cloud service security.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability (CVE-2024-3157)</title>
+    <id>urn:cybersecnews:item:888</id>
+    <published>2026-12-16T18:44:18.521493+00:00</published>
+    <updated>2026-12-16T18:44:18.521493+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2024-3157" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · out-of-bounds-write · CVE-2024-3157&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE-2024-3157 affects Google Chromium and derivative browsers (Chrome, Edge, Opera) and contains an out-of-bounds write flaw in the Compositing component exploitable by attackers who have compromised the GPU process to achieve sandbox escape via UI gestures. This vulnerability is actively exploited in the wild with high severity due to its sandbox escape capability. Immediately apply vendor patches in accordance with CISA BOD 26-04 guidance, prioritizing systems with internet exposure; discontinue use if mitigations unavailable.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2024-3157"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-26771)</title>
+    <id>urn:cybersecnews:item:887</id>
+    <published>2026-12-16T18:44:18.520818+00:00</published>
+    <updated>2026-12-16T18:44:18.520818+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-26771" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · out-of-bounds-write · CVE-2022-26771&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE-2022-26771 affects Apple iOS, iPadOS, watchOS, and tvOS via an out-of-bounds write vulnerability in the IOSurfaceAccelerator component that enables malicious applications to execute arbitrary code with kernel privileges. This vulnerability is actively exploited in the wild. Apply security updates immediately per Apple's vendor instructions and comply with CISA BOD 26-04 prioritization guidance; discontinue use if patches are unavailable. Conduct forensics triage on affected assets and assess internet exposure to determine patch priority and timeline.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2022-26771"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability (CVE-2022-32793)</title>
+    <id>urn:cybersecnews:item:886</id>
+    <published>2026-12-16T18:44:18.519760+00:00</published>
+    <updated>2026-12-16T18:44:18.519760+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2022-32793" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · out-of-bounds-write · CVE-2022-32793&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE-2022-32793 affects Apple iOS, iPadOS, macOS, tvOS, and watchOS through an out-of-bounds write vulnerability in GPU Drivers that enables kernel memory disclosure. This vulnerability is actively exploited in the wild and carries significant severity. Apply available security updates immediately per vendor guidance and CISA BOD 26-04 prioritization requirements; discontinue service if patches cannot be deployed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2022-32793"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>CISA warns of critical VMware vCenter Server flaw exploited in attacks</title>
+    <id>urn:cybersecnews:item:885</id>
+    <published>2026-12-16T18:44:18.518989+00:00</published>
+    <updated>2026-12-16T18:44:18.518989+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;VMware vCenter Server and ONLYOFFICE Workspace contain critical vulnerabilities allowing unauthenticated remote code execution. These flaws are actively exploited in the wild by threat actors to gain unauthorized access and execute arbitrary commands on affected systems. CISA has issued an alert indicating widespread exploitation. Organizations running affected versions should apply vendor patches immediately and implement network segmentation to restrict vCenter access to trusted administrators only.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>24-year-old Oracle24Shell database flaw lets remote hackers run commands</title>
+    <id>urn:cybersecnews:item:884</id>
+    <published>2026-12-16T18:44:18.518233+00:00</published>
+    <updated>2026-12-16T18:44:18.518233+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Critical pre-authentication RCE vulnerability in Oracle Database default configuration discovered after 24 years of exposure. The flaw permits remote attackers to execute arbitrary commands with system-level privileges without authentication. No evidence of active exploitation in the wild at time of disclosure, but severity is extreme given the attack's pre-auth nature and default enablement. Apply the latest Oracle Database security patches immediately and audit systems for indicators of compromise; consider disabling affected services if patching is delayed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</title>
+    <id>urn:cybersecnews:item:883</id>
+    <published>2026-12-16T18:44:18.517464+00:00</published>
+    <updated>2026-12-16T18:44:18.517464+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-120017&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SAP NetWeaver AS ABAP and ABAP Platform contain CVE-2026-120017, a critical authentication bypass flaw (CVSS 10.0) that allows unauthenticated attackers to gain unauthorized access to privileged accounts and sensitive systems. This maximum-severity vulnerability is currently being exploited in active attacks by threat actors in the wild. SAP released patches last month; organizations must immediately apply security updates to affected SAP NetWeaver installations to prevent compromise of mission-critical business processes and data.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images</title>
+    <id>urn:cybersecnews:item:882</id>
+    <published>2026-12-16T18:44:18.516512+00:00</published>
+    <updated>2026-12-16T18:44:18.516512+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-151084&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GitLab CE and EE are vulnerable to CVE-2026-151084, a critical flaw in Image::ExifTool (Perl versions 13.20–13.67) that allows arbitrary code execution through crafted image files. The vulnerability enables attackers to bypass input validation and execute malicious Perl code when processing specially crafted images. Exploitation in the wild has not been confirmed, but the critical CVSS rating warrants immediate patching. Organizations should update GitLab and Image::ExifTool to patched versions (13.68 and later) and implement strict input validation on image uploads as interim mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</title>
+    <id>urn:cybersecnews:item:881</id>
+    <published>2026-12-16T18:44:18.515810+00:00</published>
+    <updated>2026-12-16T18:44:18.515810+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · backdoor&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Pendlock is a Rust-based backdoor deployed in targeted intrusions against U.K. and Italian organizations since October 2026, featuring host fingerprinting to execute only on operator-approved machines, thereby evading detection on non-targeted systems. The malware uses a staged delivery model where the server validates target devices before payload execution, reducing exposure to security analysis. Severity appears moderate with limited observed deployments; no widespread exploitation in the wild has been reported. Organizations should implement network-level monitoring for suspicious Rust-based processes, enforce strict endpoint detection and response (EDR) capabilities, and monitor for unusual fingerprinting behavior or pending command-and-control communications.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</title>
+    <id>urn:cybersecnews:item:880</id>
+    <published>2026-12-16T18:44:18.514995+00:00</published>
+    <updated>2026-12-16T18:44:18.514995+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · firmware-backdoor&lt;/em&gt;&lt;/p&gt;&lt;p&gt;German BSI is using the Keenadu backdoor itself to display security warnings on infected budget Android tablets, leveraging rerouted command connections to its own servers. Keenadu is a factory-installed firmware backdoor affecting low-cost tablets, enabling remote code execution and device compromise at the hardware level. This represents an active, widespread threat with devices compromised before user purchase, though exploitation details and current wild activity levels are not specified in available information. Users with affected budget Android tablets should contact manufacturers for firmware updates or device replacements; BSI's approach demonstrates the severity by repurposing the backdoor for remediation purposes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Sandbox-Ausbruch: Zero-Day-Exploit ermöglicht App-Datenklau unter iOS</title>
+    <id>urn:cybersecnews:item:879</id>
+    <published>2026-12-16T18:44:18.513732+00:00</published>
+    <updated>2026-12-16T18:44:18.513732+00:00</updated>
+    <link href="https://www.golem.de/news/sandbox-ausbruch-zero-day-exploit-ermoeglicht-app-datenklau-unter-ios-2612-216441.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sandbox-escape&lt;/em&gt;&lt;/p&gt;&lt;p&gt;iOS sandbox escape zero-day vulnerability allows malicious apps to access data from other applications, bypassing Apple's application isolation mechanisms. The vulnerability has reportedly been known to Apple for several months without public disclosure or patching. Severity is critical given the ability to exfiltrate sensitive user data across app boundaries, with active exploitation potential in the wild through trojanized applications. Users should immediately update to the latest iOS version once a patch is released; until then, avoid installing apps from untrusted sources and monitor for suspicious application behavior.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.golem.de/news/sandbox-ausbruch-zero-day-exploit-ermoeglicht-app-datenklau-unter-ios-2612-216441.html"&gt;Read more&lt;/a&gt; · Source: golem-security&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs</title>
     <id>urn:cybersecnews:item:878</id>
@@ -11,7 +227,7 @@
     <updated>2026-12-16T03:30:24.632961+00:00</updated>
     <link href="https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · multiple&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Oracle's December 2026 Critical Security Patch Update addresses 281 CVEs across 21 product families with 305 patches, including 40 critical-severity issues (13.1% of total patches). Oracle Communications and Fusion Middleware are most heavily affected, with 90 and 36 remote exploitable vulnerabilities without authentication respectively. No indication of active exploitation in the wild is provided in this advisory. Organizations should immediately prioritize patching critical and high-severity vulnerabilities (63.9% of patches), particularly those in Communications and Fusion Middleware products that allow unauthenticated remote exploitation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves"&gt;Read more&lt;/a&gt; · Source: tenable&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · multiple · CVE-2026-127507&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Oracle's December 2026 Critical Security Patch Update addresses 281 CVEs across 21 product families with 305 patches, including 40 critical-severity issues (13.1% of total patches). Oracle Communications and Fusion Middleware are most heavily affected, with 90 and 36 remote exploitable vulnerabilities without authentication respectively. No indication of active exploitation in the wild is provided in this advisory. Organizations should immediately prioritize patching critical and high-severity vulnerabilities (63.9% of patches), particularly those in Communications and Fusion Middleware products that allow unauthenticated remote exploitation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves"&gt;Read more&lt;/a&gt; · Source: tenable&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability (CVE-2026-142119)</title>
@@ -146,7 +362,7 @@
     <updated>2026-12-11T07:58:04.780213+00:00</updated>
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-147577&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability (CVE-2026-147577) allowing unauthenticated attackers to execute administrative commands via crafted HTTP/HTTPS requests. This vulnerability is actively exploited in the wild and carries high severity due to the ability to achieve administrative access without credentials. Apply vendor-supplied patches immediately in accordance with CISA BOD 26-04 prioritization guidance; if patches are unavailable, implement mitigations per vendor instructions or discontinue use. Assess internet exposure of affected assets and document compliance with BOD 26-04 patching timelines.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-142383, CVE-2026-147577&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability (CVE-2026-147577) allowing unauthenticated attackers to execute administrative commands via crafted HTTP/HTTPS requests. This vulnerability is actively exploited in the wild and carries high severity due to the ability to achieve administrative access without credentials. Apply vendor-supplied patches immediately in accordance with CISA BOD 26-04 prioritization guidance; if patches are unavailable, implement mitigations per vendor instructions or discontinue use. Assess internet exposure of affected assets and document compliance with BOD 26-04 patching timelines.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
@@ -209,7 +425,7 @@
     <updated>2026-12-10T13:15:44.290137+00:00</updated>
     <link href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · memory-corruption&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache HTTP Server versions prior to 2.4.72 contain a critical memory corruption vulnerability in the HTTP/2 module (CVE-2024-39573) triggered during reverse DNS lookups of client addresses, potentially enabling remote code execution. The flaw only affects servers with HTTP/2 enabled and reverse DNS lookups configured, allowing attackers to crash child processes and corrupt memory. This vulnerability is being actively exploited in the wild. Immediately upgrade to Apache 2.4.72 or later; alternatively, disable HTTP/2 or reverse DNS lookups as a temporary mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · memory-corruption · CVE-2024-38474&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache HTTP Server versions prior to 2.4.72 contain a critical memory corruption vulnerability in the HTTP/2 module (CVE-2024-39573) triggered during reverse DNS lookups of client addresses, potentially enabling remote code execution. The flaw only affects servers with HTTP/2 enabled and reverse DNS lookups configured, allowing attackers to crash child processes and corrupt memory. This vulnerability is being actively exploited in the wild. Immediately upgrade to Apache 2.4.72 or later; alternatively, disable HTTP/2 or reverse DNS lookups as a temporary mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>When the web shell never lands: Detecting NemesIIS and iis2bleed</title>
@@ -687,221 +903,5 @@
     <link href="https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cacti network monitoring software is vulnerable to an unauthenticated remote code execution zero-day exploitable via four HTTP requests from guest access, tracked as 4HTTP2SHELL/4HTTP2ROOT. The vulnerability chains multiple weaknesses to achieve command execution as the Cacti server process without authentication. This poses critical severity risk as it requires no credentials and has a publicly available proof-of-concept. Organizations running Cacti should immediately apply available security patches and consider disabling guest access or restricting network access to the application until patched.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>SYS010 malware abuses browser management to spy on Gmail, Outlook</title>
-    <id>urn:cybersecnews:item:802</id>
-    <published>2026-11-26T18:09:58.212887+00:00</published>
-    <updated>2026-11-26T18:09:58.212887+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · infostealer&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SYS010 infostealer malware, delivered via Meta advertisements, abuses browser management enrollment to force installation of credential-stealing extensions targeting Gmail and Outlook accounts. The malware leverages enterprise browser management policies to bypass typical extension install warnings and gain persistent access to email data. This represents a moderate-to-high severity threat given its ability to harvest sensitive communications at scale through legitimate-appearing ad campaigns. Immediate actions include blocking known malicious ads on Meta, implementing browser policies that restrict unauthorized management enrollment, educating users to verify extension sources before installation, and monitoring for suspicious browser management registration on corporate endpoints.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Remus malware steals Gmail messages via fake Google Sheets extension</title>
-    <id>urn:cybersecnews:item:801</id>
-    <published>2026-11-26T18:09:58.211450+00:00</published>
-    <updated>2026-11-26T18:09:58.211450+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · infostealer&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Remus infostealer targets Gmail users via malicious Chrome extensions that hijack email messages and exfiltrate them to attacker infrastructure. The operators falsely marketed this capability as a zero-day vulnerability in Gmail, though it functions as a social engineering attack exploiting user trust in browser extensions. Severity is high as victims lose confidentiality of sensitive email communications; active exploitation in the wild is confirmed. Users should immediately audit installed Chrome extensions for suspicious entries, disable or remove untrusted extensions, enable Chrome Sync security checkup, and consider using Google's Advanced Protection Program for high-risk accounts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Palo Alto: Angreifer attackieren öffentlich erreichbare PAN-OS-Firewalls</title>
-    <id>urn:cybersecnews:item:800</id>
-    <published>2026-11-26T18:09:58.201548+00:00</published>
-    <updated>2026-11-26T18:09:58.201548+00:00</updated>
-    <link href="https://www.heise.de/news/Palo-Alto-Angriffe-auf-PAN-OS-Firewalls-mit-offenem-Managementzugang-beobachtet-11538805.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Palo Alto Networks PAN-OS firewalls are under active attack exploiting two chained vulnerabilities to achieve remote code execution. The flaws affect publicly exposed management interfaces and allow unauthenticated attackers to compromise firewall systems, with exploitation confirmed in the wild. Palo Alto has released security patches addressing these vulnerabilities. Immediate patching is critical for all exposed PAN-OS instances; organizations should prioritize applying available updates and restrict management interface access to trusted networks as interim mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Palo-Alto-Angriffe-auf-PAN-OS-Firewalls-mit-offenem-Managementzugang-beobachtet-11538805.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager (CVE-2026-69179)</title>
-    <id>urn:cybersecnews:item:799</id>
-    <published>2026-11-26T07:03:15.915353+00:00</published>
-    <updated>2026-11-26T07:03:15.915353+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-7wwv-x6mc-pxqx" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · unrestricted-file-upload · CVE-2026-69179&lt;/em&gt;&lt;/p&gt;&lt;p&gt;TastyIgniter's Media Manager accepts unrestricted file uploads including `.htaccess` files, allowing authenticated administrators to execute arbitrary PHP code by uploading a malicious `.htaccess` that maps image extensions to PHP execution. This vulnerability (CVE-2026-69179) is rated critical and requires immediate patching. Apply the latest security update from the TastyIgniter project immediately, and implement server-level file upload restrictions to block `.htaccess` and other executable configuration files. Additionally, restrict PHP execution permissions in upload directories via web server configuration.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-7wwv-x6mc-pxqx"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability (CVE-2026-133323)</title>
-    <id>urn:cybersecnews:item:798</id>
-    <published>2026-11-26T07:03:15.914166+00:00</published>
-    <updated>2026-11-26T07:03:15.914166+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133323" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · os-command-injection · CVE-2026-133323&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's Audio, Web, and Video Conferencing (AWV) component contains an OS command injection vulnerability (CVE-2026-133323) that permits unauthenticated attackers to execute arbitrary system commands. This vulnerability is actively exploited in the wild and carries critical severity. Organizations must immediately apply vendor mitigations per CISA BOD 26-04 guidance, conduct forensics triage, and assess internet exposure; discontinue use if mitigations are unavailable. Prioritize patching based on asset criticality and internet accessibility.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133323"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Mitel MiCollab: Mitel MiCollab XML Injection Vulnerability (CVE-2026-133303)</title>
-    <id>urn:cybersecnews:item:797</id>
-    <published>2026-11-26T07:03:15.912607+00:00</published>
-    <updated>2026-11-26T07:03:15.912607+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133303" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · xml-injection · CVE-2026-133303&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's Audio, Web, and Video Conferencing (AWV) component contains an XML injection vulnerability (CVE-2026-133303) allowing unauthenticated attackers to execute arbitrary commands via pre-staged malicious content. This vulnerability is actively exploited in the wild and carries high severity. Immediately apply vendor-provided mitigations per CISA BOD 26-04 guidance, prioritizing internet-exposed systems; discontinue use if patches are unavailable. Conduct forensic triage on affected systems per CISA requirements and document remediation efforts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133303"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Mitel MiCollab: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability (CVE-2026-133275)</title>
-    <id>urn:cybersecnews:item:796</id>
-    <published>2026-11-26T07:03:15.911322+00:00</published>
-    <updated>2026-11-26T07:03:15.911322+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133275" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · unrestricted-file-upload · CVE-2026-133275&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's Audio, Web and Video Conferencing (AWV) component is vulnerable to unrestricted file upload due to insufficient file type validation, allowing unauthenticated attackers to upload arbitrary files (CVE-2026-133275). This vulnerability is actively exploited in the wild and carries high severity. Organizations must immediately apply vendor mitigations per CISA BOD 26-04 prioritization guidance, evaluate internet exposure of affected systems, and discontinue use if patches are unavailable. Conduct forensics triage on potentially compromised instances per CISA requirements.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133275"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Mitel MiCollab: Mitel MiCollab Not Failing Securely Vulnerability (CVE-2026-133324)</title>
-    <id>urn:cybersecnews:item:795</id>
-    <published>2026-11-26T07:03:15.909137+00:00</published>
-    <updated>2026-11-26T07:03:15.909137+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133324" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-133324&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's Audio, Web and Video Conferencing (AWV) component contains a not-failing-securely vulnerability (CVE-2026-133324) that allows unauthenticated attackers to bypass authentication controls and execute unauthorized actions. This vulnerability is actively exploited in the wild and carries high severity. Immediately apply vendor-supplied mitigations and prioritize patching according to CISA BOD 26-04 guidance; if mitigations are unavailable, discontinue use of the affected product or migrate to cloud alternatives. Conduct forensic analysis on potentially affected systems and assess internet exposure to identify and prioritize vulnerable instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133324"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>@waline/client vulnerable to stored XSS through unsanitized comment edit previews (CVE-2026-64670)</title>
-    <id>urn:cybersecnews:item:794</id>
-    <published>2026-11-25T18:28:34.735340+00:00</published>
-    <updated>2026-11-25T18:28:34.735340+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-crj3-q72p-ggqm" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · stored-xss · CVE-2026-64670&lt;/em&gt;&lt;/p&gt;&lt;p&gt;@waline/client versions prior to the patched release contain a critical stored XSS vulnerability in comment edit previews where unsanitized markdown is rendered via v-html without output encoding. When administrators or comment owners edit comments, malicious HTML/JavaScript from the original comment body executes in their browser session, enabling account compromise and privilege escalation. This vulnerability is not currently exploited in the wild but has critical severity due to potential admin account takeover. Update @waline/client to the latest patched version immediately and review audit logs for suspicious comment edits.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-crj3-q72p-ggqm"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability (CVE-2026-103406)</title>
-    <id>urn:cybersecnews:item:793</id>
-    <published>2026-11-25T18:28:34.734204+00:00</published>
-    <updated>2026-11-25T18:28:34.734204+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-103406" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · os-command-injection · CVE-2026-103406&lt;/em&gt;&lt;/p&gt;&lt;p&gt;HPE Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability (CVE-2026-103406) in salt minion ID handling that enables unauthenticated remote code execution as root. This vulnerability is actively exploited in the wild and poses critical risk to network infrastructure. Affected organizations must immediately apply vendor-supplied mitigations or discontinue use, prioritizing patching per CISA BOD 26-04 guidance, and conduct forensic triage on exposed instances. Internet-facing deployments require emergency remediation due to active exploitation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103406"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Microsoft confirms authentication issues after November updates</title>
-    <id>urn:cybersecnews:item:792</id>
-    <published>2026-11-25T18:28:34.733310+00:00</published>
-    <updated>2026-11-25T18:28:34.733310+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft's November security updates addressing a high-severity RCE vulnerability are causing authentication issues for some customers. The company has not yet indicated if this is being actively exploited in the wild. Affected organizations should validate authentication functionality in test environments before broad deployment and consider staged rollouts or temporary rollback if critical systems are impacted. Monitor Microsoft's support channels for targeted patches addressing the authentication regression.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>CISA warns of critical unpatched flaw in Danfoss refrigeration controllers</title>
-    <id>urn:cybersecnews:item:791</id>
-    <published>2026-11-25T18:28:34.732354+00:00</published>
-    <updated>2026-11-25T18:28:34.732354+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2023-25914, CVE-2023-25915, CVE-2025-41450&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Danfoss AK-SM 8xxA Series refrigeration controllers are vulnerable to a critical unpatched flaw allowing unauthenticated remote code execution. CISA has issued a warning indicating active exploitation potential targeting food retail and critical infrastructure operators. No patch is currently available; operators should implement network segmentation, disable remote management interfaces, and monitor for suspicious activity until a fix is released.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers</title>
-    <id>urn:cybersecnews:item:790</id>
-    <published>2026-11-25T18:28:34.731200+00:00</published>
-    <updated>2026-11-25T18:28:34.731200+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A critical remote code execution vulnerability (CVSS 10.0) in Hex.pm package registry was exploited in the wild to compromise six production servers, with the flaw present in the codebase since February 2016. The attacker successfully executed arbitrary OS commands on the affected infrastructure before Hex.pm's team patched all servers within approximately 15 minutes of detecting the initial malicious request. Immediate patching is essential for all organizations running vulnerable Hex.pm instances, and comprehensive audits should be conducted to identify any unauthorized access or package tampering during the exploitation window. This incident underscores the importance of promptly applying security patches and implementing robust monitoring for package registry infrastructure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains</title>
-    <id>urn:cybersecnews:item:789</id>
-    <published>2026-11-25T18:28:34.711531+00:00</published>
-    <updated>2026-11-25T18:28:34.711531+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2024-35233, CVE-2026-120705, CVE-2026-129242, CVE-2026-129243, CVE-2026-129244, CVE-2026-129245&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GeoServer versions prior to 2.21.5, 2.22.x before 2.22.3, and 2.23.x before 2.23.1 contain CVE-2024-120705 (CVSS 8.6) and CVE-2024-129243, unauthenticated remote code execution vulnerabilities exploitable through arbitrary file read and expression language injection chains. Active exploitation in the wild has been confirmed by watchTowr researchers. Administrators must immediately patch affected GeoServer installations to the latest patched versions (2.21.5, 2.22.3, or 2.23.1) or implement network-level access controls restricting exposure to untrusted sources.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability (CVE-2026-131914)</title>
-    <id>urn:cybersecnews:item:788</id>
-    <published>2026-11-25T00:24:11.993397+00:00</published>
-    <updated>2026-11-25T00:24:11.993397+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-131914" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · deserialization-rce · CVE-2026-131914&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Idunno AntiCsrf, an ASP.NET anti-CSRF library, contains a deserialization of untrusted data vulnerability (CVE-2026-131914) allowing unauthenticated remote code execution through object injection. This vulnerability is actively exploited in the wild and carries critical severity. The affected product is reportedly end-of-life or end-of-service; organizations must immediately apply vendor-supplied mitigations or discontinue use, prioritizing patching per CISA BOD 26-04 guidelines and conducting forensics triage to identify exposure and compromise indicators.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131914"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns</title>
-    <id>urn:cybersecnews:item:787</id>
-    <published>2026-11-25T00:24:11.988299+00:00</published>
-    <updated>2026-11-25T00:24:11.988299+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Volant Manticore, an Iran-aligned threat actor, deployed the previously unknown KuboShell backdoor targeting telecommunications, aviation, and critical infrastructure sectors in Cyprus, leveraging IPFS for C2 communications to evade traditional network detection. KuboShell uses the distributed InterPlanetary File System protocol for command delivery and data exfiltration, combined with the Homa post-compromise framework for lateral movement and persistence. No severity rating or in-the-wild exploitation details were provided in the available summary, though the targeting of critical infrastructure suggests high impact potential. Organizations in targeted sectors should implement network segmentation, monitor for IPFS protocol anomalies, hunt for KuboShell artifacts, and maintain updated endpoint detection capabilities while awaiting formal indicators of compromise.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ARTEX leads to persistent ZQAgent backdoor</title>
-    <id>urn:cybersecnews:item:786</id>
-    <published>2026-11-23T19:54:33.022498+00:00</published>
-    <updated>2026-11-23T19:54:33.022498+00:00</updated>
-    <link href="https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · backdoor&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ARTEX malware campaign deploys ZQAgent, a new persistent backdoor providing remote access and command execution capabilities to attackers. ZQAgent establishes a durable foothold in compromised environments, suggesting sophisticated post-exploitation objectives beyond initial access. The threat appears active in the wild with demonstrated deployment capability. Organizations should prioritize detection of ARTEX infection vectors, implement network monitoring for ZQAgent command-and-control communications, and conduct forensic analysis on systems showing indicators of ARTEX activity to identify and remove both malware stages.&lt;/p&gt;&lt;p&gt;&lt;a href="https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/"&gt;Read more&lt;/a&gt; · Source: nviso-labs&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Xen Orchestra: Empty-object login token (CVE-2026-133469)</title>
-    <id>urn:cybersecnews:item:785</id>
-    <published>2026-11-23T19:54:33.021961+00:00</published>
-    <updated>2026-11-23T19:54:33.021961+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-2r3w-c2vx-fv5g" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-133469&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Xen Orchestra (xo-server npm package) contains a critical authentication bypass vulnerability (CVE-2026-133469) where REST cookie parsing converts an empty JSON object token into a valid authentication credential, allowing unauthenticated attackers to obtain legitimate login tokens and gain full system access. The vulnerability results from improper input validation in the token provider which treats an empty object as a wildcard lookup, returning the first available token from the collection. This is actively exploitable and requires immediate patching; update xo-server to the latest patched version and implement strict input validation on authentication token parameters as an interim mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-2r3w-c2vx-fv5g"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Microsoft Azure flaw exploited to steal customers' API credentials</title>
-    <id>urn:cybersecnews:item:784</id>
-    <published>2026-11-23T19:54:33.021530+00:00</published>
-    <updated>2026-11-23T19:54:33.021530+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · credential-exposure · CVE-2026-139934&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Azure API Management Classic tiers contained a vulnerability allowing threat actors to extract stored API credentials from affected instances. The flaw was actively exploited in the wild targeting energy sector organizations in Norway and potentially other sectors. Severity is high due to direct credential compromise enabling lateral movement and further system access. Microsoft recommends immediately upgrading from Classic tier to the Standard/Premium tiers where the vulnerability does not exist, implementing network access controls, and rotating all potentially exposed API credentials.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation</title>
-    <id>urn:cybersecnews:item:783</id>
-    <published>2026-11-23T19:54:33.020801+00:00</published>
-    <updated>2026-11-23T19:54:33.020801+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · ssrf · CVE-2026-134624&lt;/em&gt;&lt;/p&gt;&lt;p&gt;N-able's Mail Assure and SpamExperts Hosted Cloud email filtering service contains a critical server-side request forgery (SSRF) vulnerability (CVE-2026-134624) that allows authenticated users with high-level API access to establish connections to arbitrary internal systems. The vulnerability was discovered during the investigation of an active breach affecting the service. This flaw is currently exploited in the wild as evidenced by the breach discovery. Customers should immediately patch to the latest version and review API access controls to restrict high-privilege API credentials to only necessary personnel.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions</title>
-    <id>urn:cybersecnews:item:782</id>
-    <published>2026-11-23T19:54:33.019846+00:00</published>
-    <updated>2026-11-23T19:54:33.019846+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · code-injection · CVE-2026-134814&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The binary-parser library versions prior to 2.3.1 contain a code injection vulnerability (CVE-2026-134814, CVSS 9.2/8.1) that enables arbitrary code execution when an attacker controls parser definitions. The flaw exploits unsafe handling of parser configuration to inject malicious JavaScript code during parsing operations. Upgrade to binary-parser 2.3.1 or later immediately; if immediate patching is unavailable, restrict parser definition sources to trusted inputs only and implement strict validation of parser schemas before use.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>GL.iNet: Schwachstelle entdeckt, Patch verfügbar</title>
-    <id>urn:cybersecnews:item:781</id>
-    <published>2026-11-22T15:57:40.850784+00:00</published>
-    <updated>2026-11-22T15:57:40.850784+00:00</updated>
-    <link href="https://www.heise.de/news/GL-iNet-Schwachstelle-entdeckt-Patch-verfuegbar-11533722.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GL.iNet routers are vulnerable to an authentication bypass in cloud-based remote management services that is actively exploited in the wild. The vulnerability allows attackers to gain unauthorized administrative access to affected devices without credentials. Severity is high due to the remote nature and active exploitation. Administrators should immediately apply the available patch and consider disabling cloud management features if remote administration is not critical.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/GL-iNet-Schwachstelle-entdeckt-Patch-verfuegbar-11533722.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Microsoft Entra Connect Health flaw exploited to steal tenant data</title>
-    <id>urn:cybersecnews:item:780</id>
-    <published>2026-11-21T21:28:22.294747+00:00</published>
-    <updated>2026-11-21T21:28:22.294747+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Entra Connect Health contains a vulnerability being actively exploited in the wild to exfiltrate sensitive tenant data including administrator email addresses and configuration details. The flaw allows attackers to gain unauthorized access to customer environments, representing a critical severity issue affecting hybrid identity infrastructure. Microsoft has confirmed the vulnerability was exploited in real-world attacks against their own environment. Organizations using Entra Connect Health should immediately apply available security updates and review access logs for suspicious activity; consider temporarily restricting access to the service until patches are confirmed deployed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access</title>
-    <id>urn:cybersecnews:item:779</id>
-    <published>2026-11-21T15:56:02.919655+00:00</published>
-    <updated>2026-11-21T15:56:02.919655+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · path-traversal · CVE-2026-133968&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Suspected China-linked threat actors employed autonomous AI agents to discover a zero-day vulnerability in MONAI Label (medical imaging server) versions 0.8.5 and earlier, enabling unauthenticated arbitrary file write operations that led to root access compromise of a university server. The vulnerability allows attackers to write files outside designated storage directories in default configurations, posing critical risk to healthcare infrastructure. This represents the first documented case of AI-driven autonomous agents discovering and exploiting zero-day vulnerabilities in production environments. Immediate patching to versions beyond 0.8.5 is essential; affected organizations should prioritize updating MONAI Label and implement network segmentation to restrict server access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
