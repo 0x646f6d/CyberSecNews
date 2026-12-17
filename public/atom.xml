@@ -3,7 +3,61 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-17T04:50:23.902198+00:00</updated>
+  <updated>2026-12-17T14:55:08.360677+00:00</updated>
+  <entry>
+    <title>Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)</title>
+    <id>urn:cybersecnews:item:909</id>
+    <published>2026-12-17T14:55:08.360677+00:00</published>
+    <updated>2026-12-17T14:55:08.360677+00:00</updated>
+    <link href="https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-50056, CVE-2026-50057, CVE-2026-93640, CVE-2026-93645&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Zimbra Collaboration Suite (ZCS) contains four high-severity local privilege-escalation vulnerabilities (CVE-2026-50057, CVE-2026-50056, CVE-2026-93645, CVE-2026-93640) affecting Postfix, the mailbox launcher, statistics monitor, and DNS-cache wrapper that allow the zimbra service account to execute arbitrary commands as root. These flaws can be chained with previously disclosed cross-site scripting and remote code execution vulnerabilities to achieve unauthenticated root compromise through a single malicious calendar email delivered to a victim. No public fixes are currently available as of ZCS 10.1.23 (except an incomplete fix for CVE-2026-93640), and these vulnerabilities are not known to be exploited in the wild, though proof-of-concept code exists. Organizations should await and immediately apply security patches from Zimbra once released, restrict sudo privileges for affected components as an interim measure, and preserve logs and forensic evidence to investigate any potential compromises on affected systems.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4"&gt;Read more&lt;/a&gt; · Source: rapid7&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New GhostBroker Android malware uses 133 exploits to root devices</title>
+    <id>urn:cybersecnews:item:908</id>
+    <published>2026-12-17T14:55:08.359736+00:00</published>
+    <updated>2026-12-17T14:55:08.359736+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;GhostBroker is an Android malware distributed via fraudulent investment apps that leverages 133 known exploits to achieve device root access and bypass security controls. The malware enables attackers to steal sensitive data, install additional malicious payloads, and maintain persistent access to compromised devices. This represents a critical threat given the widespread exploitation capability and active distribution through social engineering. Users should immediately uninstall suspicious investment apps, apply all available Android security patches, and enable Google Play Protect; enterprises should enforce mandatory security updates and consider blocking installation from unknown sources via MDM policies.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</title>
+    <id>urn:cybersecnews:item:907</id>
+    <published>2026-12-17T14:55:08.358869+00:00</published>
+    <updated>2026-12-17T14:55:08.358869+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Drupal's core JSON:API module contains a critical access control bypass vulnerability allowing unauthenticated attackers to expose restricted site data; this flaw is actively exploited in the wild. The vulnerability affects Drupal 7, 8, 9, and 10 installations with the JSON:API module enabled. Drupal has released security patches for all supported versions including an exceptional patch for Drupal 10. Immediate patching is mandatory for all affected Drupal installations, particularly those exposed to untrusted networks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs</title>
+    <id>urn:cybersecnews:item:906</id>
+    <published>2026-12-17T14:55:08.357695+00:00</published>
+    <updated>2026-12-17T14:55:08.357695+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Barracuda Email Security Gateway (ESG) appliances are vulnerable to a critical remote code execution flaw allowing attackers to gain root access, install persistent backdoors, and erase forensic logs. The vulnerability is actively exploited in the wild against a limited number of organizations. Barracuda has released a patch; administrators should apply it immediately to all ESG appliances. Organizations should also conduct forensic analysis of affected systems for signs of compromise, unauthorized access, or data exfiltration.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17</title>
+    <id>urn:cybersecnews:item:905</id>
+    <published>2026-12-17T14:55:08.356797+00:00</published>
+    <updated>2026-12-17T14:55:08.356797+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability&lt;/em&gt;&lt;/p&gt;&lt;p&gt;PHP project has announced a critical security release scheduled for December 17, 2026, addressing unspecified vulnerabilities across all supported PHP versions. The advisory does not detail the nature of the vulnerabilities, their severity ratings, or exploitation status. Administrators should plan to apply patches immediately upon release and monitor PHP's official security channels for specific CVE details and affected version information.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Patches kommen: PHP Foundation warnt vor kritischen PHP-Lücken</title>
+    <id>urn:cybersecnews:item:904</id>
+    <published>2026-12-17T14:55:08.354937+00:00</published>
+    <updated>2026-12-17T14:55:08.354937+00:00</updated>
+    <link href="https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · multiple&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The PHP Foundation has warned of multiple critical security vulnerabilities in PHP that will be addressed in an upcoming release. Details on specific CVEs and affected versions have not yet been disclosed, but the foundation has indicated some vulnerabilities carry critical severity ratings. Organizations running PHP applications should prepare to apply patches immediately upon release and monitor official PHP security advisories for detailed information and patch availability. Prioritize systems running older PHP versions, as these are typically at higher risk for exploitation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html"&gt;Read more&lt;/a&gt; · Source: golem-security&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
     <id>urn:cybersecnews:item:903</id>
@@ -849,59 +903,5 @@
     <link href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · backdoor&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Weight2Shell is a novel AI backdoor technique that exploits hardware-specific differences to embed malicious behavior into neural network weights that activate differently across machines running identical models. The attack demonstrates that identical AI model weights can produce divergent outputs depending on target hardware characteristics, breaking the assumption of deterministic model behavior. CertiK researchers disclosed this proof-of-concept with unknown current wild exploitation; severity depends on deployment context but poses significant risk to AI supply chains and model distribution. Organizations should implement model verification, hardware-agnostic testing protocols, and supply chain validation for third-party AI models, though no patch currently exists for this architectural vulnerability requiring defensive architectural changes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
-    <id>urn:cybersecnews:item:809</id>
-    <published>2026-11-30T06:30:29.403106+00:00</published>
-    <updated>2026-11-30T06:30:29.403106+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · tls-impersonation · CVE-2026-124286&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Erlang/OTP TLS client implementation (CVE-2026-124286, CVSS 9.1) contains a critical flaw allowing attackers to bypass server authentication and impersonate legitimate HTTPS/TLS servers to intercept encrypted communications. The vulnerability affects TLS 1.2 connections configured with full server authentication, enabling man-in-the-middle attacks against applications using the vulnerable library. No exploit-in-the-wild information is provided in the summary, though the critical severity rating warrants immediate attention. Apply the latest Erlang/OTP security patches as soon as available; review all dependent applications and prioritize deployment in environments handling sensitive encrypted traffic.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>(g+) Schwachstellenmanagement: Drei Wochen Zeit zum Patchen, dann kam die Angriffswelle</title>
-    <id>urn:cybersecnews:item:808</id>
-    <published>2026-11-29T16:45:25.973055+00:00</published>
-    <updated>2026-11-29T16:45:25.973055+00:00</updated>
-    <link href="https://www.golem.de/news/schwachstellenmanagement-drei-wochen-zeit-zum-patchen-dann-kam-die-angriffswelle-2611-215754.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · unspecified&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Cisco telephonicPBX software contains a critical vulnerability that Cisco disclosed with a three-week grace period before active exploitation began. The flaw allows remote attackers to execute code or gain unauthorized access with high severity impact. Organizations should apply security patches immediately upon release rather than waiting for standard maintenance windows, as adversaries actively exploit disclosed vulnerabilities during disclosure-to-patch windows. Implement network segmentation for telephony systems and monitor Cisco security advisories closely to minimize exposure time.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.golem.de/news/schwachstellenmanagement-drei-wochen-zeit-zum-patchen-dann-kam-die-angriffswelle-2611-215754.html"&gt;Read more&lt;/a&gt; · Source: golem-security&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</title>
-    <id>urn:cybersecnews:item:807</id>
-    <published>2026-11-28T16:39:20.855975+00:00</published>
-    <updated>2026-11-28T16:39:20.855975+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · supply-chain&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Q-Dir and DesktopOK Windows utilities were compromised via their official distribution channels to deliver trojanized installers with a Python-based remote access trojan (RAT). The attack leveraged legitimate software to establish persistent backdoor access and exfiltrate data, representing a supply chain compromise with high severity. Active exploitation in the wild has been confirmed with the malicious installers distributed through official update mechanisms. Immediate action: users should cease use of these utilities, uninstall current versions, verify system integrity for signs of compromise, and await patched releases from developers; enterprises should block these applications and monitor for RAT indicators of compromise on affected endpoints.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability (CVE-2026-136716)</title>
-    <id>urn:cybersecnews:item:806</id>
-    <published>2026-11-28T06:31:50.904212+00:00</published>
-    <updated>2026-11-28T06:31:50.904212+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-136716" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · improper-condition-check · CVE-2026-136716&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Drupal Core installations in incomplete or unusual installation states are vulnerable to unauthenticated remote takeover via the exposed installer (CVE-2026-136716). The vulnerability stems from improper validation of exceptional conditions and is actively exploited in the wild. Apply vendor patches immediately per CISA BOD 26-04 guidance; if mitigations are unavailable, discontinue use. Prioritize patching based on internet exposure and follow forensics triage requirements if compromise is suspected.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136716"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>New NFS2ROOT Linux flaw can let attackers gain root privileges</title>
-    <id>urn:cybersecnews:item:805</id>
-    <published>2026-11-27T17:52:40.754953+00:00</published>
-    <updated>2026-11-27T17:52:40.754953+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-99362&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CVE-2026-99362 affects the Linux kernel's NFS server implementation and allows remote attackers to escalate privileges to root through a 12-year-old vulnerability. The flaw exploits improper permission validation in NFS operations, enabling unauthenticated access to privileged functions. Severity is critical with potential for active exploitation given the age and accessibility of NFS services; immediate patching is required for all Linux systems exposing NFS servers, particularly those in network-accessible environments. Apply the latest kernel security updates and restrict NFS access through network segmentation and firewall rules as an interim mitigation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Kritische Lücke in Linux’ NFS-Server</title>
-    <id>urn:cybersecnews:item:804</id>
-    <published>2026-11-27T17:52:40.744726+00:00</published>
-    <updated>2026-11-27T17:52:40.744726+00:00</updated>
-    <link href="https://www.heise.de/news/Kritische-Luecke-in-Linux-NFS-Server-11540361.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Linux kernel NFS server contains a critical vulnerability allowing unauthenticated remote attackers to achieve system compromise. The flaw enables privilege escalation or denial of service through specially crafted NFS requests. Apply latest kernel patches immediately or disable NFS server functionality if not required for operations. No confirmed active exploitation reported, but attack complexity is low and no authentication is needed, warranting urgent patching.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Kritische-Luecke-in-Linux-NFS-Server-11540361.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
   </entry>
 </feed>
