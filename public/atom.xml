@@ -3,7 +3,43 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-17T14:55:08.360677+00:00</updated>
+  <updated>2026-12-17T20:20:59.853524+00:00</updated>
+  <entry>
+    <title>Automated C2 Extraction For The Warden Information Stealer</title>
+    <id>urn:cybersecnews:item:913</id>
+    <published>2026-12-17T20:20:59.853524+00:00</published>
+    <updated>2026-12-17T20:20:59.853524+00:00</updated>
+    <link href="https://www.zscaler.com/blogs/security-research/automated-c2-extraction-warden-information-stealer" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · malware-analysis&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Warden is a Rust-based information stealer sold on Russian underground forums since July 2026 that employs string encryption, control flow obfuscation, constant obfuscation, and junk code to evade detection and automated analysis. The malware uses per-build varying decryption constants and character sets to complicate configuration extraction, with recent variants adding additional XOR encryption layers to the string decryption routine. No indication of active exploitation in the wild or severity assessment is provided in this technical analysis article. The article documents reverse-engineering techniques (Miasm binary lifting, Unicorn emulation, and constant propagation) for developing automated C2 extraction parsers rather than recommending defensive actions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.zscaler.com/blogs/security-research/automated-c2-extraction-warden-information-stealer"&gt;Read more&lt;/a&gt; · Source: zscaler-threatlabz&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability (CVE-2026-133146)</title>
+    <id>urn:cybersecnews:item:912</id>
+    <published>2026-12-17T20:20:59.851923+00:00</published>
+    <updated>2026-12-17T20:20:59.851923+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-133146&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Ping Identity PingAM is vulnerable to an incomplete input validation flaw (CVE-2026-133146) allowing attackers to register usernames matching reserved identities, gaining temporary elevated access in default unhardened deployments with self-service registration enabled. This vulnerability is actively exploited in the wild and affects self-hosted PingAM instances and certain PingIDM/ForgeOps deployments. Organizations must immediately apply vendor-supplied mitigations per CISA BOD 26-04 prioritization guidance, perform forensic triage, and assess internet exposure of affected assets. If mitigations are unavailable, cloud service users should discontinue use of the product and self-hosted customers should disable self-service registration in top-level realms as an interim measure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
+    <id>urn:cybersecnews:item:911</id>
+    <published>2026-12-17T20:20:59.850428+00:00</published>
+    <updated>2026-12-17T20:20:59.850428+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;WeChat for Android contained a zero-click code execution vulnerability exploitable via friend requests that never required user acceptance, allowing remote code execution when the target opened the app. The flaw affected WeChat's message handling and was linked to Israeli spyware vendor Candiru; Tencent patched the underlying issues in October 2024. This represents a critical severity vulnerability actively exploited in targeted surveillance campaigns. Users should immediately update WeChat to the latest version; organizations should enforce automatic updates for the application.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
+    <id>urn:cybersecnews:item:910</id>
+    <published>2026-12-17T20:20:59.837988+00:00</published>
+    <updated>2026-12-17T20:20:59.837988+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · supply-chain-attack&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Researchers demonstrated a supply chain attack targeting AI agents deployed at Fortune 500 companies by uploading malicious packages to public repositories that AI agents automatically downloaded without human oversight. The attack exploits AI agents' autonomous package retrieval functionality, requiring no repository compromise or instruction modification, representing a novel attack surface in enterprise AI deployments. While this was a proof-of-concept research disclosure rather than active exploitation in the wild, the attack poses significant risk given widespread AI agent adoption. Organizations should implement strict package allowlisting, require human approval for autonomous AI agent package downloads, monitor agent dependency resolution, and conduct security reviews of AI agent skill repositories and their update mechanisms.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)</title>
     <id>urn:cybersecnews:item:909</id>
@@ -29,7 +65,7 @@
     <updated>2026-12-17T14:55:08.358869+00:00</updated>
     <link href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Drupal's core JSON:API module contains a critical access control bypass vulnerability allowing unauthenticated attackers to expose restricted site data; this flaw is actively exploited in the wild. The vulnerability affects Drupal 7, 8, 9, and 10 installations with the JSON:API module enabled. Drupal has released security patches for all supported versions including an exceptional patch for Drupal 10. Immediate patching is mandatory for all affected Drupal installations, particularly those exposed to untrusted networks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-154269&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Drupal's core JSON:API module contains a critical access control bypass vulnerability allowing unauthenticated attackers to expose restricted site data; this flaw is actively exploited in the wild. The vulnerability affects Drupal 7, 8, 9, and 10 installations with the JSON:API module enabled. Drupal has released security patches for all supported versions including an exceptional patch for Drupal 10. Immediate patching is mandatory for all affected Drupal installations, particularly those exposed to untrusted networks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs</title>
@@ -38,7 +74,7 @@
     <updated>2026-12-17T14:55:08.357695+00:00</updated>
     <link href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Barracuda Email Security Gateway (ESG) appliances are vulnerable to a critical remote code execution flaw allowing attackers to gain root access, install persistent backdoors, and erase forensic logs. The vulnerability is actively exploited in the wild against a limited number of organizations. Barracuda has released a patch; administrators should apply it immediately to all ESG appliances. Organizations should also conduct forensic analysis of affected systems for signs of compromise, unauthorized access, or data exfiltration.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-151754&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Barracuda Email Security Gateway (ESG) appliances are vulnerable to a critical remote code execution flaw allowing attackers to gain root access, install persistent backdoors, and erase forensic logs. The vulnerability is actively exploited in the wild against a limited number of organizations. Barracuda has released a patch; administrators should apply it immediately to all ESG appliances. Organizations should also conduct forensic analysis of affected systems for signs of compromise, unauthorized access, or data exfiltration.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17</title>
@@ -867,41 +903,5 @@
     <link href="https://github.com/advisories/GHSA-vx8c-f5hh-c8pf" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-137182&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Tinyauth's Nginx forward-auth endpoint (`/api/auth/nginx`) is vulnerable to authentication bypass via spoofed `X-Original-URL` headers, allowing attackers to reference unauthorized applications or public paths to circumvent access controls. The vulnerability is critical in severity and affects Tinyauth (go/github.com/tinyauthapp/tinyauth) when deployed with Nginx or Nginx Proxy Manager configurations that trust client-supplied headers. Upgrade to a patched version immediately and validate that your Nginx configuration does not allow clients to directly set the `X-Original-URL` header; implement header sanitization and ensure only trusted internal services can set this value.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>NukeViet CMS: Unauthenticated Stored XSS in the Contact Module (CVE-2026-94565)</title>
-    <id>urn:cybersecnews:item:813</id>
-    <published>2026-11-30T20:53:28.420722+00:00</published>
-    <updated>2026-11-30T20:53:28.420722+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-662q-v5rm-78gm" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · stored-xss · CVE-2026-94565&lt;/em&gt;&lt;/p&gt;&lt;p&gt;NukeViet CMS versions prior to the patched release contain an unauthenticated stored XSS vulnerability in the Contact module (CVE-2026-94565) where the central input filter's denylist-based HTML sanitizer can be bypassed through HTML parser differentials, allowing attackers to inject malicious JavaScript via crafted POST data. The vulnerability is rated critical severity and impacts all users of the affected CMS, particularly the publicly-exposed Contact form. Immediate patching to the latest version is strongly recommended; organizations unable to patch immediately should disable or restrict access to the Contact module until an update is available. No evidence of active exploitation in the wild has been reported as of this advisory, but given the unauthenticated nature and ease of access, rapid patching is essential.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-662q-v5rm-78gm"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability (CVE-2026-125160)</title>
-    <id>urn:cybersecnews:item:812</id>
-    <published>2026-11-30T20:53:28.420268+00:00</published>
-    <updated>2026-11-30T20:53:28.420268+00:00</updated>
-    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · information-disclosure · CVE-2026-125160&lt;/em&gt;&lt;/p&gt;&lt;p&gt;TYPO3 CMS contains an information disclosure vulnerability (CVE-2026-125160) in error message generation that allows unauthenticated remote attackers to disclose upload storage paths and determine public URLs of attacker-uploaded files, potentially enabling XSS attacks under certain configurations. This vulnerability is actively exploited in the wild. Apply vendor-supplied mitigations immediately per CISA BOD 26-04 guidance; discontinue use if patches are unavailable. Conduct forensic triage and evaluate internet exposure across affected TYPO3 CMS instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers exploit critical WordPress WP Rocket flaw to breach sites</title>
-    <id>urn:cybersecnews:item:811</id>
-    <published>2026-11-30T20:53:28.419752+00:00</published>
-    <updated>2026-11-30T20:53:28.419752+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-125812&lt;/em&gt;&lt;/p&gt;&lt;p&gt;WP Rocket caching plugin (CVE-2026-125812) contains a critical vulnerability enabling arbitrary PHP code execution on affected WordPress installations. The flaw is actively exploited in the wild with moderate to high severity impact. Administrators should immediately update WP Rocket to the latest patched version and review access logs for signs of compromise. Consider temporarily disabling the plugin if updates are unavailable pending vendor guidance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</title>
-    <id>urn:cybersecnews:item:810</id>
-    <published>2026-11-30T20:53:28.418366+00:00</published>
-    <updated>2026-11-30T20:53:28.418366+00:00</updated>
-    <link href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · backdoor&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Weight2Shell is a novel AI backdoor technique that exploits hardware-specific differences to embed malicious behavior into neural network weights that activate differently across machines running identical models. The attack demonstrates that identical AI model weights can produce divergent outputs depending on target hardware characteristics, breaking the assumption of deterministic model behavior. CertiK researchers disclosed this proof-of-concept with unknown current wild exploitation; severity depends on deployment context but poses significant risk to AI supply chains and model distribution. Organizations should implement model verification, hardware-agnostic testing protocols, and supply chain validation for third-party AI models, though no patch currently exists for this architectural vulnerability requiring defensive architectural changes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
