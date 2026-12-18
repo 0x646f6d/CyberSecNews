@@ -3,7 +3,70 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-18T04:08:12.071878+00:00</updated>
+  <updated>2026-12-18T14:44:27.800193+00:00</updated>
+  <entry>
+    <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
+    <id>urn:cybersecnews:item:921</id>
+    <published>2026-12-18T14:44:27.800193+00:00</published>
+    <updated>2026-12-18T14:44:27.800193+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SonicWall SMA1000 appliances are vulnerable to a critical authentication bypass flaw actively exploited in the wild. The vulnerability allows attackers to bypass authentication mechanisms and gain unauthorized access to the device. SonicWall released patches on Thursday to address this issue. Apply the available patch immediately to all affected SMA1000 systems, and monitor for any signs of compromise or unauthorized access.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</title>
+    <id>urn:cybersecnews:item:920</id>
+    <published>2026-12-18T14:44:27.799028+00:00</published>
+    <updated>2026-12-18T14:44:27.799028+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-152654&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SonicWall SMA 1000 Series appliances are vulnerable to CVE-2026-152654, a critical authentication bypass (CVSS 9.8) in the management console REST API that allows unauthenticated attackers to gain administrative access. Active exploitation attempts have been observed in the wild. Organizations should immediately apply available security patches and restrict management API access through network segmentation as a priority mitigation. Consider temporarily disabling remote management capabilities until patches are deployed and verified.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+    <id>urn:cybersecnews:item:919</id>
+    <published>2026-12-18T14:44:27.798114+00:00</published>
+    <updated>2026-12-18T14:44:27.798114+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sandbox-escape · CVE-2026-138442&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ServiceNow AI Platform contains CVE-2026-138442, a critical sandbox escape vulnerability (CVSS 9.3) allowing unauthenticated arbitrary code execution through script sandbox bypass. The flaw is actively exploited in the wild. Apply ServiceNow's latest security updates immediately to all affected AI Platform instances.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</title>
+    <id>urn:cybersecnews:item:918</id>
+    <published>2026-12-18T14:44:27.797138+00:00</published>
+    <updated>2026-12-18T14:44:27.797138+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · request-smuggling,access-control-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apache Traffic Server versions before 9.2.17 and 10.2.2 contain 39 security vulnerabilities, including two critical CVSS 10.0 flaws that allow attackers to inject hidden requests bypassing the proxy and a severe flaw in 10.2.x that circumvents IP-based access controls. The critical vulnerabilities enable request smuggling attacks that could lead to cache poisoning, unauthorized access, or lateral movement within protected networks. No evidence of active exploitation in the wild has been reported. Immediate patching to versions 9.2.17 or 10.2.2 or later is required, with priority given to internet-facing deployments and those protecting sensitive content.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</title>
+    <id>urn:cybersecnews:item:917</id>
+    <published>2026-12-18T14:44:27.796168+00:00</published>
+    <updated>2026-12-18T14:44:27.796168+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · social-engineering&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Suspected Iranian threat actors are conducting a targeted spear-phishing campaign using fraudulent Atlantic Council and CBS News websites to distribute macOS and Windows backdoors against think-tank personnel, government officials, and policy experts. The campaign, first observed in July 2026, demonstrates moderate-to-high sophistication through social engineering and credential harvesting tactics. While no widespread exploitation has been reported, organizations in the policy and defense sectors should implement DMARC/SPF email authentication, conduct staff phishing awareness training, and monitor for suspicious domain registrations mimicking legitimate news and think-tank infrastructure. Users should verify website authenticity through direct navigation and enable multi-factor authentication on critical accounts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
+    <id>urn:cybersecnews:item:916</id>
+    <published>2026-12-18T14:44:27.794757+00:00</published>
+    <updated>2026-12-18T14:44:27.794757+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass,privilege-escalation,secrets-exposure&lt;/em&gt;&lt;/p&gt;&lt;p&gt;LiteLLM proxy contains five critical vulnerabilities allowing unauthenticated attackers with any valid API key to achieve full administrative control and exfiltrate sensitive credentials including AI provider keys and master keys. The flaws enable privilege escalation and secrets theft without requiring additional exploitation steps. These vulnerabilities are actively exploited in the wild. Immediate patching to the latest LiteLLM version is critical; organizations should rotate all compromised API keys and secrets immediately and restrict proxy access to trusted networks pending updates.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>VMware: Angreifer können aus virtuellen Maschinen ausbrechen</title>
+    <id>urn:cybersecnews:item:915</id>
+    <published>2026-12-18T14:44:27.793429+00:00</published>
+    <updated>2026-12-18T14:44:27.793429+00:00</updated>
+    <link href="https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · vm-escape&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Multiple vulnerabilities in VMware Cloud Foundation and VMware Workstation allow attackers to escape from virtual machines and potentially gain host-level access. The vulnerabilities affect virtualization isolation mechanisms and have been assigned CVE identifiers with CVSS ratings indicating high severity. Security patches are available from VMware and should be applied immediately to affected systems, particularly production environments running virtualized workloads. Monitor for exploitation attempts targeting hypervisor escape vectors and ensure all VMware products are updated to the latest patched versions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
     <id>urn:cybersecnews:item:914</id>
@@ -272,7 +335,7 @@
     <updated>2026-12-16T18:44:18.518989+00:00</updated>
     <link href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;VMware vCenter Server and ONLYOFFICE Workspace contain critical vulnerabilities allowing unauthenticated remote code execution. These flaws are actively exploited in the wild by threat actors to gain unauthorized access and execute arbitrary commands on affected systems. CISA has issued an alert indicating widespread exploitation. Organizations running affected versions should apply vendor patches immediately and implement network segmentation to restrict vCenter access to trusted administrators only.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-149556&lt;/em&gt;&lt;/p&gt;&lt;p&gt;VMware vCenter Server and ONLYOFFICE Workspace contain critical vulnerabilities allowing unauthenticated remote code execution. These flaws are actively exploited in the wild by threat actors to gain unauthorized access and execute arbitrary commands on affected systems. CISA has issued an alert indicating widespread exploitation. Organizations running affected versions should apply vendor patches immediately and implement network segmentation to restrict vCenter access to trusted administrators only.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>24-year-old Oracle24Shell database flaw lets remote hackers run commands</title>
@@ -840,68 +903,5 @@
     <link href="https://blog.qualys.com/category/qualys-insights" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Entra Blueprint-based agent deployments contain a privilege escalation vulnerability where permissions granted to a parent Blueprint automatically cascade to all child agents without requiring individual consent. This design flaw allows attackers to establish persistent access across multiple agents by compromising a single parent Blueprint, with child agents appearing to have zero permissions in the UI despite holding full inherited permissions. The vulnerability is particularly dangerous because Blueprints remain invisible in standard Azure administrative interfaces (Enterprise Applications, App Registrations), complicating detection and remediation. Organizations should immediately audit Blueprint configurations for unnecessary permission grants, implement strict access controls on Blueprint creation and modification, and establish monitoring for suspicious Blueprint-to-child agent relationships until Microsoft addresses the consent inheritance model.&lt;/p&gt;&lt;p&gt;&lt;a href="https://blog.qualys.com/category/qualys-insights"&gt;Read more&lt;/a&gt; · Source: qualys&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>HPE warns of hardcoded credentials in Networking COP platform</title>
-    <id>urn:cybersecnews:item:821</id>
-    <published>2026-12-02T13:36:14.368591+00:00</published>
-    <updated>2026-12-02T13:36:14.368591+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · hardcoded-credentials&lt;/em&gt;&lt;/p&gt;&lt;p&gt;HPE Networking Central On-Premises (COP) management platform contains 21 vulnerabilities, including two critical hardcoded credential issues that could allow unauthenticated attackers to gain administrative access. The flaws affect COP versions prior to 1.4.1 and pose maximum severity risk; no evidence of active exploitation in the wild has been reported. HPE has released security updates and recommends immediate patching to version 1.4.1 or later, with priority given to systems exposed to untrusted networks.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes</title>
-    <id>urn:cybersecnews:item:820</id>
-    <published>2026-12-02T13:36:14.359355+00:00</published>
-    <updated>2026-12-02T13:36:14.359355+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · lateral-movement&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft disclosed an ISP compromise using CyberStrikeAI, an AI-native security testing platform that deployed PHP shells across three peer servers in 13 minutes while adaptively modifying credentials and attack routes. The attack employed familiar techniques but demonstrated the speed and adaptive capability AI tools introduce to intrusion operations. Severity is high given the rapid lateral movement and credential manipulation, though no indication of active wild exploitation of this specific tool has been reported beyond this incident. Organizations should audit PHP execution permissions, implement strict code integrity monitoring, enforce credential rotation policies, and consider restricting or monitoring AI-based security tools in their environments.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>SPN Validation</title>
-    <id>urn:cybersecnews:item:819</id>
-    <published>2026-12-01T14:34:53.315302+00:00</published>
-    <updated>2026-12-01T14:34:53.315302+00:00</updated>
-    <link href="https://trustedsec.com/blog/spn-validation" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · kerberos-auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This article describes a technique for validating Service Principal Names (SPNs) in Active Directory by bypassing standard Kerberos authentication mechanisms to authenticate ticket encryption keys directly. The method is relevant to red team operations and represents a technique rather than a specific vulnerability. No severity rating or in-the-wild exploitation data is provided in the summary. Organizations should ensure proper SPN hygiene, monitor for suspicious SPN registration and validation activities, and implement strong access controls on Active Directory to limit who can register or modify SPNs.&lt;/p&gt;&lt;p&gt;&lt;a href="https://trustedsec.com/blog/spn-validation"&gt;Read more&lt;/a&gt; · Source: trustedsec&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>CISA orders federal agencies to patch HFS servers by Thursday</title>
-    <id>urn:cybersecnews:item:818</id>
-    <published>2026-12-01T14:34:53.314260+00:00</published>
-    <updated>2026-12-01T14:34:53.314260+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Rejetto HFS (HTTP File Server) contains a critical remote code execution vulnerability being actively exploited by threat actors. CISA has mandated that all federal agencies patch affected HFS installations by Thursday, indicating the flaw poses immediate risk to government systems. Agencies must prioritize this patching directive to prevent potential unauthorized access and code execution on exposed servers. Organizations running HFS should apply available patches immediately and consider disabling the service if updates cannot be deployed promptly.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</title>
-    <id>urn:cybersecnews:item:817</id>
-    <published>2026-12-01T14:34:53.313233+00:00</published>
-    <updated>2026-12-01T14:34:53.313233+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A Linux kernel vulnerability (USB2Shell) in USB storage device handling allows unauthenticated attackers to execute arbitrary commands as root via a crafted USB device during automatic kernel scanning, requiring no user interaction or login. The flaw was patched in September 2024 and poses critical severity as it enables complete system compromise through a physical attack vector. Immediately apply Linux kernel security updates to systems, particularly those in environments with physical access controls concerns, and consider implementing USB device restrictions at the BIOS/firmware level as a defense-in-depth measure.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</title>
-    <id>urn:cybersecnews:item:816</id>
-    <published>2026-12-01T14:34:53.310919+00:00</published>
-    <updated>2026-12-01T14:34:53.310919+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · tool-compromise&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ARTEX, an autonomous AI penetration-testing tool deployed by cybercriminals against banks and organizations globally in 2024, contains a critical vulnerability allowing target systems to execute arbitrary code with root privileges. Security researchers demonstrated in controlled tests that ARTEX can be compromised through malicious code planted on systems it scans, fundamentally undermining its offensive capabilities. The vulnerability presents high severity with potential for widespread impact given ARTEX's active use in live attacks. Organizations targeted by ARTEX should implement network segmentation, monitor for suspicious root-level processes during scans, and coordinate with security vendors on detection signatures; defenders can potentially turn this weakness into an active defense by injecting code into systems scanned by ARTEX to compromise the attacking tool itself.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Backdoored PHP Obfuscator, (Sun, Nov 29th)</title>
-    <id>urn:cybersecnews:item:815</id>
-    <published>2026-11-30T20:53:28.421993+00:00</published>
-    <updated>2026-11-30T20:53:28.421993+00:00</updated>
-    <link href="https://isc.sans.edu/diary/rss/33556" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · malicious-infrastructure&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A PHP obfuscation tool (obfuscator.tools) has been compromised to inject backdoors into code processed through its web interface. The tool adds malicious payload to obfuscated PHP scripts, allowing attackers to gain unauthorized access to websites using the service. This poses critical risk to any website that used this obfuscator, as backdoors enable persistent compromise and data theft. Immediately audit systems that processed code through this tool, scan for injected malicious code in production environments, and replace any obfuscated PHP with clean alternatives; consider using local obfuscation tools from trusted sources instead of web-based services.&lt;/p&gt;&lt;p&gt;&lt;a href="https://isc.sans.edu/diary/rss/33556"&gt;Read more&lt;/a&gt; · Source: sans-isc&lt;/p&gt;</content>
   </entry>
 </feed>
