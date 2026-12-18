@@ -3,7 +3,16 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-17T20:20:59.853524+00:00</updated>
+  <updated>2026-12-18T04:08:12.071878+00:00</updated>
+  <entry>
+    <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
+    <id>urn:cybersecnews:item:914</id>
+    <published>2026-12-18T04:08:12.071878+00:00</published>
+    <updated>2026-12-18T04:08:12.071878+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A critical vulnerability in Node.js 26's JSON.parse() function allows unauthenticated remote code execution when an attacker sends malicious JSON to affected applications. The flaw has been privately demonstrated as exploitable with proof-of-concept code reproduced by Node.js security researchers, indicating active exploitation risk. No evidence of widespread wild exploitation has been reported, but the CVSS severity warrants immediate patching. Users running Node.js 26 must upgrade to version 26.15.1 or later and restart affected services immediately.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Automated C2 Extraction For The Warden Information Stealer</title>
     <id>urn:cybersecnews:item:913</id>
@@ -894,14 +903,5 @@
     <link href="https://isc.sans.edu/diary/rss/33556" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · malicious-infrastructure&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A PHP obfuscation tool (obfuscator.tools) has been compromised to inject backdoors into code processed through its web interface. The tool adds malicious payload to obfuscated PHP scripts, allowing attackers to gain unauthorized access to websites using the service. This poses critical risk to any website that used this obfuscator, as backdoors enable persistent compromise and data theft. Immediately audit systems that processed code through this tool, scan for injected malicious code in production environments, and replace any obfuscated PHP with clean alternatives; consider using local obfuscation tools from trusted sources instead of web-based services.&lt;/p&gt;&lt;p&gt;&lt;a href="https://isc.sans.edu/diary/rss/33556"&gt;Read more&lt;/a&gt; · Source: sans-isc&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header (CVE-2026-137182)</title>
-    <id>urn:cybersecnews:item:814</id>
-    <published>2026-11-30T20:53:28.421444+00:00</published>
-    <updated>2026-11-30T20:53:28.421444+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-vx8c-f5hh-c8pf" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-137182&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Tinyauth's Nginx forward-auth endpoint (`/api/auth/nginx`) is vulnerable to authentication bypass via spoofed `X-Original-URL` headers, allowing attackers to reference unauthorized applications or public paths to circumvent access controls. The vulnerability is critical in severity and affects Tinyauth (go/github.com/tinyauthapp/tinyauth) when deployed with Nginx or Nginx Proxy Manager configurations that trust client-supplied headers. Upgrade to a patched version immediately and validate that your Nginx configuration does not allow clients to directly set the `X-Original-URL` header; implement header sanitization and ensure only trusted internal services can set this value.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
   </entry>
 </feed>
