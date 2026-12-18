@@ -3,7 +3,97 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-18T14:44:27.800193+00:00</updated>
+  <updated>2026-12-18T20:22:29.941182+00:00</updated>
+  <entry>
+    <title>SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities</title>
+    <id>urn:cybersecnews:item:931</id>
+    <published>2026-12-18T20:22:29.941182+00:00</published>
+    <updated>2026-12-18T20:22:29.941182+00:00</updated>
+    <link href="https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · backdoor&lt;/em&gt;&lt;/p&gt;&lt;p&gt;SUOMIRAT is a Rust-based backdoor distributed through ClickFix social engineering campaigns using the KongTuke traffic distribution system. The malware exhibits worm-like capabilities enabling lateral movement and persistence across infected systems. Severity is moderate to high given its combination of backdoor functionality, automated propagation, and delivery through established attack infrastructure. The threat is actively exploited in the wild with documented campaigns tracked since late 2024; organizations should implement email security controls to block ClickFix lures, educate users on suspicious download prompts, and deploy EDR solutions capable of detecting Rust-compiled binaries and lateral movement behavior.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"&gt;Read more&lt;/a&gt; · Source: elastic-security-labs&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability (CVE-2026-155117)</title>
+    <id>urn:cybersecnews:item:930</id>
+    <published>2026-12-18T20:22:29.940559+00:00</published>
+    <updated>2026-12-18T20:22:29.940559+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-155117&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's NuPoint Unified Messaging component contains an untrusted search path vulnerability (CVE-2026-155117) that allows authenticated local attackers to execute arbitrary commands with elevated privileges through improper validation of externally supplied configuration files. This vulnerability is actively exploited in the wild and carries high severity. Immediately apply vendor-supplied mitigations in accordance with CISA BOD 26-04 guidance; for cloud deployments without available patches, discontinue use of the affected product and evaluate internet exposure across all vulnerable assets.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155117"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Mitel MiCollab: Mitel MiCollab SQL Injection Vulnerability (CVE-2026-146857)</title>
+    <id>urn:cybersecnews:item:929</id>
+    <published>2026-12-18T20:22:29.940065+00:00</published>
+    <updated>2026-12-18T20:22:29.940065+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · sqli · CVE-2026-146857&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's Audio, Web and Video Conferencing (AWV) component contains a SQL injection vulnerability (CVE-2026-146857) that allows authenticated administrative users to execute arbitrary operating system commands through insufficient input validation. This vulnerability is actively exploited in the wild and carries high severity due to potential impact on system confidentiality, integrity, and availability. Organizations must immediately apply vendor-supplied mitigations following CISA BOD 26-04 prioritization guidance, with particular attention to internet-exposed instances, or discontinue use if patches are unavailable. Conduct forensics triage on potentially affected systems per CISA requirements.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146857"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability (CVE-2026-146859)</title>
+    <id>urn:cybersecnews:item:928</id>
+    <published>2026-12-18T20:22:29.939330+00:00</published>
+    <updated>2026-12-18T20:22:29.939330+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · command-injection · CVE-2026-146859&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's Audio, Web and Video Conferencing (AWV) component contains an OS command injection vulnerability (CVE-2026-146859) that permits authenticated administrators to execute arbitrary commands and achieve remote code execution. This vulnerability is actively exploited in the wild and poses critical risk to system confidentiality, integrity, and availability. Organizations must immediately apply vendor-supplied mitigations following CISA BOD 26-04 guidance, discontinuing use of affected systems if patches are unavailable. Conduct forensics triage on potentially compromised instances and evaluate internet exposure of all MiCollab deployments.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146859"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability (CVE-2026-146868)</title>
+    <id>urn:cybersecnews:item:927</id>
+    <published>2026-12-18T20:22:29.938811+00:00</published>
+    <updated>2026-12-18T20:22:29.938811+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · unrestricted-file-upload · CVE-2026-146868&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted file upload vulnerability (CVE-2026-146868) in the MiCollab Client Service component that permits authenticated attackers to upload malicious files due to insufficient validation, enabling arbitrary code execution with web server privileges. This vulnerability is actively exploited in the wild and carries high severity given its potential for unauthorized access, system configuration modification, and service disruption. Immediately apply vendor-provided mitigations per CISA BOD 26-04 guidance; discontinue use if patches are unavailable. Assess internet exposure of affected assets and ensure compliance with priority patching requirements.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146868"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability (CVE-2026-146879)</title>
+    <id>urn:cybersecnews:item:926</id>
+    <published>2026-12-18T20:22:29.938304+00:00</published>
+    <updated>2026-12-18T20:22:29.938304+00:00</updated>
+    <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · hardcoded-credentials · CVE-2026-146879&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab's Audio, Web and Video Conferencing (AWV) component contains hard-coded credentials that allow unauthenticated remote attackers to access conferencing functionality and create/schedule conferences. This vulnerability (CVE-2026-146879) is actively exploited in the wild and rated severe due to potential unauthorized resource consumption and conference metadata exposure. Organizations must immediately apply vendor-supplied mitigations following CISA BOD 26-04 prioritization guidance, evaluate internet exposure, and discontinue the product if patches are unavailable. Conduct forensics triage on affected systems per CISA requirements to identify compromise.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146879"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Side-channel attack could leak 1Password vault data to any site</title>
+    <id>urn:cybersecnews:item:925</id>
+    <published>2026-12-18T20:22:29.937752+00:00</published>
+    <updated>2026-12-18T20:22:29.937752+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · side-channel-information-disclosure&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A side-channel vulnerability in the 1Password browser extension can leak sensitive vault data including email addresses, names, and credit card information to arbitrary websites when the vault is unlocked. The attack exploits timing differences in the extension's response to autofill requests, allowing any visited website to infer which data exists in a user's vault through JavaScript-based side channels. This is a high-severity issue affecting users with the default extension configuration; active exploitation in the wild has not been confirmed but the attack requires minimal technical complexity. Users should update to the latest 1Password version and consider configuring stricter autofill restrictions to disable auto-unlock or limit extension permissions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
+    <id>urn:cybersecnews:item:924</id>
+    <published>2026-12-18T20:22:29.936972+00:00</published>
+    <updated>2026-12-18T20:22:29.936972+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-146888&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Mitel MiCollab and MiVoice Business Solution Virtual Instance are affected by eight actively exploited vulnerabilities, including CVE-2026-146888, a critical command injection flaw (CVSS 9.0) enabling remote code execution. These flaws impact audio, web, and related components, with exploitation confirmed in the wild. Mitel has released a hardening script for mitigation; immediate patching and application of the script are strongly recommended pending official vendor updates.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
+    <id>urn:cybersecnews:item:923</id>
+    <published>2026-12-18T20:22:29.936331+00:00</published>
+    <updated>2026-12-18T20:22:29.936331+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html" rel="alternate" />
+    <category term="red-team" />
+    <content type="html">&lt;p&gt;&lt;em&gt;red-team · malware-distribution&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A new Rust-based backdoor called SUOMIRAT is being distributed through ClickFix social engineering attacks hosted on compromised WordPress sites, leveraging the KongTuke TDS for delivery. The malware functions as a loader DLL that decrypts and manually maps a Rust agent into memory, reportedly featuring worming and lateral movement capabilities. No severity rating or in-the-wild exploitation data provided in available summary. Users should update WordPress immediately, patch all plugins, review website integrity, and implement email/endpoint filtering to block ClickFix lures; additionally monitor for suspicious DLL loading and C2 communications.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen</title>
+    <id>urn:cybersecnews:item:922</id>
+    <published>2026-12-18T20:22:29.935155+00:00</published>
+    <updated>2026-12-18T20:22:29.935155+00:00</updated>
+    <link href="https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · multiple&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Apple iOS, macOS, and iPadOS require immediate updates to version 27.3 to address multiple security vulnerabilities, some of which are actively exploited in the wild. The advisory indicates at least one zero-day flaw persists in iOS even after the latest patch, while legacy systems lack corresponding security updates. Users should prioritize applying available patches immediately; those on older unsupported versions may face unmitigated exposure and should consider device replacement or upgrade if feasible.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html"&gt;Read more&lt;/a&gt; · Source: heise-security&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
     <id>urn:cybersecnews:item:921</id>
@@ -812,96 +902,6 @@
     <updated>2026-12-04T13:07:12.234547+00:00</updated>
     <link href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" rel="alternate" />
     <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Acronis Backup extensions for cPanel, WHM, and Plesk are under active exploitation in the wild for a previously undisclosed vulnerability. The flaw enables attackers to compromise backup systems, potentially exposing critical hosted customer data and infrastructure. Severity assessment and CVE details are not specified in available reporting, but active exploitation indicates high risk. Administrators must immediately apply Acronis-released hotfixes to all affected backup extensions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers now exploiting critical Veeam flaws patched in August</title>
-    <id>urn:cybersecnews:item:831</id>
-    <published>2026-12-04T13:07:12.233270+00:00</published>
-    <updated>2026-12-04T13:07:12.233270+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-58072&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Veeam Backup &amp; Replication is affected by two critical vulnerabilities (CVE-2024-40711 and CVE-2024-40712) patched in August that enable remote code execution and privilege escalation. These flaws are now actively exploited in the wild according to Canadian Centre for Cyber Security advisories. Immediate patching to the latest Veeam releases is critical; organizations should prioritize updates for all Veeam infrastructure as these are being weaponized in targeted attacks. If immediate patching is not feasible, restrict network access to Veeam management consoles and monitor for suspicious activity.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>OpenEMR healthcare software bugs exploited for credential theft</title>
-    <id>urn:cybersecnews:item:830</id>
-    <published>2026-12-04T13:07:12.232324+00:00</published>
-    <updated>2026-12-04T13:07:12.232324+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · credential-theft&lt;/em&gt;&lt;/p&gt;&lt;p&gt;OpenEMR (open-source EHR system) contains multiple vulnerabilities being actively exploited in the wild for credential theft within 24 hours of disclosure. The flaws enable attackers to extract sensitive patient data and authentication credentials from healthcare organizations using this software. Severity is high due to the sensitive healthcare data at risk and rapid exploitation timeline. Organizations running OpenEMR should immediately apply available security patches and implement network segmentation to isolate affected systems while updates are deployed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
-    <id>urn:cybersecnews:item:829</id>
-    <published>2026-12-04T13:07:12.231210+00:00</published>
-    <updated>2026-12-04T13:07:12.231210+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-87887&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Acronis Backup plugin for cPanel/WHM and Acronis Backup extension for Plesk for Linux are vulnerable to CVE-2023-27887 (CVSS 7.5), a high-severity flaw enabling unauthorized access or remote code execution. Active exploitation has been confirmed in the wild and documented in CISA's Known Exploited Vulnerabilities catalog. Affected organizations must immediately apply available security patches from Acronis and consider temporarily disabling the plugins if updates are unavailable. Network segmentation and access controls should be implemented to limit exposure to backup management interfaces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-    <id>urn:cybersecnews:item:828</id>
-    <published>2026-12-04T13:07:12.230252+00:00</published>
-    <updated>2026-12-04T13:07:12.230252+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · persistence&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Zimbra Collaboration Suite contains an authentication bypass vulnerability allowing attackers to maintain mailbox access after password resets through account takeover persistence techniques. Rapid7 disclosed nine related vulnerabilities in total, with five currently unpatched as of the initial report, though Zimbra released version 10.1.22 on the disclosure date. The severity is high given the ability to retain unauthorized access to email and calendar data indefinitely despite victim remediation efforts. Administrators should immediately update to version 10.1.22 or later and conduct access audits on potentially compromised mailboxes; users should monitor account activity and consider forcing re-authentication across all sessions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</title>
-    <id>urn:cybersecnews:item:827</id>
-    <published>2026-12-04T13:07:12.228127+00:00</published>
-    <updated>2026-12-04T13:07:12.228127+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Operation ShadowCloud represents a cyber espionage campaign leveraging GitHub repositories for command-and-control communications, with 80,409 exposed commands recovered from commit history analysis. The campaign, active for over two years, primarily targets government sectors in Asia and Africa using backdoor malware, indicating a sophisticated threat actor likely of Chinese-speaking origin. Severity is high given the government targeting and long operational persistence, though exploitation is not in-the-wild in traditional sense—rather, the C2 infrastructure was discovered through forensic analysis. Organizations should audit GitHub account access, implement IP/geolocation restrictions on repository access, monitor for suspicious commit patterns, and strengthen endpoint detection to identify any locally compromised systems communicating with identified C2 repositories.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Fider: Multi-tenant verification-key bypass enables cross-tenant account takeover (CVE-2026-65840)</title>
-    <id>urn:cybersecnews:item:826</id>
-    <published>2026-12-03T17:54:05.555340+00:00</published>
-    <updated>2026-12-03T17:54:05.555340+00:00</updated>
-    <link href="https://github.com/advisories/GHSA-vxjw-gv4f-vq58" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass · CVE-2026-65840&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Fider multi-tenant installations (`HOST_MODE=multi`) are vulnerable to cross-tenant account takeover via verification-key reuse (CVE-2026-65840, critical severity). An attacker can exploit the `getVerificationByKey` function in `app/services/sqlstore/postgres/tenant.go` to use an email verification key from one tenant to authenticate as the same email on another tenant, completely bypassing tenant isolation. Single-host deployments are unaffected. Immediately upgrade Fider to a patched version; multi-tenant operators should restrict tenant creation and audit verification logs until patched.&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/advisories/GHSA-vxjw-gv4f-vq58"&gt;Read more&lt;/a&gt; · Source: github-advisories&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
-    <id>urn:cybersecnews:item:825</id>
-    <published>2026-12-03T17:54:05.554536+00:00</published>
-    <updated>2026-12-03T17:54:05.554536+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · prompt-injection&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot is vulnerable to three zero-click attacks (ReLeak) that bypass prompt injection protections to extract confidential data from internal emails without user interaction. The attacks exploit the AI assistant's processing of untrusted content, enabling unauthorized access to sensitive information at high severity. Microsoft has not yet published a patch, and there is no evidence of active exploitation in the wild. Organizations should disable or restrict Copilot access to sensitive email content until Microsoft releases protective updates, and implement additional email filtering to block potentially malicious prompts.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
-    <id>urn:cybersecnews:item:824</id>
-    <published>2026-12-03T17:54:05.553703+00:00</published>
-    <updated>2026-12-03T17:54:05.553703+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · malvertising,lateral-movement,rat-delivery&lt;/em&gt;&lt;/p&gt;&lt;p&gt;ClickFix malware is being leveraged in extended attack chains beyond initial script delivery, now utilized for malvertising campaigns, lateral movement, and deployment of remote access trojans. The technique remains moderately severe with active exploitation in the wild, evolving to establish persistent access and expand compromise across networks. Organizations should implement application whitelisting, block execution from suspicious download locations, educate users on malvertising risks, and monitor for lateral movement indicators. Immediate patching of discovered compromised systems and network segmentation are recommended to contain potential RAT installations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</title>
-    <id>urn:cybersecnews:item:823</id>
-    <published>2026-12-03T17:54:05.551818+00:00</published>
-    <updated>2026-12-03T17:54:05.551818+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;CODESYS Control runtime software used in industrial PLCs contains a critical authentication bypass vulnerability allowing unauthenticated remote code execution on affected controllers via the online services interface. The flaw requires only network access to the controller and no user interaction, posing significant risk to industrial control systems across multiple manufacturers. Thirteen of 26 affected products have patches available; immediate patching is strongly recommended for all vulnerable installations, with network segmentation as a critical interim mitigation for systems awaiting updates. No indication of active exploitation in the wild has been reported, but the severity and ease of exploitation make rapid remediation essential.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface</title>
-    <id>urn:cybersecnews:item:822</id>
-    <published>2026-12-02T13:36:14.369476+00:00</published>
-    <updated>2026-12-02T13:36:14.369476+00:00</updated>
-    <link href="https://blog.qualys.com/category/qualys-insights" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · privilege-escalation&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Microsoft Entra Blueprint-based agent deployments contain a privilege escalation vulnerability where permissions granted to a parent Blueprint automatically cascade to all child agents without requiring individual consent. This design flaw allows attackers to establish persistent access across multiple agents by compromising a single parent Blueprint, with child agents appearing to have zero permissions in the UI despite holding full inherited permissions. The vulnerability is particularly dangerous because Blueprints remain invisible in standard Azure administrative interfaces (Enterprise Applications, App Registrations), complicating detection and remediation. Organizations should immediately audit Blueprint configurations for unnecessary permission grants, implement strict access controls on Blueprint creation and modification, and establish monitoring for suspicious Blueprint-to-child agent relationships until Microsoft addresses the consent inheritance model.&lt;/p&gt;&lt;p&gt;&lt;a href="https://blog.qualys.com/category/qualys-insights"&gt;Read more&lt;/a&gt; · Source: qualys&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-152079&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Acronis Backup extensions for cPanel, WHM, and Plesk are under active exploitation in the wild for a previously undisclosed vulnerability. The flaw enables attackers to compromise backup systems, potentially exposing critical hosted customer data and infrastructure. Severity assessment and CVE details are not specified in available reporting, but active exploitation indicates high risk. Administrators must immediately apply Acronis-released hotfixes to all affected backup extensions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
 </feed>
