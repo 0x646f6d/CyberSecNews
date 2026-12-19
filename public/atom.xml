@@ -3,7 +3,16 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-18T20:22:29.941182+00:00</updated>
+  <updated>2026-12-19T13:53:01.802724+00:00</updated>
+  <entry>
+    <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
+    <id>urn:cybersecnews:item:932</id>
+    <published>2026-12-19T13:53:01.802724+00:00</published>
+    <updated>2026-12-19T13:53:01.802724+00:00</updated>
+    <link href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · memory-corruption&lt;/em&gt;&lt;/p&gt;&lt;p&gt;A critical vulnerability in the Linux kernel's TCP implementation (CVE-2024-26735) can be exploited over standard TCP connections without requiring Multipath TCP enabled, as demonstrated by Google Project Zero researcher Jann Horn. The flaw allows remote attackers to trigger memory corruption and achieve code execution with high severity. A kernel patch has been available since October; systems should immediately apply the latest kernel updates regardless of Multipath TCP configuration status, as the attack surface is broader than initially understood.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities</title>
     <id>urn:cybersecnews:item:931</id>
@@ -894,14 +903,5 @@
     <link href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html" rel="alternate" />
     <category term="red-team" />
     <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;EAGERBEE backdoor with HiveMind plugin targets Russian and Belarusian organizations, featuring 52+ spy commands enabling extensive system compromise including data exfiltration and lateral movement. Active exploitation confirmed since 2024; initial infection vector remains unknown, suggesting multiple possible delivery mechanisms. Severity is high given the backdoor's capabilities and active targeting of critical infrastructure regions. Recommended actions: implement network segmentation, deploy endpoint detection and response (EDR) solutions to identify command-and-control communications, hunt for indicators of compromise in network logs, and apply security updates for common initial access vectors pending disclosure of infection methodology.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers exploit new Acronis Backup vulnerability in the wild</title>
-    <id>urn:cybersecnews:item:832</id>
-    <published>2026-12-04T13:07:12.234547+00:00</published>
-    <updated>2026-12-04T13:07:12.234547+00:00</updated>
-    <link href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" rel="alternate" />
-    <category term="vulnerability" />
-    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · rce · CVE-2026-152079&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Acronis Backup extensions for cPanel, WHM, and Plesk are under active exploitation in the wild for a previously undisclosed vulnerability. The flaw enables attackers to compromise backup systems, potentially exposing critical hosted customer data and infrastructure. Severity assessment and CVE details are not specified in available reporting, but active exploitation indicates high risk. Administrators must immediately apply Acronis-released hotfixes to all affected backup extensions.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
   </entry>
 </feed>
