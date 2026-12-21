@@ -3,7 +3,16 @@
   <title>CyberSecNews - zero/n-day &amp; red-team</title>
   <id>urn:cybersecnews:feed</id>
   <generator>CyberSecNews</generator>
-  <updated>2026-12-19T13:53:01.802724+00:00</updated>
+  <updated>2026-12-21T04:12:44.067170+00:00</updated>
+  <entry>
+    <title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
+    <id>urn:cybersecnews:item:933</id>
+    <published>2026-12-21T04:12:44.067170+00:00</published>
+    <updated>2026-12-21T04:12:44.067170+00:00</updated>
+    <link href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/" rel="alternate" />
+    <category term="vulnerability" />
+    <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · auth-bypass&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Keycloak authentication server contains a critical account hijacking vulnerability being actively exploited in the wild that allows attackers to bypass password and multi-factor authentication requirements to assume control of user accounts including administrative accounts. The vulnerability enables unauthorized account takeover without credentials, potentially compromising entire identity and access management infrastructure. Organizations using Keycloak should immediately apply available security patches and monitor for signs of unauthorized account access or authentication anomalies. Consider implementing network segmentation and enhanced logging around Keycloak authentication services pending patch deployment.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"&gt;Read more&lt;/a&gt; · Source: bleepingcomputer&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
     <id>urn:cybersecnews:item:932</id>
@@ -894,14 +903,5 @@
     <link href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325" rel="alternate" />
     <category term="vulnerability" />
     <content type="html">&lt;p&gt;&lt;em&gt;vulnerability · privilege-escalation · CVE-2026-80325, CVE-2026-80326&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Ping Identity PingIDM contains an incorrect permission assignment vulnerability (CVE-2026-80325) allowing authenticated users to execute arbitrary scripts via policy object validation, potentially compromising server integrity and application control. This vulnerability is actively exploited in the wild with high severity impact. Apply vendor mitigations immediately in accordance with CISA BOD 26-04 prioritization guidance; for cloud deployments without available mitigations, discontinue service use and evaluate internet exposure across all affected assets.&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325"&gt;Read more&lt;/a&gt; · Source: cisa-kev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
-    <id>urn:cybersecnews:item:833</id>
-    <published>2026-12-04T23:00:45.155759+00:00</published>
-    <updated>2026-12-04T23:00:45.155759+00:00</updated>
-    <link href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html" rel="alternate" />
-    <category term="red-team" />
-    <content type="html">&lt;p&gt;&lt;em&gt;red-team · c2&lt;/em&gt;&lt;/p&gt;&lt;p&gt;EAGERBEE backdoor with HiveMind plugin targets Russian and Belarusian organizations, featuring 52+ spy commands enabling extensive system compromise including data exfiltration and lateral movement. Active exploitation confirmed since 2024; initial infection vector remains unknown, suggesting multiple possible delivery mechanisms. Severity is high given the backdoor's capabilities and active targeting of critical infrastructure regions. Recommended actions: implement network segmentation, deploy endpoint detection and response (EDR) solutions to identify command-and-control communications, hunt for indicators of compromise in network logs, and apply security updates for common initial access vectors pending disclosure of infection methodology.&lt;/p&gt;&lt;p&gt;&lt;a href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"&gt;Read more&lt;/a&gt; · Source: thehackernews&lt;/p&gt;</content>
   </entry>
 </feed>
